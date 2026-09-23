@@ -1,0 +1,13 @@
+# Collected material stays local only (private research; see README)
+archive/
+transcripts/
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.m4a
+*.opus
+*.wav
+*.info.json
+done.txt
+.DS_Store
