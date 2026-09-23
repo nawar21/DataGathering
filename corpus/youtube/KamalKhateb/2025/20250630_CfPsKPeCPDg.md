@@ -1,13 +1,15 @@
 # إدانة الشيخ كمال خطيب في ملف هبة الكرامة بتهمة التحريض 30.5.2025م|| شاهد الفيديو
 
+**Source:** [https://www.youtube.com/watch?v=CfPsKPeCPDg](https://www.youtube.com/watch?v=CfPsKPeCPDg)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-06-30 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=CfPsKPeCPDg |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=CfPsKPeCPDg) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

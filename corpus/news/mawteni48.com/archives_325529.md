@@ -1,12 +1,14 @@
 # الحديث عن تقييم مؤسسة الكنيست ليس خيانة وطنية - موطني 48
 
+**Source:** [https://www.mawteni48.com/archives/325529](https://www.mawteni48.com/archives/325529)
+
 | Field | Value |
 |---|---|
 | Source | Press: mawteni48.com |
 | Author / channel | mawteni48.com |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.mawteni48.com/archives/325529 |
+| Original URL | [link](https://www.mawteni48.com/archives/325529) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح |

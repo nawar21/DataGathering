@@ -1,13 +1,15 @@
 # hd إنها حرب دينية لا قومية ولا سياسية ولا اقتصادية || الشيخ كمال خطيب 10/07/2026 hd
 
+**Source:** [https://www.youtube.com/watch?v=ddzARNpEgec](https://www.youtube.com/watch?v=ddzARNpEgec)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-07-10 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=ddzARNpEgec |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=ddzARNpEgec) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

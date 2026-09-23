@@ -1,13 +1,15 @@
 # HD على صلابة صخرة الإسلام ستتحطم قرونهم وستتبدد أوهامهم || خطبة الجمعة للشيخ كمال خطيب  5/06/2026
 
+**Source:** [https://www.youtube.com/watch?v=aMoXzeYtlf4](https://www.youtube.com/watch?v=aMoXzeYtlf4)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-06-05 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=aMoXzeYtlf4 |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=aMoXzeYtlf4) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

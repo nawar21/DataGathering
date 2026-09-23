@@ -1,13 +1,15 @@
 # HD تعرف تجيب ولد مثل هذا الولد؟! ||  خطبة الجمعة للشيخ كمال خطيب 14/11/2025 HD
 
+**Source:** [https://www.youtube.com/watch?v=ygPzzCcqNhE](https://www.youtube.com/watch?v=ygPzzCcqNhE)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-11-14 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=ygPzzCcqNhE |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=ygPzzCcqNhE) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

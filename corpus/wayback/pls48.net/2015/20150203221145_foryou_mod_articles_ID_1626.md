@@ -1,14 +1,16 @@
 # طفلي خارج المنزل مواقف واحراجات - لأجلكِ
 
+**Source:** [http://pls48.net/foryou/?mod=articles&ID=1626](http://pls48.net/foryou/?mod=articles&ID=1626) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150203221145/http://pls48.net/foryou/?mod=articles&ID=1626)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-02-03 (capture) |
+| Date | 2015-02-03 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/foryou/?mod=articles&ID=1626 |
-| Archived from | wayback https://web.archive.org/web/20150203221145id_/http://pls48.net/foryou/?mod=articles&ID=1626 |
+| Original URL | [link](http://pls48.net/foryou/?mod=articles&ID=1626) |
+| Archived from | Wayback capture 20150203221145 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 530 |

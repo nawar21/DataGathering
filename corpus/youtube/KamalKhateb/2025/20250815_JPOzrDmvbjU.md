@@ -1,13 +1,15 @@
 # رابعة القاهرة وغوطة دمشق (مقطع قصير )
 
+**Source:** [https://www.youtube.com/watch?v=JPOzrDmvbjU](https://www.youtube.com/watch?v=JPOzrDmvbjU)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-08-15 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=JPOzrDmvbjU |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=JPOzrDmvbjU) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | - |

@@ -1,14 +1,16 @@
 # فيديو مواجهات المسجد الأقصى لدى اقتحام فيجلين 2/10/2012 - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1113334](http://pls48.net/medianew/?mod=showvideo&ID=1113334) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150323080706/http://pls48.net/medianew/?mod=showvideo&ID=1113334)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-23 (capture) |
+| Date | 2015-03-23 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1113334 |
-| Archived from | wayback https://web.archive.org/web/20150323080706id_/http://pls48.net/medianew/?mod=showvideo&ID=1113334 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1113334) |
+| Archived from | Wayback capture 20150323080706 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 117 |

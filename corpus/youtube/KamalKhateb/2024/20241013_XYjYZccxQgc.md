@@ -1,13 +1,15 @@
 # || والله غالب على أمره ولكن أكثر الناس لا يعلمون (مقطع قصير )
 
+**Source:** [https://www.youtube.com/watch?v=XYjYZccxQgc](https://www.youtube.com/watch?v=XYjYZccxQgc)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2024-10-13 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=XYjYZccxQgc |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=XYjYZccxQgc) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | - |

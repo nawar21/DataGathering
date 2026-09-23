@@ -2,6 +2,6 @@
 
 1 items.
 
-| Date | Title | Author / channel | People | Words |
-|---|---|---|---|---|
-| None | [شركة حراء للاستثمار والانشاءات](index.md) | heraa.net |  | 284 |
+| Date | Title | Author / channel | People | Words | Source |
+|---|---|---|---|---|---|
+| None | [شركة حراء للاستثمار والانشاءات](index.md) | heraa.net |  | 284 | [original](http://heraa.net) |

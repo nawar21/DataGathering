@@ -1,13 +1,15 @@
 # HD قل لأنصار الظلام: إننا قادمون ||  خطبة الجمعة للشيخ كمال خطيب  15/05/2026
 
+**Source:** [https://www.youtube.com/watch?v=jRu1AeGZqTI](https://www.youtube.com/watch?v=jRu1AeGZqTI)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-05-15 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=jRu1AeGZqTI |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=jRu1AeGZqTI) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

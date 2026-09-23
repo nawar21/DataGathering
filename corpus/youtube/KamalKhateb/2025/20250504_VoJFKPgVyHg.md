@@ -1,13 +1,15 @@
 # || صنم أبو مازن والخُشب المسنّدة(مقطع قصير)
 
+**Source:** [https://www.youtube.com/watch?v=VoJFKPgVyHg](https://www.youtube.com/watch?v=VoJFKPgVyHg)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-05-04 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=VoJFKPgVyHg |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=VoJFKPgVyHg) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | - |

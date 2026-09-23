@@ -1,14 +1,16 @@
 # عزيزتي تمردي على المشاكل التي تواجه حياتك  - لأجلكِ
 
+**Source:** [http://pls48.net:80/foryou/?mod=articles&ID=1631](http://pls48.net:80/foryou/?mod=articles&ID=1631) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150206160640/http://pls48.net:80/foryou/?mod=articles&ID=1631)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-02-06 (capture) |
+| Date | 2015-02-06 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net:80/foryou/?mod=articles&ID=1631 |
-| Archived from | wayback https://web.archive.org/web/20150206160640id_/http://pls48.net:80/foryou/?mod=articles&ID=1631 |
+| Original URL | [link](http://pls48.net:80/foryou/?mod=articles&ID=1631) |
+| Archived from | Wayback capture 20150206160640 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 498 |

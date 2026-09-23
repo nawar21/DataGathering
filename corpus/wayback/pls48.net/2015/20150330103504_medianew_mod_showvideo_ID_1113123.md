@@ -1,0 +1,45 @@
+# ملخص مهرجان طفل الأقصى 2012  - pls48 -tv شاشة موقع فلسطينيو48
+
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1113123](http://pls48.net/medianew/?mod=showvideo&ID=1113123) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150330103504/http://pls48.net/medianew/?mod=showvideo&ID=1113123)
+
+| Field | Value |
+|---|---|
+| Source | Wayback: pls48.net |
+| Date | 2015-03-30 |
+| Author / channel | pls48.net |
+| Official | yes (pre-ban official outlet) |
+| Type | archived web page |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1113123) |
+| Archived from | Wayback capture 20150330103504 |
+| Text origin | extracted from HTML |
+| People mentioned | رائد صلاح |
+| Words | 125 |
+
+---
+
+الرئيسية
+مرئيات
+صوتيات
+تصنيفات اخرى
+موقع فلسطينيو 48
+اتصل بنا
+الرئيسية
+»
+مرئيات
+»
+مهرجانات
+» ملخص مهرجان طفل الأقصى 2012
+عدد المشاهدات: 1917 - تاريخ النشر:17/04/2012
+مهرجان الرسم الأول في المسجد الأقصى
+كلمة الشيخ رائد صلاح في مهرجان الأقصى في خطر
+مهرجان الأقصى في خطر الخامس عشر
+مسرحية المحكمة في مهرجان الأقصى في خطر 16 - كاملة
+انشودة "مرابطون" : مهرجان الأقصى في خطر الـ19
+كاملا | مهرجان الأقصى في خطر الـ19
+كلمة الاوكونوموس صالح الخوري في مهرجان الأقصى ...
+اللوحة السورية : مهرجان الأقصى في خطر 19
+اللوحة العراقية - مهرجان الأقصى في خطر 19
+ملخص مهرجان يوم العودة الثامن في قرية إجزم
+مهرجان الاقصى فى خطر نصره لخير البشر - 21-9-2012
+مهرجان معسكر التواصل مع مقدسات حيفا 2012
+Powered & Designed by

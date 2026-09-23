@@ -1,13 +1,15 @@
 # HD أيها المسلم: لا تخش َإلا ربك ولا تخَف إلا ذنبك ||  خطبة الجمعة للشيخ كمال خطيب 26/12/2025
 
+**Source:** [https://www.youtube.com/watch?v=FNmcIwfC4jU](https://www.youtube.com/watch?v=FNmcIwfC4jU)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-12-26 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=FNmcIwfC4jU |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=FNmcIwfC4jU) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

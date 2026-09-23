@@ -1,14 +1,16 @@
 # مظاهرة امام مقر اعتقال الشيخ رائد صلاح في بريطانيا - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=231](http://pls48.net/medianew/?mod=showvideo&ID=231) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150319061602/http://pls48.net/medianew/?mod=showvideo&ID=231)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-19 (capture) |
+| Date | 2015-03-19 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=231 |
-| Archived from | wayback https://web.archive.org/web/20150319061602id_/http://pls48.net/medianew/?mod=showvideo&ID=231 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=231) |
+| Archived from | Wayback capture 20150319061602 |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح |
 | Words | 136 |

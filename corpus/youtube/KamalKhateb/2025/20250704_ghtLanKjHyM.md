@@ -1,13 +1,15 @@
 # Untitled 2إذا كان الذي فوق العرش معك فلا تخف من هم تحته ||  خطبة الجمعة للشيخ كمال خطيب 04/07/2025
 
+**Source:** [https://www.youtube.com/watch?v=ghtLanKjHyM](https://www.youtube.com/watch?v=ghtLanKjHyM)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-07-04 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=ghtLanKjHyM |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=ghtLanKjHyM) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

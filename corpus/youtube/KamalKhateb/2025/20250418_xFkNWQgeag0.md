@@ -1,13 +1,15 @@
 # الظلم لن يدوم والفرج قريب ونقسم على ذلك.  من خطبة الجمعة الأخيرة بعنوان: من يمسح دموع أطفال غـزـة؟
 
+**Source:** [https://www.youtube.com/watch?v=xFkNWQgeag0](https://www.youtube.com/watch?v=xFkNWQgeag0)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-04-18 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=xFkNWQgeag0 |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=xFkNWQgeag0) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | - |

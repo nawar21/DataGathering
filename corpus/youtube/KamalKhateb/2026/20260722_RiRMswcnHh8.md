@@ -1,13 +1,15 @@
 # نصف قرن من العطاء والتطوع ...
 
+**Source:** [https://www.youtube.com/watch?v=RiRMswcnHh8](https://www.youtube.com/watch?v=RiRMswcnHh8)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-07-22 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=RiRMswcnHh8 |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=RiRMswcnHh8) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | - |

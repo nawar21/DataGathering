@@ -1,12 +1,14 @@
 # فلسطينيو48
 
+**Source:** [https://pls48.net/](https://pls48.net/)
+
 | Field | Value |
 |---|---|
 | Source | Press: pls48.net |
 | Author / channel | pls48.net |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://pls48.net/ |
+| Original URL | [link](https://pls48.net/) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

@@ -1,12 +1,14 @@
 # رائد صلاح - ويكيبيديا
 
+**Source:** [https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D8%A6%D8%AF_%D8%B5%D9%84%D8%A7%D8%AD](https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D8%A6%D8%AF_%D8%B5%D9%84%D8%A7%D8%AD)
+
 | Field | Value |
 |---|---|
 | Source | Press: ar.wikipedia.org |
 | Author / channel | ar.wikipedia.org |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D8%A6%D8%AF_%D8%B5%D9%84%D8%A7%D8%AD |
+| Original URL | [link](https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D8%A6%D8%AF_%D8%B5%D9%84%D8%A7%D8%AD) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح, سليمان أحمد اغبارية |

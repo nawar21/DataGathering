@@ -1,14 +1,16 @@
 # ما حكم تحديد جنس الجنين؟  - لأجلكِ
 
+**Source:** [http://pls48.net/foryou/?mod=articles&ID=1182](http://pls48.net/foryou/?mod=articles&ID=1182) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150203214609/http://pls48.net/foryou/?mod=articles&ID=1182)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-02-03 (capture) |
+| Date | 2015-02-03 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/foryou/?mod=articles&ID=1182 |
-| Archived from | wayback https://web.archive.org/web/20150203214609id_/http://pls48.net/foryou/?mod=articles&ID=1182 |
+| Original URL | [link](http://pls48.net/foryou/?mod=articles&ID=1182) |
+| Archived from | Wayback capture 20150203214609 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 407 |

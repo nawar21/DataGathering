@@ -1,13 +1,15 @@
 # لولا غـ.زـة لعلفتم خيول التتار ولرعيتم خنازيرهم    || خطبة الجمعة للشيخ كمال خطيب 25/04/2025
 
+**Source:** [https://www.youtube.com/watch?v=LiYY8SBHcUA](https://www.youtube.com/watch?v=LiYY8SBHcUA)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-04-25 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=LiYY8SBHcUA |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=LiYY8SBHcUA) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

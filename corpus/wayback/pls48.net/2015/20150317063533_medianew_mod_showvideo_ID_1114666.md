@@ -1,14 +1,16 @@
 # كثير هيك يا ناس - الشيخ كمال خطيب - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://www.pls48.net/medianew/?mod=showvideo&ID=1114666](http://www.pls48.net/medianew/?mod=showvideo&ID=1114666) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150317063533/http://www.pls48.net/medianew/?mod=showvideo&ID=1114666)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-17 (capture) |
+| Date | 2015-03-17 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://www.pls48.net/medianew/?mod=showvideo&ID=1114666 |
-| Archived from | wayback https://web.archive.org/web/20150317063533id_/http://www.pls48.net/medianew/?mod=showvideo&ID=1114666 |
+| Original URL | [link](http://www.pls48.net/medianew/?mod=showvideo&ID=1114666) |
+| Archived from | Wayback capture 20150317063533 |
 | Text origin | extracted from HTML |
 | People mentioned | كمال خطيب |
 | Words | 142 |

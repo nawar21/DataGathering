@@ -1,13 +1,15 @@
 # لا يشتهي تفاحًا ولا شوكلاطه ولكنه يشتهي الخبز (مقطع قصير )
 
+**Source:** [https://www.youtube.com/watch?v=ZYJdtABfhQ8](https://www.youtube.com/watch?v=ZYJdtABfhQ8)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-08-18 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=ZYJdtABfhQ8 |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=ZYJdtABfhQ8) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | - |

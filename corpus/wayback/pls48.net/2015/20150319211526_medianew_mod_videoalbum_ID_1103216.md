@@ -1,14 +1,16 @@
 # اناشيد وفن - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=videoalbum&ID=1103216](http://pls48.net/medianew/?mod=videoalbum&ID=1103216) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150319211526/http://pls48.net/medianew/?mod=videoalbum&ID=1103216)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-19 (capture) |
+| Date | 2015-03-19 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=videoalbum&ID=1103216 |
-| Archived from | wayback https://web.archive.org/web/20150319211526id_/http://pls48.net/medianew/?mod=videoalbum&ID=1103216 |
+| Original URL | [link](http://pls48.net/medianew/?mod=videoalbum&ID=1103216) |
+| Archived from | Wayback capture 20150319211526 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 392 |

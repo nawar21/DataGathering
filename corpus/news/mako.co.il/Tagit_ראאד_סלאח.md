@@ -1,12 +1,14 @@
 # ראאד סלאח - כל מה שמעניין וחשוב לדעת | mako תגיות
 
+**Source:** [https://www.mako.co.il/Tagit/%D7%A8%D7%90%D7%90%D7%93+%D7%A1%D7%9C%D7%90%D7%97](https://www.mako.co.il/Tagit/%D7%A8%D7%90%D7%90%D7%93+%D7%A1%D7%9C%D7%90%D7%97)
+
 | Field | Value |
 |---|---|
 | Source | Press: mako.co.il |
 | Author / channel | mako.co.il |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.mako.co.il/Tagit/%D7%A8%D7%90%D7%90%D7%93+%D7%A1%D7%9C%D7%90%D7%97 |
+| Original URL | [link](https://www.mako.co.il/Tagit/%D7%A8%D7%90%D7%90%D7%93+%D7%A1%D7%9C%D7%90%D7%97) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

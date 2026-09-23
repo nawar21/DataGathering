@@ -1,14 +1,16 @@
 # اقتحام المستوطنين للأقصى - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114123](http://pls48.net/medianew/?mod=showvideo&ID=1114123) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150323114437/http://pls48.net/medianew/?mod=showvideo&ID=1114123)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-23 (capture) |
+| Date | 2015-03-23 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114123 |
-| Archived from | wayback https://web.archive.org/web/20150323114437id_/http://pls48.net/medianew/?mod=showvideo&ID=1114123 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114123) |
+| Archived from | Wayback capture 20150323114437 |
 | Text origin | extracted from HTML |
 | People mentioned | كمال خطيب |
 | Words | 120 |

@@ -1,14 +1,16 @@
 # تاريخ الحب قد انتهى - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114661](http://pls48.net/medianew/?mod=showvideo&ID=1114661) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150315161104/http://pls48.net/medianew/?mod=showvideo&ID=1114661)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-15 (capture) |
+| Date | 2015-03-15 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114661 |
-| Archived from | wayback https://web.archive.org/web/20150315161104id_/http://pls48.net/medianew/?mod=showvideo&ID=1114661 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114661) |
+| Archived from | Wayback capture 20150315161104 |
 | Text origin | extracted from HTML |
 | People mentioned | كمال خطيب |
 | Words | 127 |

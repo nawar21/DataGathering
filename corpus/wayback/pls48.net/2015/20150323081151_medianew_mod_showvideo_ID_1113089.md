@@ -1,14 +1,16 @@
 # اقتحام الاقصى 24-2-2012 - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1113089](http://pls48.net/medianew/?mod=showvideo&ID=1113089) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150323081151/http://pls48.net/medianew/?mod=showvideo&ID=1113089)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-23 (capture) |
+| Date | 2015-03-23 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1113089 |
-| Archived from | wayback https://web.archive.org/web/20150323081151id_/http://pls48.net/medianew/?mod=showvideo&ID=1113089 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1113089) |
+| Archived from | Wayback capture 20150323081151 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 97 |

@@ -1,14 +1,16 @@
 # كاملا | مهرجان الأقصى في خطر الـ19 - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114459](http://pls48.net/medianew/?mod=showvideo&ID=1114459) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150221194931/http://pls48.net/medianew/?mod=showvideo&ID=1114459)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-02-21 (capture) |
+| Date | 2015-02-21 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114459 |
-| Archived from | wayback https://web.archive.org/web/20150221194931id_/http://pls48.net/medianew/?mod=showvideo&ID=1114459 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114459) |
+| Archived from | Wayback capture 20150221194931 |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح, كمال خطيب |
 | Words | 155 |

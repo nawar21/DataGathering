@@ -1,13 +1,15 @@
 # سفينة نوح ومنبر الأقصى والفرج القريب ||  خطبة الجمعة للشيخ كمال خطيب 05/12/2025 HD
 
+**Source:** [https://www.youtube.com/watch?v=BiXgbIytBL8](https://www.youtube.com/watch?v=BiXgbIytBL8)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-12-12 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=BiXgbIytBL8 |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=BiXgbIytBL8) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

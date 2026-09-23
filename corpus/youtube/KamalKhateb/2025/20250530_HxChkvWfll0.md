@@ -1,13 +1,15 @@
 # بلاد الحرمين بين وميض النار وبين الغليان وعمّا قريب سترون || خطبة الجمعة للشيخ كمال خطيب  HD
 
+**Source:** [https://www.youtube.com/watch?v=HxChkvWfll0](https://www.youtube.com/watch?v=HxChkvWfll0)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-05-30 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=HxChkvWfll0 |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=HxChkvWfll0) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

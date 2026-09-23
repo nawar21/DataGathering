@@ -1,13 +1,15 @@
 # HD "دعوا الصبيان يلعبون بالـسـ..ـلاح"!! || خطبة الجمعة للشيخ كمال خطيب 14/02/2025
 
+**Source:** [https://www.youtube.com/watch?v=mWBYT6ontaw](https://www.youtube.com/watch?v=mWBYT6ontaw)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-02-14 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=mWBYT6ontaw |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=mWBYT6ontaw) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | رائد صلاح, كمال خطيب |

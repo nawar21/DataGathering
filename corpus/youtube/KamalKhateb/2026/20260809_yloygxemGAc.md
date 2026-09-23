@@ -1,13 +1,15 @@
 # من للأقصى إلا أنت ؟؟ (مقطع قصير )
 
+**Source:** [https://www.youtube.com/watch?v=yloygxemGAc](https://www.youtube.com/watch?v=yloygxemGAc)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-08-09 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=yloygxemGAc |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=yloygxemGAc) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | - |

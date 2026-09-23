@@ -1,14 +1,16 @@
 # #المنشد خليل أديب في المسجد الأقصى | #أنشودة قمر& سراج الأقصى - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114595](http://pls48.net/medianew/?mod=showvideo&ID=1114595) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150317191941/http://pls48.net/medianew/?mod=showvideo&ID=1114595)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-17 (capture) |
+| Date | 2015-03-17 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114595 |
-| Archived from | wayback https://web.archive.org/web/20150317191941id_/http://pls48.net/medianew/?mod=showvideo&ID=1114595 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114595) |
+| Archived from | Wayback capture 20150317191941 |
 | Text origin | extracted from HTML |
 | People mentioned | رائد فتحي |
 | Words | 125 |

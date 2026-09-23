@@ -1,13 +1,15 @@
 # HD دعوة للثبات: لا والله لا نقول إلا ما قال الله لا نقيل ولا نحيد  || الشيخ كمال خطيب  24/07/2026HD
 
+**Source:** [https://www.youtube.com/watch?v=QRFzXtxAODg](https://www.youtube.com/watch?v=QRFzXtxAODg)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-07-24 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=QRFzXtxAODg |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=QRFzXtxAODg) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

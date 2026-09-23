@@ -1,12 +1,14 @@
 # الشيخ كمال خطيب Archives - موطني 48
 
+**Source:** [https://www.mawteni48.com/archives/tag/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%83%D9%85%D8%A7%D9%84-%D8%AE%D8%B7%D9%8A%D8%A8](https://www.mawteni48.com/archives/tag/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%83%D9%85%D8%A7%D9%84-%D8%AE%D8%B7%D9%8A%D8%A8)
+
 | Field | Value |
 |---|---|
 | Source | Press: mawteni48.com |
 | Author / channel | mawteni48.com |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.mawteni48.com/archives/tag/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%83%D9%85%D8%A7%D9%84-%D8%AE%D8%B7%D9%8A%D8%A8 |
+| Original URL | [link](https://www.mawteni48.com/archives/tag/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%83%D9%85%D8%A7%D9%84-%D8%AE%D8%B7%D9%8A%D8%A8) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | كمال خطيب |

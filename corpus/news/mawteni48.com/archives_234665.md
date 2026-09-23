@@ -1,12 +1,14 @@
 # الحلقة 20 من "هذه شهادتي" مع فضيلة الشيخ رائد صلاح مع الإعلامي عبد الإله معلواني - موطني 48
 
+**Source:** [https://www.mawteni48.com/archives/234665](https://www.mawteni48.com/archives/234665)
+
 | Field | Value |
 |---|---|
 | Source | Press: mawteni48.com |
 | Author / channel | mawteni48.com |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.mawteni48.com/archives/234665 |
+| Original URL | [link](https://www.mawteni48.com/archives/234665) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح, هاشم عبد الرحمن, خيري إسكندر, عبد الإله معلواني |

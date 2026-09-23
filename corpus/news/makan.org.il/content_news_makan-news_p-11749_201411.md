@@ -1,12 +1,14 @@
 # الافراج عن الشيخ كمال خطيب بشروط مقيدة
 
+**Source:** [https://www.makan.org.il/content/news/makan-news/p-11749/201411/](https://www.makan.org.il/content/news/makan-news/p-11749/201411/)
+
 | Field | Value |
 |---|---|
 | Source | Press: makan.org.il |
 | Author / channel | makan.org.il |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.makan.org.il/content/news/makan-news/p-11749/201411/ |
+| Original URL | [link](https://www.makan.org.il/content/news/makan-news/p-11749/201411/) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | كمال خطيب |

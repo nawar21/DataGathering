@@ -1,14 +1,16 @@
 # #فاصل_قصير | هل تعلم متى بُني الأقصى (1)  - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114665](http://pls48.net/medianew/?mod=showvideo&ID=1114665) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150316215226/http://pls48.net/medianew/?mod=showvideo&ID=1114665)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-16 (capture) |
+| Date | 2015-03-16 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114665 |
-| Archived from | wayback https://web.archive.org/web/20150316215226id_/http://pls48.net/medianew/?mod=showvideo&ID=1114665 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114665) |
+| Archived from | Wayback capture 20150316215226 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 124 |

@@ -1,14 +1,16 @@
 # اقرأ : رحلة الطالبات القطرية - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114291](http://pls48.net/medianew/?mod=showvideo&ID=1114291) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150317020238/http://pls48.net/medianew/?mod=showvideo&ID=1114291)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-17 (capture) |
+| Date | 2015-03-17 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114291 |
-| Archived from | wayback https://web.archive.org/web/20150317020238id_/http://pls48.net/medianew/?mod=showvideo&ID=1114291 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114291) |
+| Archived from | Wayback capture 20150317020238 |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح, كمال خطيب |
 | Words | 106 |

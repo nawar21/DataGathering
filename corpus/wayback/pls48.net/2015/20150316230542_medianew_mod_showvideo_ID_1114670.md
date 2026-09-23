@@ -1,14 +1,16 @@
 # شاهد | حصاد الأسبوع - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://www.pls48.net/medianew/?mod=showvideo&ID=1114670](http://www.pls48.net/medianew/?mod=showvideo&ID=1114670) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150316230542/http://www.pls48.net/medianew/?mod=showvideo&ID=1114670)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-16 (capture) |
+| Date | 2015-03-16 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://www.pls48.net/medianew/?mod=showvideo&ID=1114670 |
-| Archived from | wayback https://web.archive.org/web/20150316230542id_/http://www.pls48.net/medianew/?mod=showvideo&ID=1114670 |
+| Original URL | [link](http://www.pls48.net/medianew/?mod=showvideo&ID=1114670) |
+| Archived from | Wayback capture 20150316230542 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 129 |

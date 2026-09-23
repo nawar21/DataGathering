@@ -1,13 +1,15 @@
 # HD لا تخافوا على الإسلام ولكن خافوا على أنفسكم ||  خطبة الجمعة للشيخ كمال خطيب  01/05/2026
 
+**Source:** [https://www.youtube.com/watch?v=yy0QRboFJfM](https://www.youtube.com/watch?v=yy0QRboFJfM)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-05-01 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=yy0QRboFJfM |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=yy0QRboFJfM) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

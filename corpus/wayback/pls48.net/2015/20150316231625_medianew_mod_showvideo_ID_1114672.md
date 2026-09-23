@@ -1,14 +1,16 @@
 # انا مسلم ليس ارهابي - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://www.pls48.net/medianew/?mod=showvideo&ID=1114672](http://www.pls48.net/medianew/?mod=showvideo&ID=1114672) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150316231625/http://www.pls48.net/medianew/?mod=showvideo&ID=1114672)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-16 (capture) |
+| Date | 2015-03-16 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://www.pls48.net/medianew/?mod=showvideo&ID=1114672 |
-| Archived from | wayback https://web.archive.org/web/20150316231625id_/http://www.pls48.net/medianew/?mod=showvideo&ID=1114672 |
+| Original URL | [link](http://www.pls48.net/medianew/?mod=showvideo&ID=1114672) |
+| Archived from | Wayback capture 20150316231625 |
 | Text origin | extracted from HTML |
 | People mentioned | كمال خطيب |
 | Words | 113 |

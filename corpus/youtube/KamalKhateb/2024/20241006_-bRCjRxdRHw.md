@@ -1,13 +1,15 @@
 # برّ أباك يبرّك ابنك (مقطع قصير )
 
+**Source:** [https://www.youtube.com/watch?v=-bRCjRxdRHw](https://www.youtube.com/watch?v=-bRCjRxdRHw)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2024-10-06 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=-bRCjRxdRHw |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=-bRCjRxdRHw) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | - |

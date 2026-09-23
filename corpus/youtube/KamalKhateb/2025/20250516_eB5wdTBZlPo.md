@@ -1,13 +1,15 @@
 # ذكرى النـ.ـكبة وأطفال غـ.زـة بين مسمار جحا وشوربة المسامير||خطبة الجمعة للشيخ كمال خطيب 16/05/2025
 
+**Source:** [https://www.youtube.com/watch?v=eB5wdTBZlPo](https://www.youtube.com/watch?v=eB5wdTBZlPo)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-05-16 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=eB5wdTBZlPo |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=eB5wdTBZlPo) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

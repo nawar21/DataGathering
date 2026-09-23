@@ -1,13 +1,15 @@
 # HD قسمًا سيجبر الله خاطركم يا أهل غـ،غ ،ـزة || خطبة الجمعة للشيخ كمال خطيب 01/11/2024 HD
 
+**Source:** [https://www.youtube.com/watch?v=fqKRzr5GDjk](https://www.youtube.com/watch?v=fqKRzr5GDjk)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2024-11-01 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=fqKRzr5GDjk |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=fqKRzr5GDjk) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

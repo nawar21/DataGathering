@@ -1,12 +1,14 @@
 # شركة حراء للاستثمار والانشاءات
 
+**Source:** [http://heraa.net](http://heraa.net)
+
 | Field | Value |
 |---|---|
 | Source | Press: heraa.net |
 | Author / channel | heraa.net |
 | Official | no (press) |
 | Type | press article |
-| Original URL | http://heraa.net |
+| Original URL | [link](http://heraa.net) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

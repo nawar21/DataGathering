@@ -1,13 +1,15 @@
 # || نعم،تظاهرنا لنحرج النظام المصري.
 
+**Source:** [https://www.youtube.com/watch?v=rYjot0GBydI](https://www.youtube.com/watch?v=rYjot0GBydI)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-08-03 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=rYjot0GBydI |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=rYjot0GBydI) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | رائد صلاح, كمال خطيب |

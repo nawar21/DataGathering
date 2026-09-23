@@ -1,12 +1,14 @@
 # الرئيسية جديد - موطني 48
 
+**Source:** [https://www.mawteni48.com/](https://www.mawteni48.com/)
+
 | Field | Value |
 |---|---|
 | Source | Press: mawteni48.com |
 | Author / channel | mawteni48.com |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.mawteni48.com/ |
+| Original URL | [link](https://www.mawteni48.com/) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح, كمال خطيب, سليمان أحمد اغبارية, عبد الإله معلواني |

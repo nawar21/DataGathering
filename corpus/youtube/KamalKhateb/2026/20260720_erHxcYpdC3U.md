@@ -1,13 +1,15 @@
 # قرار محكمة الصلح في الناصرة بحق الشيخ كمال الخطيب في ملف هبة الكرامة 20.7.2026 .
 
+**Source:** [https://www.youtube.com/watch?v=erHxcYpdC3U](https://www.youtube.com/watch?v=erHxcYpdC3U)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-07-20 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=erHxcYpdC3U |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=erHxcYpdC3U) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

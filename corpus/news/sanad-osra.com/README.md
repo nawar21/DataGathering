@@ -2,6 +2,6 @@
 
 1 items.
 
-| Date | Title | Author / channel | People | Words |
-|---|---|---|---|---|
-| None | [Parked Domain name on Hostinger DNS system](index.md) | sanad-osra.com |  | 97 |
+| Date | Title | Author / channel | People | Words | Source |
+|---|---|---|---|---|---|
+| None | [Parked Domain name on Hostinger DNS system](index.md) | sanad-osra.com |  | 97 | [original](http://sanad-osra.com) |

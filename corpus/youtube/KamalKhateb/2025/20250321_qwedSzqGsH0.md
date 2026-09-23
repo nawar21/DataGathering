@@ -1,13 +1,15 @@
 # أحذية دخلت التاريخ وأنظمة ستخرج من التاريخ والجغرافيا || خطبة الجمعة للشيخ كمال خطيب 21/03/2025 HD
 
+**Source:** [https://www.youtube.com/watch?v=qwedSzqGsH0](https://www.youtube.com/watch?v=qwedSzqGsH0)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-03-21 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=qwedSzqGsH0 |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=qwedSzqGsH0) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

@@ -1,12 +1,14 @@
 # Israel indicts senior Islamic Movement leader Kamal al-Khatib on 'terrorism' charges | Middle East Eye
 
+**Source:** [https://www.middleeasteye.net/news/israel-indicts-senior-leader-islamic-movement-kamal-al-khatib](https://www.middleeasteye.net/news/israel-indicts-senior-leader-islamic-movement-kamal-al-khatib)
+
 | Field | Value |
 |---|---|
 | Source | Press: middleeasteye.net |
 | Author / channel | middleeasteye.net |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.middleeasteye.net/news/israel-indicts-senior-leader-islamic-movement-kamal-al-khatib |
+| Original URL | [link](https://www.middleeasteye.net/news/israel-indicts-senior-leader-islamic-movement-kamal-al-khatib) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

@@ -1,14 +1,16 @@
 # لا قوة الا بالله - خطبة الجمعة للشيخ كمال خطيب - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114678](http://pls48.net/medianew/?mod=showvideo&ID=1114678) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150318060927/http://pls48.net/medianew/?mod=showvideo&ID=1114678)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-18 (capture) |
+| Date | 2015-03-18 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114678 |
-| Archived from | wayback https://web.archive.org/web/20150318060927id_/http://pls48.net/medianew/?mod=showvideo&ID=1114678 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114678) |
+| Archived from | Wayback capture 20150318060927 |
 | Text origin | extracted from HTML |
 | People mentioned | كمال خطيب |
 | Words | 148 |

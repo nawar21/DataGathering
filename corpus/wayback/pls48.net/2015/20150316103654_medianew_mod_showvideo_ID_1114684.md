@@ -1,14 +1,16 @@
 # قافلة الحرية في الداخل الفلسطيني - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114684](http://pls48.net/medianew/?mod=showvideo&ID=1114684) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150316103654/http://pls48.net/medianew/?mod=showvideo&ID=1114684)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-16 (capture) |
+| Date | 2015-03-16 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114684 |
-| Archived from | wayback https://web.archive.org/web/20150316103654id_/http://pls48.net/medianew/?mod=showvideo&ID=1114684 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114684) |
+| Archived from | Wayback capture 20150316103654 |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح |
 | Words | 142 |

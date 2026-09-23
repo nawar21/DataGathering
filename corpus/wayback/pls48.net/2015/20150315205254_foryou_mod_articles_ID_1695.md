@@ -1,14 +1,16 @@
 # البط المحشي من مطبخ منال العالم - لأجلكِ
 
+**Source:** [http://pls48.net/foryou/?mod=articles&ID=1695](http://pls48.net/foryou/?mod=articles&ID=1695) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150315205254/http://pls48.net/foryou/?mod=articles&ID=1695)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-15 (capture) |
+| Date | 2015-03-15 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/foryou/?mod=articles&ID=1695 |
-| Archived from | wayback https://web.archive.org/web/20150315205254id_/http://pls48.net/foryou/?mod=articles&ID=1695 |
+| Original URL | [link](http://pls48.net/foryou/?mod=articles&ID=1695) |
+| Archived from | Wayback capture 20150315205254 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 375 |

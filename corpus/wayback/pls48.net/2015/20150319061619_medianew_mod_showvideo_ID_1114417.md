@@ -1,14 +1,16 @@
 # حملة توزيع الغذاء والدواء في غزة من فلسطينيو الداخل - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114417](http://pls48.net/medianew/?mod=showvideo&ID=1114417) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150319061619/http://pls48.net/medianew/?mod=showvideo&ID=1114417)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-19 (capture) |
+| Date | 2015-03-19 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114417 |
-| Archived from | wayback https://web.archive.org/web/20150319061619id_/http://pls48.net/medianew/?mod=showvideo&ID=1114417 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114417) |
+| Archived from | Wayback capture 20150319061619 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 133 |

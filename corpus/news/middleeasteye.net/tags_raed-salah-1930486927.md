@@ -1,12 +1,14 @@
 # Raed Salah - Latest news, videos and opinion | Middle East Eye
 
+**Source:** [https://www.middleeasteye.net/tags/raed-salah-1930486927](https://www.middleeasteye.net/tags/raed-salah-1930486927)
+
 | Field | Value |
 |---|---|
 | Source | Press: middleeasteye.net |
 | Author / channel | middleeasteye.net |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.middleeasteye.net/tags/raed-salah-1930486927 |
+| Original URL | [link](https://www.middleeasteye.net/tags/raed-salah-1930486927) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

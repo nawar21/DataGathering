@@ -1,13 +1,15 @@
 # HD النظرية العمرية في معرفة الرجال || الشيخ كمال خطيب  17/07/2026 HD
 
+**Source:** [https://www.youtube.com/watch?v=QWiAZUtATEw](https://www.youtube.com/watch?v=QWiAZUtATEw)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-07-17 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=QWiAZUtATEw |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=QWiAZUtATEw) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

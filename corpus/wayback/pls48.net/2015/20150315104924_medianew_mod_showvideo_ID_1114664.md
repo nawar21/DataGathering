@@ -1,14 +1,16 @@
 # ممثل كوميدي أمريكي يبرر حرق معاذ الكساسبة ويفضح أمريكا - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114664](http://pls48.net/medianew/?mod=showvideo&ID=1114664) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150315104924/http://pls48.net/medianew/?mod=showvideo&ID=1114664)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-15 (capture) |
+| Date | 2015-03-15 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114664 |
-| Archived from | wayback https://web.archive.org/web/20150315104924id_/http://pls48.net/medianew/?mod=showvideo&ID=1114664 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114664) |
+| Archived from | Wayback capture 20150315104924 |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح |
 | Words | 116 |

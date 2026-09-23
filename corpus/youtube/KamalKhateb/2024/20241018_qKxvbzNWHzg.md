@@ -1,13 +1,15 @@
 # HD لا تخافوا على دينكم ،خافوا على أنفسكم || خطبة الجمعة للشيخ كمال خطيب 18/10/2024 HD
 
+**Source:** [https://www.youtube.com/watch?v=qKxvbzNWHzg](https://www.youtube.com/watch?v=qKxvbzNWHzg)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2024-10-18 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=qKxvbzNWHzg |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=qKxvbzNWHzg) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

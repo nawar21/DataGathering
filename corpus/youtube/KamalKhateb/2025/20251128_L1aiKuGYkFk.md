@@ -1,13 +1,15 @@
 # HD لو كانت همومك مثل السدود فعليك بأواخر سورة هود ||  خطبة الجمعة للشيخ كمال خطيب 28/11/2025 HD
 
+**Source:** [https://www.youtube.com/watch?v=L1aiKuGYkFk](https://www.youtube.com/watch?v=L1aiKuGYkFk)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-11-28 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=L1aiKuGYkFk |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=L1aiKuGYkFk) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

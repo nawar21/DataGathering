@@ -1,14 +1,16 @@
 # الرضا بقضاء الله - الشيخ حسام أبوليل - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://www.pls48.net/medianew/?mod=showvideo&ID=1114668](http://www.pls48.net/medianew/?mod=showvideo&ID=1114668) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150316224250/http://www.pls48.net/medianew/?mod=showvideo&ID=1114668)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-16 (capture) |
+| Date | 2015-03-16 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://www.pls48.net/medianew/?mod=showvideo&ID=1114668 |
-| Archived from | wayback https://web.archive.org/web/20150316224250id_/http://www.pls48.net/medianew/?mod=showvideo&ID=1114668 |
+| Original URL | [link](http://www.pls48.net/medianew/?mod=showvideo&ID=1114668) |
+| Archived from | Wayback capture 20150316224250 |
 | Text origin | extracted from HTML |
 | People mentioned | كمال خطيب |
 | Words | 121 |

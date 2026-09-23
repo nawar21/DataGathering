@@ -1,14 +1,16 @@
 # بخار الوجه المنزلي للعناية بالبشرة - لأجلكِ
 
+**Source:** [http://pls48.net/foryou/?mod=articles&ID=1550](http://pls48.net/foryou/?mod=articles&ID=1550) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150221171843/http://pls48.net/foryou/?mod=articles&ID=1550)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-02-21 (capture) |
+| Date | 2015-02-21 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/foryou/?mod=articles&ID=1550 |
-| Archived from | wayback https://web.archive.org/web/20150221171843id_/http://pls48.net/foryou/?mod=articles&ID=1550 |
+| Original URL | [link](http://pls48.net/foryou/?mod=articles&ID=1550) |
+| Archived from | Wayback capture 20150221171843 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 467 |

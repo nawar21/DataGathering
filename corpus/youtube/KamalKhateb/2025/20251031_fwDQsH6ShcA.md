@@ -1,13 +1,15 @@
 # HDهم يراهنون على وعد ترامب ونحن نراهن على وعد الربّ سبحانه  ||  خطبة الجمعة للشيخ كمال خطيب
 
+**Source:** [https://www.youtube.com/watch?v=fwDQsH6ShcA](https://www.youtube.com/watch?v=fwDQsH6ShcA)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-10-31 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=fwDQsH6ShcA |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=fwDQsH6ShcA) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

@@ -1,13 +1,15 @@
 # HD الصليبيون الجدد: ماذا يخفون تحت ربطات العنق الزاهية؟  ||  خطبة الجمعة للشيخ كمال خطيب 12/09/2025
 
+**Source:** [https://www.youtube.com/watch?v=4GnPQXOLNYo](https://www.youtube.com/watch?v=4GnPQXOLNYo)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-09-12 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=4GnPQXOLNYo |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=4GnPQXOLNYo) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

@@ -1,13 +1,15 @@
 # HD يا صاحب الذوق الرفيع، حبيبي أنت ||  خطبة الجمعة للشيخ كمال خطيب 2/1/2026
 
+**Source:** [https://www.youtube.com/watch?v=S_KTOzxRIjA](https://www.youtube.com/watch?v=S_KTOzxRIjA)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-01-02 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=S_KTOzxRIjA |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=S_KTOzxRIjA) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

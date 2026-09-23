@@ -2,6 +2,6 @@
 
 1 items.
 
-| Date | Title | Author / channel | People | Words |
-|---|---|---|---|---|
-| None | [فلسطينيو48](index.md) | pls48.net |  | 293 |
+| Date | Title | Author / channel | People | Words | Source |
+|---|---|---|---|---|---|
+| None | [فلسطينيو48](index.md) | pls48.net |  | 293 | [original](https://pls48.net/) |

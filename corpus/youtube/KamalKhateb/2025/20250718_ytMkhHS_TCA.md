@@ -1,13 +1,15 @@
 # HD مصطلحات من قاموس العزة والشموخ  ||  خطبة الجمعة للشيخ كمال خطيب 18/07/2025 HD
 
+**Source:** [https://www.youtube.com/watch?v=ytMkhHS_TCA](https://www.youtube.com/watch?v=ytMkhHS_TCA)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-07-18 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=ytMkhHS_TCA |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=ytMkhHS_TCA) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

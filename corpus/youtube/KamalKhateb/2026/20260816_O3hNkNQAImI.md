@@ -1,13 +1,15 @@
 # لا عزاء لليائسين والمحبطين ولا للطرشان والعميان (مقطع قصير )
 
+**Source:** [https://www.youtube.com/watch?v=O3hNkNQAImI](https://www.youtube.com/watch?v=O3hNkNQAImI)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-08-16 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=O3hNkNQAImI |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=O3hNkNQAImI) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | - |

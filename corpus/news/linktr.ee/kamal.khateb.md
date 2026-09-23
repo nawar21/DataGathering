@@ -1,12 +1,14 @@
 # kamal.khateb Official: TikTok, Instagram, Facebook, Twitter | Linktree
 
+**Source:** [https://linktr.ee/kamal.khateb](https://linktr.ee/kamal.khateb)
+
 | Field | Value |
 |---|---|
 | Source | Press: linktr.ee |
 | Author / channel | linktr.ee |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://linktr.ee/kamal.khateb |
+| Original URL | [link](https://linktr.ee/kamal.khateb) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

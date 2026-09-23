@@ -1,14 +1,16 @@
 # افتتاح معرض سوفكس للصناعات العسكرية في عمان - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114327](http://pls48.net/medianew/?mod=showvideo&ID=1114327) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150317154256/http://pls48.net/medianew/?mod=showvideo&ID=1114327)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-17 (capture) |
+| Date | 2015-03-17 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114327 |
-| Archived from | wayback https://web.archive.org/web/20150317154256id_/http://pls48.net/medianew/?mod=showvideo&ID=1114327 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114327) |
+| Archived from | Wayback capture 20150317154256 |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح |
 | Words | 117 |

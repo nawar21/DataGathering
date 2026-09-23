@@ -1,14 +1,16 @@
 # مهرجان الاقصى فى خطر نصره لخير البشر - 21-9-2012  - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1113318](http://pls48.net/medianew/?mod=showvideo&ID=1113318) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150319212315/http://pls48.net/medianew/?mod=showvideo&ID=1113318)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-19 (capture) |
+| Date | 2015-03-19 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1113318 |
-| Archived from | wayback https://web.archive.org/web/20150319212315id_/http://pls48.net/medianew/?mod=showvideo&ID=1113318 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1113318) |
+| Archived from | Wayback capture 20150319212315 |
 | Text origin | extracted from HTML |
 | People mentioned | رائد صلاح, كمال خطيب |
 | Words | 137 |

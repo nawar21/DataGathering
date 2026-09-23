@@ -1,12 +1,14 @@
 # Adalah and Mizan Represent Sheikh Kamal Khatib in Court: Testifying Against Allegations of Incitement to Violence - مؤسسة الميزان لحقوق الانسان
 
+**Source:** [https://meezaan.org/en/adalah-and-mizan-represent-sheikh-kamal-khatib-in-court-testifying-against-allegations-of-incitement-to-violence/](https://meezaan.org/en/adalah-and-mizan-represent-sheikh-kamal-khatib-in-court-testifying-against-allegations-of-incitement-to-violence/)
+
 | Field | Value |
 |---|---|
 | Source | Press: meezaan.org |
 | Author / channel | meezaan.org |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://meezaan.org/en/adalah-and-mizan-represent-sheikh-kamal-khatib-in-court-testifying-against-allegations-of-incitement-to-violence/ |
+| Original URL | [link](https://meezaan.org/en/adalah-and-mizan-represent-sheikh-kamal-khatib-in-court-testifying-against-allegations-of-incitement-to-violence/) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

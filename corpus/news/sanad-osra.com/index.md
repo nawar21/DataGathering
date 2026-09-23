@@ -1,12 +1,14 @@
 # Parked Domain name on Hostinger DNS system
 
+**Source:** [http://sanad-osra.com](http://sanad-osra.com)
+
 | Field | Value |
 |---|---|
 | Source | Press: sanad-osra.com |
 | Author / channel | sanad-osra.com |
 | Official | no (press) |
 | Type | press article |
-| Original URL | http://sanad-osra.com |
+| Original URL | [link](http://sanad-osra.com) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

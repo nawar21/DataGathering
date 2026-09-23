@@ -1,12 +1,14 @@
 # Israel Arrests Muslim Leader Ra'ad Salah on Suspicion of Inciting to Terror - Israel News
 
+**Source:** [https://www.haaretz.com/israel-news/israel-arrests-muslim-leader-ra-ad-salah-on-suspicion-of-inciting-to-terror-1.5442969](https://www.haaretz.com/israel-news/israel-arrests-muslim-leader-ra-ad-salah-on-suspicion-of-inciting-to-terror-1.5442969)
+
 | Field | Value |
 |---|---|
 | Source | Press: haaretz.com |
 | Author / channel | haaretz.com |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.haaretz.com/israel-news/israel-arrests-muslim-leader-ra-ad-salah-on-suspicion-of-inciting-to-terror-1.5442969 |
+| Original URL | [link](https://www.haaretz.com/israel-news/israel-arrests-muslim-leader-ra-ad-salah-on-suspicion-of-inciting-to-terror-1.5442969) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

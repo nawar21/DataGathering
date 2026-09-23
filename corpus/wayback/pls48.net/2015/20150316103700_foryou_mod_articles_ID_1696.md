@@ -1,14 +1,16 @@
 # طريقة عمل النمورة- الهريسة - لأجلكِ
 
+**Source:** [http://pls48.net/foryou/?mod=articles&ID=1696](http://pls48.net/foryou/?mod=articles&ID=1696) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150316103700/http://pls48.net/foryou/?mod=articles&ID=1696)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-16 (capture) |
+| Date | 2015-03-16 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/foryou/?mod=articles&ID=1696 |
-| Archived from | wayback https://web.archive.org/web/20150316103700id_/http://pls48.net/foryou/?mod=articles&ID=1696 |
+| Original URL | [link](http://pls48.net/foryou/?mod=articles&ID=1696) |
+| Archived from | Wayback capture 20150316103700 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 296 |

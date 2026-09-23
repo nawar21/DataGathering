@@ -1,12 +1,14 @@
 # ראאד סלאח
 
+**Source:** [https://www.ynet.co.il/topics/%D7%A8%D7%90%D7%90%D7%93_%D7%A1%D7%9C%D7%90%D7%97](https://www.ynet.co.il/topics/%D7%A8%D7%90%D7%90%D7%93_%D7%A1%D7%9C%D7%90%D7%97)
+
 | Field | Value |
 |---|---|
 | Source | Press: ynet.co.il |
 | Author / channel | ynet.co.il |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.ynet.co.il/topics/%D7%A8%D7%90%D7%90%D7%93_%D7%A1%D7%9C%D7%90%D7%97 |
+| Original URL | [link](https://www.ynet.co.il/topics/%D7%A8%D7%90%D7%90%D7%93_%D7%A1%D7%9C%D7%90%D7%97) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | - |

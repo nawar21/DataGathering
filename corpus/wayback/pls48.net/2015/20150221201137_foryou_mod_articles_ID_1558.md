@@ -1,14 +1,16 @@
 # حكاية ريم..انتصار على المرض ومشروع أمل - لأجلكِ
 
+**Source:** [http://pls48.net/foryou/?mod=articles&ID=1558](http://pls48.net/foryou/?mod=articles&ID=1558) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150221201137/http://pls48.net/foryou/?mod=articles&ID=1558)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-02-21 (capture) |
+| Date | 2015-02-21 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/foryou/?mod=articles&ID=1558 |
-| Archived from | wayback https://web.archive.org/web/20150221201137id_/http://pls48.net/foryou/?mod=articles&ID=1558 |
+| Original URL | [link](http://pls48.net/foryou/?mod=articles&ID=1558) |
+| Archived from | Wayback capture 20150221201137 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 512 |

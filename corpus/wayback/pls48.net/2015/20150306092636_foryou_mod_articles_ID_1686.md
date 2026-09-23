@@ -1,14 +1,16 @@
 # كيف تنمين الحوار الزوجي ؟ - لأجلكِ
 
+**Source:** [http://pls48.net:80/foryou/?mod=articles&ID=1686](http://pls48.net:80/foryou/?mod=articles&ID=1686) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150306092636/http://pls48.net:80/foryou/?mod=articles&ID=1686)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-06 (capture) |
+| Date | 2015-03-06 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net:80/foryou/?mod=articles&ID=1686 |
-| Archived from | wayback https://web.archive.org/web/20150306092636id_/http://pls48.net:80/foryou/?mod=articles&ID=1686 |
+| Original URL | [link](http://pls48.net:80/foryou/?mod=articles&ID=1686) |
+| Archived from | Wayback capture 20150306092636 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 342 |

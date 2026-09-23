@@ -1,13 +1,15 @@
 # HD لحم لحم بينما أطفال غـ.زـة يصرخون خبز خبز!!! ||  خطبة الجمعة للشيخ كمال خطيب 15/08/2025   HD
 
+**Source:** [https://www.youtube.com/watch?v=YLLptIIIK7E](https://www.youtube.com/watch?v=YLLptIIIK7E)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-08-15 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=YLLptIIIK7E |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=YLLptIIIK7E) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

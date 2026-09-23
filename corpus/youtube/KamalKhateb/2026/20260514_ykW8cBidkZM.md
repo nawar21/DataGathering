@@ -1,13 +1,15 @@
 # النيابة العامة الإسرائيـ..ـلية تطالب بحبس الشيخ كمال خطيب لمدة 40-50 شهرًا ..13/5/2026
 
+**Source:** [https://www.youtube.com/watch?v=ykW8cBidkZM](https://www.youtube.com/watch?v=ykW8cBidkZM)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-05-14 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=ykW8cBidkZM |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=ykW8cBidkZM) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

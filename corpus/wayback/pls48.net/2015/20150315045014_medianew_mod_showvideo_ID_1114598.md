@@ -1,14 +1,16 @@
 # الرسم بالرمل مهرجان ميراثنا - تركيا - pls48 -tv شاشة موقع فلسطينيو48
 
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114598](http://pls48.net/medianew/?mod=showvideo&ID=1114598) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150315045014/http://pls48.net/medianew/?mod=showvideo&ID=1114598)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-15 (capture) |
+| Date | 2015-03-15 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net/medianew/?mod=showvideo&ID=1114598 |
-| Archived from | wayback https://web.archive.org/web/20150315045014id_/http://pls48.net/medianew/?mod=showvideo&ID=1114598 |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114598) |
+| Archived from | Wayback capture 20150315045014 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 132 |

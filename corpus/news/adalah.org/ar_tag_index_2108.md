@@ -1,12 +1,14 @@
 # الشيخ كمال خطيب - عدالة
 
+**Source:** [https://www.adalah.org/ar/tag/index/2108](https://www.adalah.org/ar/tag/index/2108)
+
 | Field | Value |
 |---|---|
 | Source | Press: adalah.org |
 | Author / channel | adalah.org |
 | Official | no (press) |
 | Type | press article |
-| Original URL | https://www.adalah.org/ar/tag/index/2108 |
+| Original URL | [link](https://www.adalah.org/ar/tag/index/2108) |
 | Archived from | live |
 | Text origin | extracted from HTML |
 | People mentioned | كمال خطيب |

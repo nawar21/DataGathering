@@ -1,13 +1,15 @@
 # ولا تهنوا ولا تحزنوا ||  خطبة الجمعة للشيخ كمال خطيب  17/04/2026 HD
 
+**Source:** [https://www.youtube.com/watch?v=GDOMyGFXvUs](https://www.youtube.com/watch?v=GDOMyGFXvUs)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-04-17 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=GDOMyGFXvUs |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=GDOMyGFXvUs) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

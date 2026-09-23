@@ -1,13 +1,15 @@
 # hd حكام الإمارات، بناة المعبد الإبراهيمي: أفٍ لكم ولما تعبدون |خطبة الجمعة للشيخ كمال خطيب 13/06/25
 
+**Source:** [https://www.youtube.com/watch?v=KVZwZJhq1do](https://www.youtube.com/watch?v=KVZwZJhq1do)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2025-06-13 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=KVZwZJhq1do |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=KVZwZJhq1do) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

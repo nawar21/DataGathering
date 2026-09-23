@@ -1,14 +1,16 @@
 # 7 نصائح لإطعام الطفل الصعب الإرضاء - لأجلكِ
 
+**Source:** [http://pls48.net:80/foryou/?mod=articles&ID=1683](http://pls48.net:80/foryou/?mod=articles&ID=1683) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20150302213829/http://pls48.net:80/foryou/?mod=articles&ID=1683)
+
 | Field | Value |
 |---|---|
 | Source | Wayback: pls48.net |
-| Date | 2015-03-02 (capture) |
+| Date | 2015-03-02 |
 | Author / channel | pls48.net |
 | Official | yes (pre-ban official outlet) |
 | Type | archived web page |
-| Original URL | http://pls48.net:80/foryou/?mod=articles&ID=1683 |
-| Archived from | wayback https://web.archive.org/web/20150302213829id_/http://pls48.net:80/foryou/?mod=articles&ID=1683 |
+| Original URL | [link](http://pls48.net:80/foryou/?mod=articles&ID=1683) |
+| Archived from | Wayback capture 20150302213829 |
 | Text origin | extracted from HTML |
 | People mentioned | - |
 | Words | 466 |

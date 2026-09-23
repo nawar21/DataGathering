@@ -1,13 +1,15 @@
 # HD في ذكرى فتح القسطنطينية : أمجاد ستعود  || خطبة الجمعة للشيخ كمال خطيب  29/05/2026
 
+**Source:** [https://www.youtube.com/watch?v=UJXQhpBcaA4](https://www.youtube.com/watch?v=UJXQhpBcaA4)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-05-29 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=UJXQhpBcaA4 |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=UJXQhpBcaA4) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |

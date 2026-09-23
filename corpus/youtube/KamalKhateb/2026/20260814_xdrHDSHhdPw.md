@@ -1,13 +1,15 @@
 # hd عربدة ولا أبا بكر لها ||  خطبة الجمعة للشيخ كمال خطيب  14/08/2026 hd
 
+**Source:** [https://www.youtube.com/watch?v=xdrHDSHhdPw](https://www.youtube.com/watch?v=xdrHDSHhdPw)
+
 | Field | Value |
 |---|---|
 | Source | YouTube: Kamal Khateb |
 | Date | 2026-08-14 |
 | Author / channel | Kamal Khateb |
 | Official | yes |
-| Type | video (audio archived) |
-| Original URL | https://www.youtube.com/watch?v=xdrHDSHhdPw |
+| Type | video transcript |
+| Original URL | [link](https://www.youtube.com/watch?v=xdrHDSHhdPw) |
 | Archived from | live |
 | Text origin | YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed) |
 | People mentioned | كمال خطيب |
