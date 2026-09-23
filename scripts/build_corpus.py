@@ -1,4 +1,4 @@
-"""Build a readable, browsable text corpus (corpus/) from everything collected in archive/_raw.
+"""Build a readable, browsable text corpus (corpus/) from the text-only store (archive/text).
 
 Every item becomes one Markdown file with a metadata header (source URL, date, author/channel,
 official flag, people mentioned). Index pages (README.md) are generated at every folder level so
@@ -17,10 +17,9 @@ import sqlite3
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from bs4 import BeautifulSoup
+from textstore import TEXT, read_jsonl
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "archive" / "_raw"
 OUT = ROOT / "corpus"
 DB = ROOT / "data" / "corpus.db"
 
@@ -63,18 +62,6 @@ def people_in(*texts):
 ITEMS = []  # metadata rows for index.csv / indexes / db
 
 
-def html_text(h):
-    soup = BeautifulSoup(h or "", "html.parser")
-    for tag in soup(["script", "style", "iframe", "noscript"]):
-        tag.decompose()
-    for br in soup.find_all("br"):
-        br.replace_with("\n")
-    blocks = [b.get_text(" ", strip=True) for b in soup.find_all(["p", "h1", "h2", "h3", "h4", "li", "blockquote"])]
-    blocks = [b for b in blocks if b]
-    txt = "\n\n".join(blocks) if blocks else soup.get_text("\n", strip=True)
-    return re.sub(r"\n{3,}", "\n\n", txt).strip()
-
-
 def esc(s):
     return (s or "").replace("|", "\\|").replace("\n", " ").strip()
 
@@ -86,9 +73,11 @@ def write_item(rel, meta, body):
     meta["people"] = people_in(meta.get("title"), body)
     meta["words"] = len(body.split())
     meta["file"] = rel
-    head = [f"# {meta.get('title') or '(untitled)'}", ""]
+    src = meta.get("url")
+    head = [f"# {meta.get('title') or '(untitled)'}", "",
+            f"**Source:** [{src}]({src})" + (f" · **Archived copy:** [Wayback Machine]({meta['archive_url']})" if meta.get("archive_url") else ""), ""]
     rows = [("Source", meta["source"]), ("Date", meta.get("date")), ("Author / channel", meta.get("author")),
-            ("Official", meta.get("official")), ("Type", meta.get("type")), ("Original URL", meta.get("url")),
+            ("Official", meta.get("official")), ("Type", meta.get("type")), ("Original URL", f"[link]({src})" if src else None),
             ("Archived from", meta.get("archived_from")), ("Text origin", meta.get("text_origin")),
             ("People mentioned", ", ".join(PEOPLE[p][0] for p in meta["people"]) or "-"), ("Words", meta["words"])]
     head += ["| Field | Value |", "|---|---|"] + [f"| {k} | {esc(str(v))} |" for k, v in rows if v not in (None, "")]
@@ -97,124 +86,64 @@ def write_item(rel, meta, body):
     ITEMS.append(meta)
 
 
-# --- sources ----------------------------------------------------------------------------------
+# --- sources (all read from archive/text) ---------------------------------------------------
 
 YT_OFFICIAL = {"KamalKhateb": "yes", "pls48TV": "yes", "mawteni48": "unclear (successor outlet)",
                "QPRESSN": "unclear", "ahrrarr": "no (unofficial re-upload)", "waelawadegy": "no (unofficial re-upload)"}
 
 
-def vtt_to_text(path, url):
-    """Collapse YouTube rolling auto-captions into timestamped paragraphs (one per ~60s)."""
-    lines, cur_t = [], None
-    auto = False
-    raw = open(path, encoding="utf-8").read()
-    for cue in raw.split("\n\n"):
-        m = re.search(r"(\d\d):(\d\d):(\d\d)\.\d+ -->", cue)
-        if not m:
-            continue
-        t = int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3])
-        for ln in cue.split("\n")[1:]:
-            if "<c>" in ln or "</c>" in ln:
-                auto = True
-                lines.append((t, re.sub(r"<[^>]+>", "", ln).strip()))
-            elif not auto and ln.strip() and "-->" not in ln:
-                lines.append((t, ln.strip()))
-    out, prev, block, block_t = [], None, [], None
-    for t, ln in lines:
-        if not ln or ln == prev:
-            continue
-        prev = ln
-        if block_t is None:
-            block_t = t
-        block.append(ln)
-        if t - block_t >= 60:
-            out.append((block_t, " ".join(block)))
-            block, block_t = [], None
-    if block:
-        out.append((block_t, " ".join(block)))
-    fmt = lambda s: f"{s // 3600:02d}:{s % 3600 // 60:02d}:{s % 60:02d}"
-    return "\n\n".join(f"**[{fmt(t)}]({url}&t={t}s)** {txt}" for t, txt in out)
+def fmt_t(sec):
+    return f"{sec // 3600:02d}:{sec % 3600 // 60:02d}:{sec % 60:02d}"
 
 
 def build_youtube():
-    for info_path in glob.glob(str(RAW / "youtube" / "*" / "*.info.json")):
-        info = json.load(open(info_path, encoding="utf-8"))
-        if info.get("_type") == "playlist":
-            continue
-        base = info_path[: -len(".info.json")]
-        handle = (info.get("uploader_id") or info.get("channel") or "unknown").lstrip("@")
-        url = info.get("webpage_url") or f"https://www.youtube.com/watch?v={info['id']}"
-        vtts = glob.glob(glob.escape(base) + ".ar*.vtt")
-        if vtts:
-            body, origin = vtt_to_text(vtts[0], url), "YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed)"
+    for p in glob.glob(str(TEXT / "youtube" / "*" / "*.json")):
+        v = json.load(open(p, encoding="utf-8"))
+        url = v["url"]
+        if v["segments"]:
+            body = "\n\n".join(f"**[{fmt_t(t)}]({url}&t={t}s)** {txt}" for t, txt in v["segments"])
+            origin = "YouTube Arabic captions (auto-generated unless uploader-provided; unreviewed)"
         else:
-            body, origin = "_No captions available yet; pending Whisper transcription._", "none yet"
-        desc = (info.get("description") or "").strip()
+            body, origin = "_No captions on YouTube for this video._", "none"
+        desc = (v.get("description") or "").strip()
         if desc:
             body = f"**Video description:**\n\n{desc}\n\n---\n\n**Transcript:**\n\n{body}"
-        d = info.get("upload_date") or "00000000"
-        write_item(f"youtube/{handle}/{d[:4]}/{d}_{info['id']}.md", {
-            "source": f"YouTube: {info.get('channel')}", "title": info.get("title"), "date": f"{d[:4]}-{d[4:6]}-{d[6:]}",
-            "author": info.get("channel"), "official": YT_OFFICIAL.get(handle, "unclear"), "type": "video (audio archived)",
+        d = v.get("upload_date") or "00000000"
+        write_item(f"youtube/{v['handle']}/{d[:4]}/{d}_{v['id']}.md", {
+            "source": f"YouTube: {v.get('channel')}", "title": v.get("title"), "date": f"{d[:4]}-{d[4:6]}-{d[6:]}",
+            "author": v.get("channel"), "official": YT_OFFICIAL.get(v["handle"], "unclear"), "type": "video transcript",
             "url": url, "archived_from": "live", "text_origin": origin,
-            "duration_min": round((info.get("duration") or 0) / 60),
-            "audio_file": str(Path(base + ".opus").relative_to(ROOT)) if Path(base + ".opus").exists() else "",
+            "duration_min": round((v.get("duration") or 0) / 60),
         }, body)
 
 
 def build_mawteni48():
-    seen = set()
-    for f in sorted(glob.glob(str(RAW / "mawteni48" / "posts" / "*.json"))):
-        for p in json.load(open(f, encoding="utf-8"))["posts"]:
-            if p["id"] in seen:
-                continue
-            seen.add(p["id"])
-            title = BeautifulSoup(p["title"]["rendered"], "html.parser").get_text()
-            author = p.get("author_name") or (p.get("yoast_head_json") or {}).get("author")
-            cats = p.get("category_name") or ""
-            if isinstance(cats, list):
-                cats = ", ".join(map(str, cats))
-            d = p["date"][:10]
-            write_item(f"mawteni48/{d[:4]}/{d[:7]}/{d}_{p['id']}.md", {
-                "source": "Mawteni48 (موطني 48)", "title": title, "date": d, "author": author,
-                "official": "unclear (successor outlet)", "type": f"article [{cats}]" if cats else "article",
-                "url": p["link"], "archived_from": "live (WordPress API)", "text_origin": "publisher HTML",
-            }, html_text(p["content"]["rendered"]))
+    for p in read_jsonl(TEXT / "mawteni48.jsonl.gz"):
+        d = p["date"][:10]
+        write_item(f"mawteni48/{d[:4]}/{d[:7]}/{d}_{p['id']}.md", {
+            "source": "Mawteni48 (موطني 48)", "title": p["title"], "date": d, "author": p.get("author"),
+            "official": "unclear (successor outlet)", "type": f"article [{p['categories']}]" if p.get("categories") else "article",
+            "url": p["url"], "archived_from": "live (WordPress API)", "text_origin": "publisher HTML",
+        }, p["text"])
 
 
 def build_telegram():
-    for f in glob.glob(str(RAW / "telegram" / "*.jsonl")):
+    for f in glob.glob(str(TEXT / "telegram" / "*.jsonl")):
         ch = Path(f).stem
         by_month = defaultdict(list)
-        for line in open(f, encoding="utf-8"):
-            r = json.loads(line)
+        for r in read_jsonl(f):
             by_month[(r["date"] or "0000-00")[:7]].append(r)
         for month, posts in by_month.items():
             posts.sort(key=lambda r: r["id"])
             body = "\n\n---\n\n".join(
                 f"### [{r['date'][:16].replace('T', ' ') if r['date'] else '?'}]({r['url']})\n\n{r['text'] or '_(media only)_'}"
-                + (f"\n\nMedia: {', '.join(r['media'])}" if r["media"] else "") for r in posts)
+                + (f"\n\nMedia: " + ", ".join(f"[{i + 1}]({m})" for i, m in enumerate(r["media"])) if r["media"] else "") for r in posts)
             write_item(f"telegram/{ch}/{month[:4]}/{month}.md", {
                 "source": f"Telegram: t.me/{ch}", "title": f"t.me/{ch}: {len(posts)} posts, {month}", "date": month,
                 "author": ch, "official": "yes" if ch == "kamalkhatib" else "unclear", "type": "telegram posts (month)",
-                "url": f"https://t.me/s/{ch}", "archived_from": "live (public web preview)", "text_origin": "post text",
+                "url": f"https://t.me/s/{ch}?before={posts[-1]['id'] + 1}", "archived_from": "live (public web preview)",
+                "text_origin": "post text",
             }, body)
-
-
-def extract_main(html_bytes, url):
-    try:
-        import trafilatura
-        t = trafilatura.extract(html_bytes, url=url, include_comments=False, include_tables=True, favor_recall=True)
-        if t:
-            return t
-    except Exception:
-        pass
-    return html_text(html_bytes.decode("utf-8", "replace") if isinstance(html_bytes, bytes) else html_bytes)
-
-
-def page_title(html_bytes):
-    m = re.search(rb"<title[^>]*>(.*?)</title>", html_bytes, re.S | re.I)
-    return BeautifulSoup(m.group(1), "html.parser").get_text().strip() if m else None
 
 
 def url_date(url):
@@ -222,56 +151,58 @@ def url_date(url):
     return f"{m[1]}-{int(m[2]):02d}-{int(m[3]):02d}" if m else None
 
 
+def slug(url, n=120):
+    from urllib.parse import unquote, urlsplit
+    u = urlsplit(url)
+    path = unquote(u.path).strip("/").replace("/", "_") + ("_" + unquote(u.query) if u.query else "")
+    return ("".join(c if c.isalnum() or c in "-_." else "_" for c in path)[:n]) or "index"
+
+
 def build_news():
-    for log, arch in [(ROOT / "logs" / "news.csv", "live"), (ROOT / "logs" / "news_wayback.csv", "wayback")]:
-        if not log.exists():
+    for r in read_jsonl(TEXT / "news.jsonl"):
+        if len(r["text"] or "") < 200:
             continue
-        for r in csv.DictReader(open(log, encoding="utf-8")):
-            if not r["local_path"] or r["http_status"] != "200":
-                continue
-            raw = (ROOT / r["local_path"]).read_bytes()
-            body = extract_main(raw, r["url"])
-            if len(body) < 200:
-                continue
-            host = Path(r["local_path"]).parent.name
-            write_item(f"news/{host}/{Path(r['local_path']).stem[:120]}.md", {
-                "source": f"Press: {host}", "title": page_title(raw), "date": url_date(r["url"]),
-                "author": host, "official": "no (press)", "type": "press article", "url": r["url"],
-                "archived_from": arch, "text_origin": "extracted from HTML",
-            }, body)
+        host = __import__("urllib.parse").parse.urlsplit(r["url"]).netloc.removeprefix("www.")
+        write_item(f"news/{host}/{slug(r['url'])}.md", {
+            "source": f"Press: {host}", "title": r.get("title"), "date": url_date(r["url"]),
+            "author": host, "official": "no (press)", "type": "press article", "url": r["url"],
+            "archive_url": r.get("wayback_url"), "archived_from": r["archived_from"], "text_origin": "extracted from HTML",
+        }, r["text"])
 
 
 def build_wayback():
     seen_hash = set()
-    for log in glob.glob(str(ROOT / "logs" / "wayback_*.csv")):
-        for r in csv.DictReader(open(log, encoding="utf-8")):
-            if "html" not in (r["mimetype"] or ""):
-                continue
-            p = ROOT / r["local_path"]
-            if not p.exists():
-                continue
-            raw = p.read_bytes()
-            body = extract_main(raw, r["original"])
+    for f in glob.glob(str(TEXT / "wayback" / "*.jsonl")):
+        domain = Path(f).stem
+        for r in read_jsonl(f):
+            body = r["text"] or ""
             h = hashlib.sha1(body.encode()).hexdigest()
             if len(body) < 300 or h in seen_hash:  # skip nav/boilerplate and exact duplicates
                 continue
             seen_hash.add(h)
             ts = r["timestamp"]
-            write_item(f"wayback/{r['domain']}/{ts[:4]}/{p.name[:140]}.md", {
-                "source": f"Wayback: {r['domain']}", "title": page_title(raw), "date": f"{ts[:4]}-{ts[4:6]}-{ts[6:8]} (capture)",
-                "author": r["domain"], "official": "yes (pre-ban official outlet)", "type": "archived web page",
-                "url": r["original"], "archived_from": f"wayback {r['wayback_url']}", "text_origin": "extracted from HTML",
+            write_item(f"wayback/{domain}/{ts[:4]}/{ts}_{slug(r['url'], 100)}.md", {
+                "source": f"Wayback: {domain}", "title": r.get("title"), "date": f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}",
+                "author": domain, "official": "yes (pre-ban official outlet)", "type": "archived web page",
+                "url": r["url"], "archive_url": r["wayback_url"].replace("id_/", "/"),
+                "archived_from": f"Wayback capture {ts}", "text_origin": "extracted from HTML",
             }, body)
 
 
 # --- indexes ----------------------------------------------------------------------------------
 
+def source_link(it):
+    if it.get("archive_url"):
+        return f"[archived]({it['archive_url']})"
+    return f"[original]({it['url']})" if it.get("url") else ""
+
+
 def md_table(items, root_rel):
-    rows = ["| Date | Title | Author / channel | People | Words |", "|---|---|---|---|---|"]
+    rows = ["| Date | Title | Author / channel | People | Words | Source |", "|---|---|---|---|---|---|"]
     for it in sorted(items, key=lambda x: str(x.get("date")), reverse=True):
         link = Path(it["file"]).relative_to(root_rel).as_posix() if root_rel else it["file"]
         ppl = ", ".join(PEOPLE[p][0] for p in it["people"])
-        rows.append(f"| {esc(str(it.get('date')))} | [{esc(it.get('title') or '(untitled)')[:120]}]({link.replace(' ', '%20')}) | {esc(it.get('author'))} | {ppl} | {it['words']} |")
+        rows.append(f"| {esc(str(it.get('date')))} | [{esc(it.get('title') or '(untitled)')[:120]}]({link.replace(' ', '%20')}) | {esc(it.get('author'))} | {ppl} | {it['words']} | {source_link(it)} |")
     return "\n".join(rows)
 
 
@@ -327,7 +258,7 @@ def write_indexes():
         top.append(f"| [{s}]({s}/) | " + " | ".join(str(c.get(y, "")) for y in years) + f" | {sum(c.values())} |")
     (OUT / "README.md").write_text("\n".join(top) + "\n", encoding="utf-8")
 
-    cols = ["file", "source", "date", "title", "author", "official", "type", "url", "archived_from", "text_origin", "people", "words", "duration_min", "audio_file"]
+    cols = ["file", "source", "date", "title", "author", "official", "type", "url", "archive_url", "archived_from", "text_origin", "people", "words", "duration_min"]
     with open(OUT / "index.csv", "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
         w.writeheader()

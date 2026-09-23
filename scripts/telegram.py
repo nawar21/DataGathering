@@ -9,12 +9,13 @@ import sys
 
 from bs4 import BeautifulSoup
 
-from common import ARCHIVE, fail, get, session
+from common import fail, get, session
+from textstore import TEXT
 
 
 def main(channel):
     s = session()
-    out = ARCHIVE / "_raw" / "telegram" / f"{channel}.jsonl"
+    out = TEXT / "telegram" / f"{channel}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     seen = set()
     if out.exists():

@@ -15,7 +15,9 @@ Everything collected so far has been converted to readable Markdown text. Browse
 - **[corpus/index.csv](corpus/index.csv):** one row per item, for Excel or pandas.
 - **Local full-text search:** `python scripts/search.py "كلمة" --person raed-salah --from 2019 --to 2021`. It needs `python scripts/build_corpus.py` to have been run first, which builds `data/corpus.db`.
 
-Rebuild after new downloads with `python scripts/build_corpus.py`. Raw audio and HTML stay local in `archive/` and are git-ignored.
+The pipeline is **text-only**. Collectors turn each page, post or video into text straight away and keep no audio, video or HTML. The text store (`archive/text/`) is about 155 MB. Every item links to its original source, plus a Wayback copy for dead sites.
+
+To rebuild after new collection, run `python scripts/build_corpus.py`.
 
 ## Phase 1 source map (approved; collection running)
 

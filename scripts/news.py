@@ -1,11 +1,12 @@
-"""Fetch individual press / web pages listed in sources.csv (non-Wayback, non-social) and save raw HTML.
+"""Fetch individual press / web pages listed in sources.csv (non-Wayback, non-social); keep text only.
 
 Also records login-only platforms in failed.csv so every source has a disposition.
 """
 import csv
-from urllib.parse import unquote, urlsplit
+from urllib.parse import urlsplit
 
-from common import ARCHIVE, LOGS, ROOT, append_row, fail, get, safe_name, session, sha256
+from common import LOGS, ROOT, append_row, fail, get, session
+from textstore import TEXT, append_jsonl, extract_main, page_title
 
 LOGIN_ONLY = ("facebook.com", "x.com", "twitter.com", "instagram.com", "threads.com")
 HANDLED_ELSEWHERE = ("web.archive.org", "youtube.com", "t.me", "mawteni48.com/archives/author")
@@ -26,16 +27,14 @@ def main():
             continue
         if r["platform"] not in ("Web", "Linktree"):
             continue
-        name = safe_name(unquote(urlsplit(url).path).strip("/").replace("/", "_"))[:120]
-        dest = ARCHIVE / "_raw" / "news" / host / f"{name}.html"
         try:
             resp = get(s, url, delay=2)
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(resp.content)
-            append_row(log, HEADER, [r["person"], r["outlet"], url, str(dest.relative_to(ROOT)),
-                                     sha256(dest), len(resp.content), resp.status_code])
+            if resp.status_code == 200:
+                append_jsonl(TEXT / "news.jsonl", {"url": url, "archived_from": "live", "wayback_url": None,
+                                                   "title": page_title(resp.content), "text": extract_main(resp.content, url)})
+            append_row(log, HEADER, [r["person"], r["outlet"], url, "archive/text/news.jsonl", "", len(resp.content), resp.status_code])
             if resp.status_code != 200:
-                fail(url, f"HTTP {resp.status_code} (saved body anyway)", "news")
+                fail(url, f"HTTP {resp.status_code}", "news")
         except Exception as e:
             fail(url, e, "news")
 

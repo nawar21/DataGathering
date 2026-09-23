@@ -1,22 +1,23 @@
 #!/bin/zsh
-# Audio-only YouTube collection (2015+) with metadata, Arabic subtitles and a download archive.
-# Usage: scripts/youtube.sh CHANNEL_URL [all|names]
-#   all   = every video from 2015 on (official / successor channels)
+# Text-only YouTube collection: captions (Arabic) + metadata, no audio/video.
+# Usage: SINCE=20140101 scripts/youtube.sh CHANNEL_URL [all|names]
+#   all   = every video since SINCE (official / successor channels)
 #   names = only titles naming a subject in people.csv (unofficial re-upload channels)
 cd "$(dirname "$0")/.."
-URL=$1; MODE=${2:-all}
+URL=$1; MODE=${2:-all}; SINCE=${SINCE:-20140101}
 NAMES='(?i)(رائد صلاح|كمال (ال)?خطيب|سليمان (أحمد|اغبارية|إغبارية)|حسام أبو ليل|يوسف الباز|حامد (ا|إ)غبارية|هاشم عبد الرحمن|إبراهيم أبو جابر|خالد زبارقة|مشهور فواز|رائد فتحي|يوسف عواودة|زاهي نجيدات|خيري (ا|إ)سكندر|الحركة الإسلامية)'
-FILTER=(--match-filters "upload_date>=${SINCE:-20150101}")
-[[ $MODE == names ]] && FILTER=(--match-filters "upload_date>=${SINCE:-20150101} & title~='$NAMES'")
+FILTER=(--match-filters "upload_date>=$SINCE")
+[[ $MODE == names ]] && FILTER=(--match-filters "upload_date>=$SINCE & title~='$NAMES'")
 for tab in videos streams shorts; do
   yt-dlp "$URL/$tab" \
     --download-archive logs/yt_done.txt \
-    --break-match-filters "upload_date>=${SINCE:-20150101}" "${FILTER[@]}" \
-    -f "bestaudio/best" -x --audio-format opus --postprocessor-args "ExtractAudio+ffmpeg_o:-c:a libopus -b:a 32k -ac 1" \
-    --write-info-json --write-subs --write-auto-subs --sub-langs "ar" --sub-format vtt \
-    --sleep-requests 1 --sleep-interval 4 --max-sleep-interval 10 \
-    --ignore-errors --no-overwrites --restrict-filenames \
-    -o "archive/_raw/youtube/%(channel_id)s/%(upload_date)s_%(id)s_%(title).80B.%(ext)s" \
+    --break-match-filters "upload_date>=$SINCE" "${FILTER[@]}" \
+    --skip-download --write-info-json --no-write-playlist-metafiles \
+    --write-subs --write-auto-subs --sub-langs "ar" --sub-format vtt \
+    --force-write-archive \
+    --sleep-requests 1 --sleep-interval 3 --max-sleep-interval 8 \
+    --ignore-errors --restrict-filenames \
+    -o "archive/_tmp/yt/%(id)s.%(ext)s" \
     2>>logs/yt_errors.log
 done
 echo "done $URL"

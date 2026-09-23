@@ -1,8 +1,9 @@
-"""For press pages that failed live (block/403), save the latest Wayback capture instead."""
+"""For press pages that failed live (block/403), take the text of the latest Wayback capture instead."""
 import csv
-from urllib.parse import quote, unquote, urlsplit
+from urllib.parse import quote
 
-from common import ARCHIVE, FAILED, LOGS, ROOT, append_row, get, safe_name, session, sha256
+from common import FAILED, LOGS, append_row, get, session
+from textstore import TEXT, append_jsonl, extract_main, page_title
 
 HEADER = ["person", "outlet", "url", "local_path", "sha256", "bytes", "http_status"]
 s = session()
@@ -18,9 +19,7 @@ for r in csv.DictReader(open(FAILED, encoding="utf-8")):
         continue
     wb = snap["url"].replace(f"/{snap['timestamp']}/", f"/{snap['timestamp']}id_/")
     resp = get(s, wb, delay=2)
-    host = urlsplit(url).netloc.removeprefix("www.")
-    dest = ARCHIVE / "_raw" / "news" / host / (safe_name(unquote(urlsplit(url).path).strip("/").replace("/", "_"))[:120] + f"_wayback{snap['timestamp']}.html")
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_bytes(resp.content)
-    append_row(LOGS / "news_wayback.csv", HEADER, ["", "wayback:" + wb, url, str(dest.relative_to(ROOT)), sha256(dest), len(resp.content), resp.status_code])
+    append_jsonl(TEXT / "news.jsonl", {"url": url, "archived_from": "wayback", "wayback_url": wb,
+                                       "title": page_title(resp.content), "text": extract_main(resp.content, url)})
+    append_row(LOGS / "news_wayback.csv", HEADER, ["", "wayback:" + wb, url, "archive/text/news.jsonl", "", len(resp.content), resp.status_code])
     print(resp.status_code, url[:80])

@@ -1,16 +1,15 @@
-"""Download the latest Wayback capture (within a date range) of every URL on a domain.
+"""Fetch (text only) the latest Wayback capture (within a date range) of every URL on a domain.
 
 Usage: python scripts/wayback.py DOMAIN [FROM=2015] [TO=2016]
 Resumable: URLs already in logs/wayback_<domain>.csv are skipped.
 """
 import csv
 import sys
-from urllib.parse import urlsplit
 
-from common import ARCHIVE, LOGS, append_row, fail, get, safe_name, session, sha256
+from common import LOGS, append_row, fail, get, session
+from textstore import TEXT, append_jsonl, extract_main, page_title
 
 HEADER = ["domain", "original", "timestamp", "mimetype", "wayback_url", "local_path", "sha256", "bytes"]
-MAX_BYTES = 200 * 1024 * 1024
 
 
 def main(domain, frm="2015", to="2016"):
@@ -21,7 +20,7 @@ def main(domain, frm="2015", to="2016"):
         done = {r["original"] for r in csv.DictReader(open(log, encoding="utf-8"))}
 
     cdx = (f"https://web.archive.org/cdx/search/cdx?url={domain}/*&from={frm}&to={to}"
-           "&output=json&fl=urlkey,timestamp,original,mimetype,statuscode&filter=statuscode:200")
+           "&output=json&fl=urlkey,timestamp,original,mimetype,statuscode&filter=statuscode:200&filter=mimetype:text/html")
     rows = get(s, cdx, delay=2).json()[1:]
     latest = {}
     for urlkey, ts, orig, mime, _ in rows:
@@ -32,27 +31,15 @@ def main(domain, frm="2015", to="2016"):
 
     for i, (ts, orig, mime) in enumerate(sorted(todo)):
         wb = f"https://web.archive.org/web/{ts}id_/{orig}"
-        parts = urlsplit(orig)
-        name = safe_name((parts.path.strip("/") or "index") + ("_" + parts.query if parts.query else ""))
-        dest = ARCHIVE / "_raw" / "wayback" / domain / ts[:4] / f"{ts}_{name}"
         try:
-            r = get(s, wb, stream=True)
+            r = get(s, wb)
             if r.status_code != 200:
                 fail(wb, f"HTTP {r.status_code}", f"wayback:{domain}")
                 continue
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            n = 0
-            with open(dest, "wb") as f:
-                for chunk in r.iter_content(1 << 16):
-                    n += len(chunk)
-                    if n > MAX_BYTES:
-                        break
-                    f.write(chunk)
-            if n > MAX_BYTES:
-                dest.unlink()
-                fail(wb, "exceeds 200MB cap", f"wayback:{domain}")
-                continue
-            append_row(log, HEADER, [domain, orig, ts, mime, wb, str(dest.relative_to(ARCHIVE.parent)), sha256(dest), n])
+            append_jsonl(TEXT / "wayback" / f"{domain}.jsonl", {
+                "url": orig, "timestamp": ts, "wayback_url": wb,
+                "title": page_title(r.content), "text": extract_main(r.content, orig)})
+            append_row(log, HEADER, [domain, orig, ts, mime, wb, f"archive/text/wayback/{domain}.jsonl", "", len(r.content)])
         except Exception as e:  # keep going; failure is logged
             fail(wb, e, f"wayback:{domain}")
         if i % 200 == 0:
