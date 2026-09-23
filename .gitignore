@@ -11,3 +11,5 @@ transcripts/
 *.info.json
 done.txt
 .DS_Store
+logs/
+failed.csv
