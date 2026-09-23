@@ -4,7 +4,20 @@ Private academic research. The study asks how the public discourse of the Northe
 
 **Collected media (`archive/`, `transcripts/`) is git-ignored and must never be pushed or shared.** The repo tracks only metadata, code and reports.
 
-## Status: Phase 1 (source map) is awaiting approval. Nothing has been collected yet.
+## Reading the data: [corpus/](corpus/README.md)
+
+Everything collected so far has been converted to readable Markdown text. Browse it on GitHub:
+
+- **[corpus/README.md](corpus/README.md):** the map, with item counts by source and year.
+- **[corpus/people/](corpus/people/README.md):** every item that mentions each person, by year.
+- **Individual items:** each file has a header (source URL, date, author or channel, official or unofficial, people mentioned) followed by the full text.
+- **YouTube transcripts:** these come from YouTube's Arabic captions (usually auto-generated and unreviewed). Each timestamp links to that moment in the video.
+- **[corpus/index.csv](corpus/index.csv):** one row per item, for Excel or pandas.
+- **Local full-text search:** `python scripts/search.py "كلمة" --person raed-salah --from 2019 --to 2021`. It needs `python scripts/build_corpus.py` to have been run first, which builds `data/corpus.db`.
+
+Rebuild after new downloads with `python scripts/build_corpus.py`. Raw audio and HTML stay local in `archive/` and are git-ignored.
+
+## Phase 1 source map (approved; collection running)
 
 | File | Content |
 |---|---|

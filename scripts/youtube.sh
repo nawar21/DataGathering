@@ -6,12 +6,12 @@
 cd "$(dirname "$0")/.."
 URL=$1; MODE=${2:-all}
 NAMES='(?i)(رائد صلاح|كمال (ال)?خطيب|سليمان (أحمد|اغبارية|إغبارية)|حسام أبو ليل|يوسف الباز|حامد (ا|إ)غبارية|هاشم عبد الرحمن|إبراهيم أبو جابر|خالد زبارقة|مشهور فواز|رائد فتحي|يوسف عواودة|زاهي نجيدات|خيري (ا|إ)سكندر|الحركة الإسلامية)'
-FILTER=(--match-filters "upload_date>=20150101")
-[[ $MODE == names ]] && FILTER=(--match-filters "upload_date>=20150101 & title~='$NAMES'")
+FILTER=(--match-filters "upload_date>=${SINCE:-20150101}")
+[[ $MODE == names ]] && FILTER=(--match-filters "upload_date>=${SINCE:-20150101} & title~='$NAMES'")
 for tab in videos streams shorts; do
   yt-dlp "$URL/$tab" \
     --download-archive logs/yt_done.txt \
-    --break-match-filters "upload_date>=20150101" "${FILTER[@]}" \
+    --break-match-filters "upload_date>=${SINCE:-20150101}" "${FILTER[@]}" \
     -f "bestaudio/best" -x --audio-format opus --postprocessor-args "ExtractAudio+ffmpeg_o:-c:a libopus -b:a 32k -ac 1" \
     --write-info-json --write-subs --write-auto-subs --sub-langs "ar" --sub-format vtt \
     --sleep-requests 1 --sleep-interval 4 --max-sleep-interval 10 \
