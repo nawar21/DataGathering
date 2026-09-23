@@ -13,3 +13,4 @@ done.txt
 .DS_Store
 logs/
 failed.csv
+__pycache__/
