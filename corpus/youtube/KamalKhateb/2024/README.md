@@ -1,9 +1,20 @@
 # youtube/KamalKhateb/2024
 
-33 items.
+73 items.
 
 | Date | Title | Author / channel | People | Words | Source |
 |---|---|---|---|---|---|
+| 2024-12-27 | [HDالشام الحنونة لا تخافوا عليها \|\| خطبة الجمعة للشيخ كمال خطيب 27/12/2024 HD](20241227_73-CC-3__iM.md) | Kamal Khateb | كمال خطيب | 3252 | [original](https://www.youtube.com/watch?v=73-CC-3__iM) |
+| 2024-12-20 | [HD من جـ،،،رائم الـهارب والمقبور:شو يعني عصفور؟! \|\| خطبة الجمعة للشيخ كمال خطيب 20/12/2024 HD](20241220_39kp1mPD8f0.md) | Kamal Khateb | كمال خطيب | 3524 | [original](https://www.youtube.com/watch?v=39kp1mPD8f0) |
+| 2024-12-18 | [التاريخ قبل #حلب وبعد حلب...مقطع قصير من خطبة جمعة قبل 8 سنوات بالتمام .. يوم 16/12/2016 ..](20241218_nQipni9ZRaU.md) | Kamal Khateb |  | 558 | [original](https://www.youtube.com/watch?v=nQipni9ZRaU) |
+| 2024-12-13 | [HD الهموم كالغيوم ما تجمعت إلا لتمطر فرجًا فتفاءلوا وأبشرو \| خطبة الجمعة للشيخ كمال خطيب 13/12/2024](20241213_8SrkGVHQJ10.md) | Kamal Khateb | كمال خطيب | 3291 | [original](https://www.youtube.com/watch?v=8SrkGVHQJ10) |
+| 2024-12-11 | [من الأرشيف:الـعـ.ـار كل الـعـ.ـار لحافظ وبشار المقطع خلال مظاهرة داعمة لأهلنا في #سوريا قبل 13 عامًا](20241211_cqKg_WwLzFo.md) | Kamal Khateb |  | 316 | [original](https://www.youtube.com/watch?v=cqKg_WwLzFo) |
+| 2024-12-10 | [هذا ما قلته وأقسمت عليه يوم الجمعة 16/2/2012 خلال مهرجان تضامني مع أهلنا وأخوتنا في #سوريا.](20241210_sREzmC2bJt0.md) | Kamal Khateb |  | 163 | [original](https://www.youtube.com/watch?v=sREzmC2bJt0) |
+| 2024-12-06 | [HD رفعنا مظلمتنا إلى قاضي السماء \|\| خطبة الجمعة للشيخ كمال خطيب 6/12/2024 HD](20241206_-ismlpA1BXA.md) | Kamal Khateb | كمال خطيب | 3126 | [original](https://www.youtube.com/watch?v=-ismlpA1BXA) |
+| 2024-11-29 | [.HD .ترامب مسعّر حـ،،،ـرب.. \|\| خطبة الجمعة للشيخ كمال خطيب 29/11/2024 HD](20241129_8S7MGo5WCPI.md) | Kamal Khateb | كمال خطيب | 3878 | [original](https://www.youtube.com/watch?v=8S7MGo5WCPI) |
+| 2024-11-22 | [HD كن رجلًا ولاعبًا ولا تكن ذكرًا ولا متفرجًا \|\| خطبة الجمعة للشيخ كمال خطيب 22/11/2024 HD](20241122_5zvQs-sZjiY.md) | Kamal Khateb | كمال خطيب | 3325 | [original](https://www.youtube.com/watch?v=5zvQs-sZjiY) |
+| 2024-11-15 | [HD إن كانت للجدران آذان فإن للملائكة أقلامًا \|\| خطبة الجمعة للشيخ كمال خطيب 15/11/2024 HD](20241115_O-T4KaogX0A.md) | Kamal Khateb | كمال خطيب | 3725 | [original](https://www.youtube.com/watch?v=O-T4KaogX0A) |
+| 2024-11-13 | [إن غدًا لناظره قريب (مقطع قصير )](20241113_jTYatbBFZmc.md) | Kamal Khateb |  | 604 | [original](https://www.youtube.com/watch?v=jTYatbBFZmc) |
 | 2024-11-12 | [\|\| صفات شباب التغيير (مقطع قصير )](20241112_nkO_1h2JTvw.md) | Kamal Khateb |  | 385 | [original](https://www.youtube.com/watch?v=nkO_1h2JTvw) |
 | 2024-11-11 | [\|\| هل أنت فلسـ،،،ـطيني حقًا ؟؟ (مقطع قصير )](20241111_Hzqfy3AC9Fk.md) | Kamal Khateb |  | 333 | [original](https://www.youtube.com/watch?v=Hzqfy3AC9Fk) |
 | 2024-11-08 | [HD مليونان يا أمة المليارين \|\| خطبة الجمعة للشيخ كمال خطيب 08/11/2024 HD](20241108_MbumFoQP63k.md) | Kamal Khateb | كمال خطيب | 2963 | [original](https://www.youtube.com/watch?v=MbumFoQP63k) |
@@ -37,3 +48,32 @@
 | 2024-08-09 | [HD كنت أظن أني أعمل عنده وإذا به هو من كان يعمل عندي \|\| خطبة الجمعة للشيخ كمال خطيب 09/8/2024 HD](20240809_qmSKLFFroIo.md) | Kamal Khateb | كمال خطيب | 3603 | [original](https://www.youtube.com/watch?v=qmSKLFFroIo) |
 | 2024-08-03 | [لا أتفه من أهل الباطل إلا... (مقطع قصير)](20240803_uInYWNG9D4g.md) | Kamal Khateb |  | 684 | [original](https://www.youtube.com/watch?v=uInYWNG9D4g) |
 | 2024-08-02 | [HD دعوة للثبات: لا تبرحوا أماكنكم \|\| خطبة الجمعة للشيخ كمال خطيب 02/8/2024 HD](20240802_D4K07OVlIPw.md) | Kamal Khateb | كمال خطيب | 2811 | [original](https://www.youtube.com/watch?v=D4K07OVlIPw) |
+| 2024-07-28 | [كلابنا تنهى عن المنكر وكلابهم تُؤمَر به (مقطع قصير)](20240728_CCzUS4YNOzc.md) | Kamal Khateb |  | 633 | [original](https://www.youtube.com/watch?v=CCzUS4YNOzc) |
+| 2024-07-27 | [إبحث عن قلبك في غزة (مقطع قصير)](20240727_9NTumTvck9w.md) | Kamal Khateb |  | 219 | [original](https://www.youtube.com/watch?v=9NTumTvck9w) |
+| 2024-07-26 | [HD وصلت الرسالة: بضـربة حجر وبعضّة كـلـ،ب  \|\|  خطبة الجمعة للشيخ كمال خطيب 26/7/2024  HD](20240726_wn-fPICSRdE.md) | Kamal Khateb | كمال خطيب | 4425 | [original](https://www.youtube.com/watch?v=wn-fPICSRdE) |
+| 2024-07-19 | [HD بلسان كل مهموم: فوّضنا الأمر إليك، لا شكوى إلا إليك \|\|  خطبة الجمعة للشيخ كمال خطيب 19/7/2024  HD](20240719_uzUnGrD0O9o.md) | Kamal Khateb | كمال خطيب | 3159 | [original](https://www.youtube.com/watch?v=uzUnGrD0O9o) |
+| 2024-07-19 | [وقفة احتجاجية في كفركنا مطالبة بوقف الحـ،،رب على غـ،، زة 19.7.2024..](20240719_l1EkW_6-hTs.md) | Kamal Khateb | كمال خطيب | 388 | [original](https://www.youtube.com/watch?v=l1EkW_6-hTs) |
+| 2024-07-12 | [HD   لا تسمعوا للحمقى والمعاتيه  \|\|  خطبة الجمعة للشيخ كمال خطيب 12/7/2024  HD](20240712_PAdDMEnC1a0.md) | Kamal Khateb | كمال خطيب | 3276 | [original](https://www.youtube.com/watch?v=PAdDMEnC1a0) |
+| 2024-07-07 | [لتكن لك بصمة قبل أن تندم (مقطع قصير)](20240707_VVUDSqza-b0.md) | Kamal Khateb |  | 758 | [original](https://www.youtube.com/watch?v=VVUDSqza-b0) |
+| 2024-07-05 | [HD مع بداية العام الهجري الجديد1446: إياك أن تصل متأخرًا \|\| خطبة الجمعة للشيخ كمال خطيب 5/7/2024 HD](20240705_1y2TRuFvYRk.md) | Kamal Khateb | كمال خطيب | 3272 | [original](https://www.youtube.com/watch?v=1y2TRuFvYRk) |
+| 2024-06-29 | [فرجنا بين الربط والربت (مقطع قصير) #الشيخ_كمال_خطيب](20240629_kvwO1_Fooas.md) | Kamal Khateb |  | 1085 | [original](https://www.youtube.com/watch?v=kvwO1_Fooas) |
+| 2024-06-28 | [HD والله لن يخزيكم الله، فأبشروا \|\| خطبة الجمعة للشيخ كمال خطيب 28/6/2024 HD](20240628_dFppk_NWmuc.md) | Kamal Khateb | كمال خطيب | 3539 | [original](https://www.youtube.com/watch?v=dFppk_NWmuc) |
+| 2024-06-21 | [HD المسجد الحرام والمسجد الأقصى... العهد والميثاق  \|\|  خطبة الجمعة للشيخ كمال خطيب 21/6/2024 HD](20240621_GVljmUTnOow.md) | Kamal Khateb | كمال خطيب | 3355 | [original](https://www.youtube.com/watch?v=GVljmUTnOow) |
+| 2024-06-16 | [HD في مكة، لبيك اللهم لبيك. في غزة، لا شكوى إلا إليك  \|\|خطبة عيد الأضحى للشيخ كمال خطيب 16/6/2024 HD](20240616_J9AnxPQov1Y.md) | Kamal Khateb | كمال خطيب | 1652 | [original](https://www.youtube.com/watch?v=J9AnxPQov1Y) |
+| 2024-06-14 | [HD محمد بن سلمان وبطانته،، قرامطة ورب الكعبة" \| \| خطبة الجمعة للشيخ كمال خطيب 14/6/2024 HD](20240614_cIUf3XKrW3Y.md) | Kamal Khateb | كمال خطيب | 4059 | [original](https://www.youtube.com/watch?v=cIUf3XKrW3Y) |
+| 2024-06-08 | [\|\| الفرعون الفلسطيني الصغير (مقطع قصير)](20240608_d3sTGbgLfgA.md) | Kamal Khateb |  | 793 | [original](https://www.youtube.com/watch?v=d3sTGbgLfgA) |
+| 2024-06-07 | [hd رؤساء وأمراء للبيع \| \| خطبة الجمعة للشيخ كمال خطيب 7/6/2024 HD](20240607_DG48jEdv9X0.md) | Kamal Khateb | كمال خطيب | 3590 | [original](https://www.youtube.com/watch?v=DG48jEdv9X0) |
+| 2024-06-01 | [هل تعلم يا رسول الله (مقطع قصير)](20240601_5jnU2BWgcwI.md) | Kamal Khateb |  | 687 | [original](https://www.youtube.com/watch?v=5jnU2BWgcwI) |
+| 2024-05-31 | [HD فتح القسطنطينية بين تضييع الأقـصى وتـ،،دنيس الحرمين"  \| خطبة الجمعة  للشيخ كمال خطيب 31/5/2024](20240531_Fn9Cy-0XU80.md) | Kamal Khateb | كمال خطيب | 4122 | [original](https://www.youtube.com/watch?v=Fn9Cy-0XU80) |
+| 2024-05-25 | [إذا لم تستطع أن تكون مسلمًا فعلى الأقل كن إنسانًا](20240525_vl-FdD4ozSs.md) | Kamal Khateb |  | 989 | [original](https://www.youtube.com/watch?v=vl-FdD4ozSs) |
+| 2024-05-24 | [HD المعلم الذي سرّب الأسئلة والتلاميذ الذين رسبوا في الامتحان \| الشيخ كمال خطيب 24/5/2024](20240524_o4D-xs04jKg.md) | Kamal Khateb | كمال خطيب | 3954 | [original](https://www.youtube.com/watch?v=o4D-xs04jKg) |
+| 2024-05-19 | [\|\| إن وعد الله حق (مقطع قصير)](20240519_rrcS-8-Udds.md) | Kamal Khateb |  | 480 | [original](https://www.youtube.com/watch?v=rrcS-8-Udds) |
+| 2024-05-17 | [HD ستتحقق أحلامنا، ولن يسرقوا آمالنا، ولن نكفّر عن أيماننا \|\| خطبة الجمعة  للشيخ كمال خطيب 17/5/2024](20240517_HG7GxYKbOSs.md) | Kamal Khateb | كمال خطيب | 3298 | [original](https://www.youtube.com/watch?v=HG7GxYKbOSs) |
+| 2024-05-10 | [HD في ذكرى النكبة:الله يستهزئ بهم وهو خادعهم"  \|\| خطبة الجمعة  للشيخ كمال خطيب 10/5/2024 HD](20240510_BCMYaKsXW3c.md) | Kamal Khateb | كمال خطيب | 3394 | [original](https://www.youtube.com/watch?v=BCMYaKsXW3c) |
+| 2024-05-08 | [جامعة الحمد في غـ،،ـgزة (مقطع قصير)](20240508_ABGLu3F15QE.md) | Kamal Khateb |  | 374 | [original](https://www.youtube.com/watch?v=ABGLu3F15QE) |
+| 2024-05-03 | [HD "غـ،،ـ،،،،زة جامعة الحمد". \|\| خطبة الجمعة للشيخ كمال خطيب 03/5/2024 HD](20240503_-rKr9ZQDtRU.md) | Kamal Khateb | كمال خطيب | 3159 | [original](https://www.youtube.com/watch?v=-rKr9ZQDtRU) |
+| 2024-04-28 | [\|بالله عليكم، لا تجعلوا ولائم أعراسكم مغمسة بالدم والدموع (مقطع قصير)](20240428_0_GcHpcyO9s.md) | Kamal Khateb |  | 850 | [original](https://www.youtube.com/watch?v=0_GcHpcyO9s) |
+| 2024-04-27 | [\|\| أعوان الظلمة كــلاب جهنم (مقطع قصير)](20240427_nbR9HmjYuHk.md) | Kamal Khateb |  | 908 | [original](https://www.youtube.com/watch?v=nbR9HmjYuHk) |
+| 2024-04-26 | [HD كن أنت ذلك الواحد \|\| خطبة الجمعة  للشيخ كمال خطيب 26/4/2024 HD](20240426_XGQ98f427xA.md) | Kamal Khateb | كمال خطيب | 3853 | [original](https://www.youtube.com/watch?v=XGQ98f427xA) |
+| 2024-04-21 | [يا عباد الله صبرًا (مقطع قصير)](20240421_F_ciVYSyMEw.md) | Kamal Khateb |  | 578 | [original](https://www.youtube.com/watch?v=F_ciVYSyMEw) |
+| 2024-04-20 | [لكل باطل نهاية (مقطع قصير)](20240420__T68QhmT1F4.md) | Kamal Khateb |  | 789 | [original](https://www.youtube.com/watch?v=_T68QhmT1F4) |

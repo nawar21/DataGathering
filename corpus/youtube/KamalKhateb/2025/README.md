@@ -1,6 +1,6 @@
 # youtube/KamalKhateb/2025
 
-85 items.
+91 items.
 
 | Date | Title | Author / channel | People | Words | Source |
 |---|---|---|---|---|---|
@@ -84,8 +84,14 @@
 | 2025-03-27 | [دعاء ليلة القدر / ليلة 27 رمضان هـ2025/1446.مسجد عمر بن الخطاب كفركنا #ليلة_القدر #رمضان #غزة](20250327_0i5gcfOyeEY.md) | Kamal Khateb |  | 1822 | [original](https://www.youtube.com/watch?v=0i5gcfOyeEY) |
 | 2025-03-21 | [أحذية دخلت التاريخ وأنظمة ستخرج من التاريخ والجغرافيا \|\| خطبة الجمعة للشيخ كمال خطيب 21/03/2025 HD](20250321_qwedSzqGsH0.md) | Kamal Khateb | كمال خطيب | 4317 | [original](https://www.youtube.com/watch?v=qwedSzqGsH0) |
 | 2025-03-14 | [HD أنا السـ.جّان الذي عـ.ـذّبك \|\| خطبة الجمعة للشيخ كمال خطيب 14/03/2025 HD](20250314_B9mDYkn7C-8.md) | Kamal Khateb | كمال خطيب | 3977 | [original](https://www.youtube.com/watch?v=B9mDYkn7C-8) |
+| 2025-03-07 | [HD رمضان بين المخاض والميلاد \|\| خطبة الجمعة للشيخ كمال خطيب 07/03/2025](20250307_apfSVV89PVc.md) | Kamal Khateb | كمال خطيب | 2767 | [original](https://www.youtube.com/watch?v=apfSVV89PVc) |
+| 2025-02-28 | [زعماء سفهاء و غمضان كغيم \|\| خطبة الجمعة للشيخ كمال خطيب 28/02/2025 HD](20250228_wmpV0gmzXAs.md) | Kamal Khateb | كمال خطيب | 3235 | [original](https://www.youtube.com/watch?v=wmpV0gmzXAs) |
 | 2025-02-21 | [HD إلهي، سيدي ومولاي \|\| خطبة الجمعة للشيخ كمال خطيب 21/02/2025 HD](20250221_W08pUAWG9bg.md) | Kamal Khateb | كمال خطيب | 4024 | [original](https://www.youtube.com/watch?v=W08pUAWG9bg) |
+| 2025-02-15 | [\|\| الذين يفرّقون بين دم ودم بوصلتهم منحـ..ـرفة وأصواتهم مبحوحة (مقطع قصير)](20250215_E-EWhkG0HWo.md) | Kamal Khateb |  | 364 | [original](https://www.youtube.com/watch?v=E-EWhkG0HWo) |
 | 2025-02-14 | [HD "دعوا الصبيان يلعبون بالـسـ..ـلاح"!! \|\| خطبة الجمعة للشيخ كمال خطيب 14/02/2025](20250214_mWBYT6ontaw.md) | Kamal Khateb | رائد صلاح, كمال خطيب | 3617 | [original](https://www.youtube.com/watch?v=mWBYT6ontaw) |
 | 2025-02-07 | [فإنه الركن إن خانتك أركان \|\| خطبة الجمعة للشيخ كمال خطيب 07/02/2025](20250207_uuD6rmb9LJc.md) | Kamal Khateb | كمال خطيب | 3951 | [original](https://www.youtube.com/watch?v=uuD6rmb9LJc) |
 | 2025-01-31 | [لا لن يستمر التيه فبالإسلام قد وضح المسار \|\| خطبة الجمعة للشيخ كمال خطيب 31/01/2025 hd](20250131_ntStm9p0bvA.md) | Kamal Khateb | كمال خطيب | 3566 | [original](https://www.youtube.com/watch?v=ntStm9p0bvA) |
 | 2025-01-24 | [في ذكرى الإسراء والمعراج: لا لن نسوّد وجهك يا رسول الله \|\| خطبة الجمعة للشيخ كمال خطيب 24/01/2025](20250124_v7Tn8agxvTA.md) | Kamal Khateb | كمال خطيب | 3755 | [original](https://www.youtube.com/watch?v=v7Tn8agxvTA) |
+| 2025-01-17 | [HD شؤم ترامب بين جحيم غـ.. غ..ـزة وجحيم لوس أنجلوس \|\| خطبة الجمعة للشيخ كمال خطيب 17/01/2025 HD](20250117_8UHLns3Tcu8.md) | Kamal Khateb | كمال خطيب | 3576 | [original](https://www.youtube.com/watch?v=8UHLns3Tcu8) |
+| 2025-01-10 | [للوقحين أدعياء حقوق المرأة والأقليات فلتنخرسوا يا.... \|\| خطبة الجمعة للشيخ كمال خطيب 10/01/2025](20250110_qypmiwWc5Uc.md) | Kamal Khateb | كمال خطيب | 4126 | [original](https://www.youtube.com/watch?v=qypmiwWc5Uc) |
+| 2025-01-03 | [HD الجولة جولتنا والمستقبل لنا والفرج قريب ونقسم على ذلك  \|\| خطبة الجمعة للشيخ كمال خطيب 03/1/2025](20250103_wnlBGI05VOo.md) | Kamal Khateb | كمال خطيب | 3790 | [original](https://www.youtube.com/watch?v=wnlBGI05VOo) |
