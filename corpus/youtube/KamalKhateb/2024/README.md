@@ -1,6 +1,6 @@
 # youtube/KamalKhateb/2024
 
-73 items.
+110 items.
 
 | Date | Title | Author / channel | People | Words | Source |
 |---|---|---|---|---|---|
@@ -77,3 +77,40 @@
 | 2024-04-26 | [HD كن أنت ذلك الواحد \|\| خطبة الجمعة  للشيخ كمال خطيب 26/4/2024 HD](20240426_XGQ98f427xA.md) | Kamal Khateb | كمال خطيب | 3853 | [original](https://www.youtube.com/watch?v=XGQ98f427xA) |
 | 2024-04-21 | [يا عباد الله صبرًا (مقطع قصير)](20240421_F_ciVYSyMEw.md) | Kamal Khateb |  | 578 | [original](https://www.youtube.com/watch?v=F_ciVYSyMEw) |
 | 2024-04-20 | [لكل باطل نهاية (مقطع قصير)](20240420__T68QhmT1F4.md) | Kamal Khateb |  | 789 | [original](https://www.youtube.com/watch?v=_T68QhmT1F4) |
+| 2024-04-19 | [HD لو انطبقت السماء على الأرض \|\| خطبة الجمعة  للشيخ كمال خطيب 19/4/2024 HD](20240419_dpBRt0_L0rY.md) | Kamal Khateb | كمال خطيب | 3559 | [original](https://www.youtube.com/watch?v=dpBRt0_L0rY) |
+| 2024-04-18 | [هكذا كان عهدنا مع المسجد الاقصى شبابًا وهكذا شيبًا، وعلى هذا سنلتقي إن شاء الله لا نقيل ولا نستقيل.](20240418_0Q55-SfEQRQ.md) | Kamal Khateb |  | 213 | [original](https://www.youtube.com/watch?v=0Q55-SfEQRQ) |
+| 2024-04-18 | [حول مجريات جلسة المحكمة في ملف هبة الكرامة 17.4.2024](20240418_4DwA2cvOgKY.md) | Kamal Khateb |  | 540 | [original](https://www.youtube.com/watch?v=4DwA2cvOgKY) |
+| 2024-04-13 | [\|\| حبل الناس مقطوع وحبل الله موصول (مقطع قصير)](20240413_hjQno0-oLS4.md) | Kamal Khateb |  | 431 | [original](https://www.youtube.com/watch?v=hjQno0-oLS4) |
+| 2024-04-12 | [HD يا بشرى \|\| خطبة الجمعة للشيخ كمال خطيب 12/4/2024 HD](20240412_sBcH9GcNUaQ.md) | Kamal Khateb | كمال خطيب | 3138 | [original](https://www.youtube.com/watch?v=sBcH9GcNUaQ) |
+| 2024-04-11 | [مكة قبلة الشعائر وغزة قبلة المشاعر (مقطع قصير)](20240411_pnh30Z9FOQM.md) | Kamal Khateb |  | 434 | [original](https://www.youtube.com/watch?v=pnh30Z9FOQM) |
+| 2024-04-10 | [HD خطبة عيد الفطر 1445هـ  بعنوان: خذلان بطعم الفرج \|\|   للشيخ كمال خطيب 10/4/2024 HD](20240410_B58WhBcS4mY.md) | Kamal Khateb | كمال خطيب | 2051 | [original](https://www.youtube.com/watch?v=B58WhBcS4mY) |
+| 2024-04-09 | [إذا سألك طفلك فقل له يا ولدي..](20240409_SvUT2rTBMww.md) | Kamal Khateb |  | 79 | [original](https://www.youtube.com/watch?v=SvUT2rTBMww) |
+| 2024-04-06 | [إن عيدًا في الأرض يضحك فيه أناس ويبكي آخرون هو مأتم عند أهل السماء (مقطع قصير)](20240406_Xngfj4OnVhU.md) | Kamal Khateb |  | 727 | [original](https://www.youtube.com/watch?v=Xngfj4OnVhU) |
+| 2024-04-06 | [دعاء ليلة القدر - رمضان 1445 هـ. من مسجد عمر بن الخطاب - كفركنا الداخل الفلسطيني](20240406_bOqz_KkuLRk.md) | Kamal Khateb |  | 1287 | [original](https://www.youtube.com/watch?v=bOqz_KkuLRk) |
+| 2024-04-05 | [مبادرة لمشروع إغاثي وتربوي](20240405_qUXE2HP8hcA.md) | Kamal Khateb |  | 7 | [original](https://www.youtube.com/watch?v=qUXE2HP8hcA) |
+| 2024-04-05 | [HD ليلة القدر ليلة الجبر..اللهم اجبر فيها خاطرنا \|\| خطبة الجمعة  للشيخ كمال خطيب 5/4/2024 HD](20240405_yx_w7Vkxx3A.md) | Kamal Khateb | كمال خطيب | 3399 | [original](https://www.youtube.com/watch?v=yx_w7Vkxx3A) |
+| 2024-04-02 | [إذا سألك طفلك، فقل له يا ولدي...](20240402_IBOEvfp80C8.md) | Kamal Khateb |  | 79 | [original](https://www.youtube.com/watch?v=IBOEvfp80C8) |
+| 2024-03-31 | [\|\| إنهم يرونه بعيدًا ونراه قريبًا..](20240331_p0jTcSeRE9A.md) | Kamal Khateb |  | 589 | [original](https://www.youtube.com/watch?v=p0jTcSeRE9A) |
+| 2024-03-30 | [\|\| استدعاء للتحقيق وإبعاد عن المسجد الأقـ،،،صى *ضربني وبكى سبقني واشتكى.. 30.3.2024](20240330_lgjXFOGz368.md) | Kamal Khateb |  | 377 | [original](https://www.youtube.com/watch?v=lgjXFOGz368) |
+| 2024-03-25 | [ملاحقة شرطية في طريقي إلى المسجد الأقصى المبارك 15/رمضان 1445 هـ](20240325_8P3dTtiTJn0.md) | Kamal Khateb | كمال خطيب | 302 | [original](https://www.youtube.com/watch?v=8P3dTtiTJn0) |
+| 2024-03-24 | [الزعماء العرب أشأم من طويس (مقطع قصير) #الشيخ_كمال_خطيب #غزة #العرب](20240324_H7ykMmAakPg.md) | Kamal Khateb |  | 555 | [original](https://www.youtube.com/watch?v=H7ykMmAakPg) |
+| 2024-03-22 | [HD  مستقبل الأمة بين زمن الشقلبة والرويبضات وزمن العز والمكرمات \|\| الشيخ كمال خطيب 22/3/2024 HD](20240322_awwHS-AaEAE.md) | Kamal Khateb | كمال خطيب | 4880 | [original](https://www.youtube.com/watch?v=awwHS-AaEAE) |
+| 2024-03-16 | [نساء غ~زة يحتجن إلى مروءة وشهامة وليس إلى أكشن ودراما.](20240316_itHLmWjFIxg.md) | Kamal Khateb |  | 1474 | [original](https://www.youtube.com/watch?v=itHLmWjFIxg) |
+| 2024-03-15 | [HD شهر رمضان بين غ،،،زة المليحة ومصر الفضيحة \|\| خطبة الجمعة للشيخ كمال خطيب 15/3/2024 HD](20240315_fqJHaHRQ3vw.md) | Kamal Khateb | كمال خطيب | 3676 | [original](https://www.youtube.com/watch?v=fqJHaHRQ3vw) |
+| 2024-03-08 | [HD الأقصى ورمضان، الخلطة السحرية وبشريات الفرج \|\| خطبة الجمعة للشيخ كمال خطيب 8/3/2024 HD](20240308_gPzDH936wWg.md) | Kamal Khateb | كمال خطيب | 2840 | [original](https://www.youtube.com/watch?v=gPzDH936wWg) |
+| 2024-03-02 | [مظاهرة حاشدة في الداخل الفلسطيني تضامنا مع غزة \|\| شعبنا أبى إلا أن يرفع صوته 2.3.2024](20240302_hpVqq9tm0To.md) | Kamal Khateb |  | 360 | [original](https://www.youtube.com/watch?v=hpVqq9tm0To) |
+| 2024-03-01 | [HD أمر الله، فوق الأسباب المادية والحسابات البشرية \|\| خطبة الجمعة  للشيخ كمال خطيب 1/3/2024 HD](20240301_KB0-VQm7ecM.md) | Kamal Khateb | كمال خطيب | 4122 | [original](https://www.youtube.com/watch?v=KB0-VQm7ecM) |
+| 2024-02-29 | [حول مجريات جلسة المحاكمة في ملف هبة الكرامة اليوم 29.2.2024](20240229_8KJlzqHfFVk.md) | Kamal Khateb | كمال خطيب | 802 | [original](https://www.youtube.com/watch?v=8KJlzqHfFVk) |
+| 2024-02-23 | [HD اقترب موسم خلع السلاطين والمستبدّين \|\| خطبة الجمعة للشيخ كمال خطيب 23/2/2024 HD](20240223_Bw_JipoQDR4.md) | Kamal Khateb | كمال خطيب | 4161 | [original](https://www.youtube.com/watch?v=Bw_JipoQDR4) |
+| 2024-02-16 | [HD ربّنا يعاتب الحبيب وربّهم يحرّض تل أبيب  \|\| خطبة الجمعة  للشيخ كمال خطيب 16/2/2024 HD](20240216_EsVDtb3dM0g.md) | Kamal Khateb | كمال خطيب | 3813 | [original](https://www.youtube.com/watch?v=EsVDtb3dM0g) |
+| 2024-02-15 | [حول حيثيات جلسة اليوم في ملف هبة الكرامة 15.2.2024](20240215_dNzfjU9NfIw.md) | Kamal Khateb |  | 254 | [original](https://www.youtube.com/watch?v=dNzfjU9NfIw) |
+| 2024-02-14 | [كلام مهم من طاقم الدفاع في ملف هبة الكرامة عن جلسة المحكمة التي عقدت اليوم الأربعاء.. 14.2.2024](20240214_Cb8dJD_g_OA.md) | Kamal Khateb |  | 678 | [original](https://www.youtube.com/watch?v=Cb8dJD_g_OA) |
+| 2024-02-13 | [النيابة العامة تستجوب الشيخ كمال خطيب في ملف هبة الكرامة خلال جلسة المحاكمة اليوم 13.2.2024.](20240213_Be6nbiwEDEI.md) | Kamal Khateb | كمال خطيب | 363 | [original](https://www.youtube.com/watch?v=Be6nbiwEDEI) |
+| 2024-02-09 | [HD أتراح ثم أفراح، لهيب ثم مطر \|\| خطبة الجمعة للشيخ كمال خطيب 9/2/2024HD](20240209_g9dfsvI3Yag.md) | Kamal Khateb | كمال خطيب | 2995 | [original](https://www.youtube.com/watch?v=g9dfsvI3Yag) |
+| 2024-02-02 | [hd "في ذكرى مسراك.. على خطاك..حتى نلقاك يا رسول الله". \|\| الشيخ كمال خطيب 2/2/2024 HD](20240202_zztYR17ffwo.md) | Kamal Khateb | كمال خطيب | 3542 | [original](https://www.youtube.com/watch?v=zztYR17ffwo) |
+| 2024-01-26 | [HD الرسول يهدّد ويتوعد فمن يعاند؟ \|\| خطبة الجمعة للشيخ كمال خطيب 26/1/2024 HD](20240126_KkHubgO89gg.md) | Kamal Khateb | كمال خطيب | 2977 | [original](https://www.youtube.com/watch?v=KkHubgO89gg) |
+| 2024-01-19 | [HD عيش العزّ والشرف لا عيش الرزّ والعلف \|\| الشيخ كمال خطيب 19/1/2024 HD](20240119_BK0guPIvQRE.md) | Kamal Khateb | كمال خطيب | 3125 | [original](https://www.youtube.com/watch?v=BK0guPIvQRE) |
+| 2024-01-13 | [\|\| وقفتنا هذه للتأكيد على أن شعبنا في غزة شعب مظلوم شعب مقهور..... 12.1.2024](20240113_CPcNf-Xcl5Y.md) | Kamal Khateb |  | 206 | [original](https://www.youtube.com/watch?v=CPcNf-Xcl5Y) |
+| 2024-01-12 | [HD أمة ربُّها نور ورسولها نور وقرآنها نور ستبدّد الظلام وتخلع الظُلّام \|\|  الشيخ كمال خطيب 12/1/2024](20240112_SBWR100FTs8.md) | Kamal Khateb | كمال خطيب | 3649 | [original](https://www.youtube.com/watch?v=SBWR100FTs8) |
+| 2024-01-05 | [HD قادة الخير وقادة الشر  \|\| الشيخ كمال خطيب 5/1/2024 HD](20240105_hEEU5cIDauc.md) | Kamal Khateb | كمال خطيب | 4786 | [original](https://www.youtube.com/watch?v=hEEU5cIDauc) |
+| 2024-01-01 | [حصار غzـة: الخير الذي في الشر (مقطع قصير)](20240101_elOfqFB3IY8.md) | Kamal Khateb |  | 617 | [original](https://www.youtube.com/watch?v=elOfqFB3IY8) |
