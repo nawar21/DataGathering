@@ -1,0 +1,45 @@
+# الأنبار.. وأهميتها الاستراتيجية - pls48 -tv شاشة موقع فلسطينيو48
+
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114169](http://pls48.net/medianew/?mod=showvideo&ID=1114169) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20140808191244/http://pls48.net/medianew/?mod=showvideo&ID=1114169)
+
+| Field | Value |
+|---|---|
+| Source | Wayback: pls48.net |
+| Date | 2014-08-08 |
+| Author / channel | pls48.net |
+| Official | yes (pre-ban official outlet) |
+| Type | archived web page |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114169) |
+| Archived from | Wayback capture 20140808191244 |
+| Text origin | extracted from HTML |
+| People mentioned | رائد صلاح |
+| Words | 119 |
+
+---
+
+الرئيسية
+مرئيات
+صوتيات
+تصنيفات اخرى
+موقع فلسطينيو 48
+اتصل بنا
+الرئيسية
+»
+مرئيات
+»
+اخبار
+» الأنبار.. وأهميتها الاستراتيجية
+عدد المشاهدات: 469 - تاريخ النشر:04/01/2014
+كلمة الشيخ رائد صلاح بلقاء مؤسسة الصدقة الجارية ...
+مظاهرة امام مقر اعتقال الشيخ رائد صلاح في ...
+بلدية ام الفحم ويستمر البناء والعطاء 2011
+حملة توزيع الغذاء والدواء في غزة من فلسطينيو ...
+ليلة رمضانية في طرعان تضامنًا مع غزة
+تقرير الافطار في الكنيسة في غزة- مؤسسة الإغاثة ...
+شيخ الأقصى: "نرفض كلّ سلوكيات داعش الدموية"
+الإغاثة الإنسانية: الافطار الاول الجماعي في غزة
+مسيرة في الفرديس تندد بالعدوان على غزة
+أسباب وتداعيات وقف رحلات الطيران إلى تل أبيب
+شهادات سكان قرية خزاعة على المجازر
+معسكر بناء وبقاء ام الفحم
+Powered & Designed by

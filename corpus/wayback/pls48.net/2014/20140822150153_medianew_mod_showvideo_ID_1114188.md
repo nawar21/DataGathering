@@ -1,0 +1,45 @@
+# جو تيوب | قول نعم - pls48 -tv شاشة موقع فلسطينيو48
+
+**Source:** [http://pls48.net/medianew/?mod=showvideo&ID=1114188](http://pls48.net/medianew/?mod=showvideo&ID=1114188) · **Archived copy:** [Wayback Machine](https://web.archive.org/web/20140822150153/http://pls48.net/medianew/?mod=showvideo&ID=1114188)
+
+| Field | Value |
+|---|---|
+| Source | Wayback: pls48.net |
+| Date | 2014-08-22 |
+| Author / channel | pls48.net |
+| Official | yes (pre-ban official outlet) |
+| Type | archived web page |
+| Original URL | [link](http://pls48.net/medianew/?mod=showvideo&ID=1114188) |
+| Archived from | Wayback capture 20140822150153 |
+| Text origin | extracted from HTML |
+| People mentioned | - |
+| Words | 101 |
+
+---
+
+الرئيسية
+مرئيات
+صوتيات
+تصنيفات اخرى
+موقع فلسطينيو 48
+اتصل بنا
+الرئيسية
+»
+مرئيات
+»
+مصر
+» جو تيوب | قول نعم
+عدد المشاهدات: 699 - تاريخ النشر:13/01/2014
+جو تيوب | غـزّة وبنيامين سـيـسـنـيـاهو
+جو تيوب | انتخبوا السكران
+جو تيوب | آل سعود آل زايد آل خرم
+جو تيوب | طبيب أول عبعاطي
+جو تيوب | رجل الحرب والمكرونة
+جو تيوب | الفنكوش
+جديد جو تيوب | مولانا العسكري
+جو تيوب | مصر 2013
+جو تيوب | آه يا قفا
+جو تيوب | مين اللي بـيـقـتــل الضباط
+جديد جوتيوب | المواطنين الشرفاء
+جو تيوب | خد فيشار
+Powered & Designed by
