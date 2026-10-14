@@ -15,6 +15,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from build_corpus import DB, norm
+from subjects import own_item
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "analysis"
@@ -50,16 +51,8 @@ def period(d):
 
 
 def subject(row):
-    f, author, title = row["file"], row["author"] or "", norm(row["title"] or "")
-    if f.startswith("mawteni48/"):
-        if "كمال خطيب" in author or "كمال الخطيب" in author: return "Kamal Khatib", "article"
-        if "رائد صلاح" in author: return "Raed Salah", "article"
-    if f.startswith("youtube/KamalKhateb/"): return "Kamal Khatib", "sermon/video"
-    if f.startswith("telegram/kamalkhatib/"): return "Kamal Khatib", "telegram"
-    if f.startswith(("youtube/", "wayback/")):
-        if re.search("رائد صلاح", title): return "Raed Salah", "sermon/video" if f.startswith("youtube/") else "pre-ban web"
-        if re.search("كمال (ال)?خطيب", title): return "Kamal Khatib", "sermon/video" if f.startswith("youtube/") else "pre-ban web"
-    return None, None
+    who, venue, _ = own_item(row)
+    return who, venue
 
 
 def body_of(path):
