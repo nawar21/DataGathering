@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+
+        #root { position: absolute; inset: 0; background: #0F1514; color: #ECE6D8; overflow: hidden; font-family: "IBM Plex Mono", monospace; }
+        .glow { position: absolute; width: 1400px; height: 1400px; left: 820px; top: -420px; border-radius: 50%;
+          background: radial-gradient(circle, rgba(201,162,74,0.24) 0%, rgba(201,162,74,0.08) 38%, rgba(201,162,74,0) 70%); }
+        .ghost { position: absolute; right: -40px; bottom: -150px; width: 1600px; height: 520px; }
+        .ghost::before { content: "آخر الزمان"; position: absolute; right: 0; bottom: 0; font-family: "Amiri", serif; font-weight: 700; font-size: 460px;
+          line-height: 1; color: rgba(236,230,216,0.10); direction: rtl; white-space: nowrap; }
+        .grid { position: absolute; inset: 0;
+          background-image: linear-gradient(rgba(236,230,216,0.07) 2px, transparent 2px), linear-gradient(90deg, rgba(236,230,216,0.07) 2px, transparent 2px);
+          background-size: 144px 144px; background-position: 96px 72px; }
+        .eyebrow { font-size: 24px; letter-spacing: 0.16em; text-transform: uppercase; color: #C9A24A; font-weight: 700; }
+
+        #election-h { position: absolute; left: 96px; top: 80px; width: 1500px; display: flex; flex-direction: column; gap: 16px; }
+        #election-h .h { font-family: "Amiri", serif; font-weight: 700; font-size: 76px; line-height: 1.05; color: #ECE6D8; }
+        #election-grid { position: absolute; left: 96px; top: 300px; width: 1728px; display: flex; flex-direction: column; gap: 40px; }
+        .grp { display: flex; flex-direction: column; gap: 14px; }
+        .who { display: flex; align-items: baseline; gap: 22px; }
+        .who .ar { font-family: "Amiri", serif; font-weight: 700; font-size: 48px; direction: rtl; color: #ECE6D8; }
+        .who .en { font-size: 22px; letter-spacing: 0.12em; text-transform: uppercase; color: #A9B3AE; }
+        .row { display: grid; grid-template-columns: 470px 860px 130px 200px; align-items: center; column-gap: 22px; height: 52px; }
+        .lab { font-size: 24px; color: #ECE6D8; }
+        .track { height: 30px; background: rgba(236,230,216,0.12); }
+        .fill { height: 100%; background: #A9B3AE; transform-origin: left center; }
+        .fill.acc { background: #C9A24A; }
+        .pct { font-size: 40px; line-height: 1; font-weight: 700; color: #ECE6D8; font-variant-numeric: tabular-nums; }
+        .n { font-size: 20px; color: #A9B3AE; font-variant-numeric: tabular-nums; }
+        #election-verdict { position: absolute; left: 96px; bottom: 150px; width: 1728px; font-family: "Amiri", serif; font-weight: 700; font-size: 44px; line-height: 1.2; color: #C9A24A; white-space: nowrap; }
+        #election-foot { position: absolute; left: 96px; bottom: 82px; width: 1728px; font-size: 20px; color: #A9B3AE; }
+
+      </style>
+      <div id="root" data-composition-id="election" data-width="1920" data-height="1080">
+        <div id="election-grid" class="grid"></div>
+        <div id="election-glow" class="glow" data-layout-allow-overflow></div>
+        <div id="election-ghost" class="ghost" aria-hidden="true" data-layout-allow-overflow></div>
+        <div id="election-h"><div class="eyebrow">Election timing</div><div class="h">Does end-times language rise before elections?</div></div>
+        <div id="election-grid"><div class="grp" id="election-g0"><div class="who"><span class="ar" lang="ar">كمال خطيب</span><span class="en">Kamal Khatib</span></div><div class="row"><div class="lab">60 days before an election</div>
+              <div class="track"><div id="election-fill-00" class="fill acc" style="width:36.7%"></div></div>
+              <div class="pct">11%</div><div class="n">n = 142</div></div><div class="row"><div class="lab">All other times</div>
+              <div class="track"><div id="election-fill-01" class="fill " style="width:46.7%"></div></div>
+              <div class="pct">14%</div><div class="n">n = 1,581</div></div></div><div class="grp" id="election-g1"><div class="who"><span class="ar" lang="ar">رائد صلاح</span><span class="en">Raed Salah</span></div><div class="row"><div class="lab">60 days before an election</div>
+              <div class="track"><div id="election-fill-10" class="fill acc" style="width:90.0%"></div></div>
+              <div class="pct">27%</div><div class="n">n = 48</div></div><div class="row"><div class="lab">All other times</div>
+              <div class="track"><div id="election-fill-11" class="fill " style="width:70.0%"></div></div>
+              <div class="pct">21%</div><div class="n">n = 616</div></div></div></div>
+        <div id="election-verdict">No consistent rise: lower for Khatib, slightly higher for Salah (small sample).</div>
+        <div id="election-foot">Share of each man’s own items (2014–2026) containing end-times terms. Elections: Knesset 2015, 2019 ×2, 2020, 2021, 2022 · municipal 2018, 2024.</div>
+      </div>
+      <script>
+        (function () {
+          const tl = gsap.timeline({ paused: true });
+          tl.fromTo("#election-glow", { scale: 0.92, opacity: 0.75 }, { scale: 1.06, opacity: 1, duration: 3.50, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+          tl.fromTo("#election-ghost", { x: 40 }, { x: -60, duration: 7.00, ease: "none" }, 0);
+          tl.fromTo("#election-grid", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 0);
+
+          tl.fromTo("#election-h .eyebrow", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0.05);
+          tl.fromTo("#election-h .h", { opacity: 0, y: 34 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out" }, 0.12);
+          tl.fromTo("#election-g0", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: "power2.out" }, 0.4);
+          tl.fromTo("#election-g1", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+                    tl.fromTo("#election-fill-00", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power3.out" }, 0.55);
+          tl.fromTo("#election-fill-01", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power3.out" }, 0.70);
+          tl.fromTo("#election-fill-10", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power3.out" }, 1.00);
+          tl.fromTo("#election-fill-11", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power3.out" }, 1.15);
+          tl.fromTo("#election-verdict", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.5)" }, 1.9);
+          tl.fromTo("#election-foot", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "sine.out" }, 2.2);
+          tl.to(["#election-h", "#election-grid", "#election-verdict", "#election-foot"], { opacity: 0, duration: 0.22, ease: "power1.in" }, 6.76);
+          window.__timelines["election"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

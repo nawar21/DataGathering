@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        #root { position: absolute; inset: 0; font-family: "IBM Plex Mono", monospace; color: #ECE6D8; }
+        #rail-box { position: absolute; left: 96px; width: 1728px; bottom: 76px; height: 112px; }
+        #rail-in { position: absolute; inset: 0; }
+        #rail-line { position: absolute; left: 0; right: 0; bottom: 44px; height: 3px; background: rgba(236,230,216,0.6); }
+        .yr { position: absolute; bottom: 0; width: 0; }
+        .yr i { position: absolute; left: -1px; bottom: 36px; width: 2px; height: 18px; background: rgba(236,230,216,0.6); }
+        .yr span { position: absolute; left: 6px; bottom: 0; font-size: 20px; color: #A9B3AE; font-variant-numeric: tabular-nums; }
+        .el { position: absolute; bottom: 38px; width: 14px; height: 14px; margin-left: -7px; background: #ECE6D8; transform: rotate(45deg); }
+        .banmk { position: absolute; bottom: 30px; width: 4px; margin-left: -2px; height: 46px; background: #C9A24A; }
+        .banmk span { position: absolute; right: 10px; bottom: -30px; font-size: 18px; font-weight: 700; letter-spacing: 0.1em; color: #C9A24A; }
+        #rail-mk { position: absolute; left: 0; bottom: 45px; width: 0; height: 0; }
+        #rail-dot { position: absolute; left: -10px; top: -10px; width: 20px; height: 20px; border-radius: 50%; background: #C9A24A; box-shadow: 0 0 0 5px rgba(201,162,74,0.3); }
+        .dl { position: absolute; bottom: 64px; margin-left: -110px; width: 220px; text-align: center; font-size: 20px; font-weight: 700; letter-spacing: 0.06em; color: #C9A24A; opacity: 0; }
+        #rail-legend { position: absolute; right: 0; bottom: -40px; font-size: 18px; letter-spacing: 0.08em; color: #A9B3AE; text-transform: uppercase; }
+        #rail-legend b { display: inline-block; width: 12px; height: 12px; background: #ECE6D8; transform: rotate(45deg); margin-right: 10px; }
+      </style>
+      <div id="root" data-composition-id="rail" data-width="1920" data-height="1080">
+        <div id="rail-box"><div id="rail-in">
+          <div id="rail-line"></div><div class="yr" style="left:0.0px"><i></i><span>2014</span></div><div class="yr" style="left:132.9px"><i></i><span>2015</span></div><div class="yr" style="left:265.8px"><i></i><span>2016</span></div><div class="yr" style="left:398.8px"><i></i><span>2017</span></div><div class="yr" style="left:531.7px"><i></i><span>2018</span></div><div class="yr" style="left:664.6px"><i></i><span>2019</span></div><div class="yr" style="left:797.5px"><i></i><span>2020</span></div><div class="yr" style="left:930.5px"><i></i><span>2021</span></div><div class="yr" style="left:1063.4px"><i></i><span>2022</span></div><div class="yr" style="left:1196.3px"><i></i><span>2023</span></div><div class="yr" style="left:1329.2px"><i></i><span>2024</span></div><div class="yr" style="left:1462.2px"><i></i><span>2025</span></div><div class="yr" style="left:1595.1px"><i></i><span>2026</span></div><div class="el" style="left:160.8px"></div><div class="el" style="left:641.7px"></div><div class="el" style="left:700.7px"></div><div class="el" style="left:758.9px"></div><div class="el" style="left:820.0px"></div><div class="el" style="left:960.5px"></div><div class="el" style="left:1174.2px"></div><div class="el" style="left:1349.6px"></div><div id="rail-ban" class="banmk" style="left:249.4px"><span>BAN</span></div>
+          <div id="rail-legend"><b></b>Knesset / municipal election</div>
+          <div id="rail-lab-c1" class="dl" style="left:125.8px">12 Dec 2014</div><div id="rail-lab-c2" class="dl" style="left:248.0px">13 Nov 2015</div><div id="rail-lab-c3" class="dl" style="left:273.7px">23 Jan 2016</div><div id="rail-lab-c9" class="dl" style="left:811.1px">8 Feb 2020</div><div id="rail-lab-g1" class="dl" style="left:1035.2px">15 Oct 2021</div><div id="rail-lab-c4" class="dl" style="left:1175.2px">4 Nov 2022</div><div id="rail-lab-c5" class="dl" style="left:1325.7px">22 Dec 2023</div><div id="rail-lab-c6" class="dl" style="left:1340.7px">2 Feb 2024</div><div id="rail-lab-c7" class="dl" style="left:1399.6px">12 Jul 2024</div><div id="rail-lab-c8" class="dl" style="left:1624.0px">20 Mar 2026</div><div id="rail-lab-ban" class="dl" style="left:249.4px">17 Nov 2015</div>
+          <div id="rail-mk"><div id="rail-dot"></div></div>
+        </div></div>
+      </div>
+      <script>
+        (function () {
+          const tl = gsap.timeline({ paused: true });
+                    tl.fromTo("#rail-in", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0);
+          tl.fromTo("#rail-mk", { x: 65.8 }, { x: 125.8, duration: 0.6, ease: "power3.out" }, 0);
+          tl.fromTo("#rail-lab-c1", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 0.25);
+          tl.to("#rail-lab-c1", { opacity: 0, duration: 0.18, ease: "power1.in" }, 3.64);
+          tl.fromTo("#rail-mk", { x: 125.8 }, { x: 248.0, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 3.84);
+          tl.fromTo("#rail-lab-c2", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 4.09);
+          tl.to("#rail-lab-c2", { opacity: 0, duration: 0.18, ease: "power1.in" }, 7.04);
+          tl.fromTo("#rail-mk", { x: 248.0 }, { x: 249.4, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 7.24);
+          tl.fromTo("#rail-lab-ban", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 7.49);
+          tl.to("#rail-lab-ban", { opacity: 0, duration: 0.18, ease: "power1.in" }, 9.04);
+          tl.fromTo("#rail-mk", { x: 249.4 }, { x: 273.7, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 9.24);
+          tl.fromTo("#rail-lab-c3", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 9.49);
+          tl.to("#rail-lab-c3", { opacity: 0, duration: 0.18, ease: "power1.in" }, 15.84);
+          tl.fromTo("#rail-mk", { x: 273.7 }, { x: 811.1, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 16.04);
+          tl.fromTo("#rail-lab-c9", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 16.29);
+          tl.to("#rail-lab-c9", { opacity: 0, duration: 0.18, ease: "power1.in" }, 20.84);
+          tl.fromTo("#rail-mk", { x: 811.1 }, { x: 1035.2, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 21.04);
+          tl.fromTo("#rail-lab-g1", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 21.29);
+          tl.to("#rail-lab-g1", { opacity: 0, duration: 0.18, ease: "power1.in" }, 27.04);
+          tl.fromTo("#rail-mk", { x: 1035.2 }, { x: 1175.2, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 27.24);
+          tl.fromTo("#rail-lab-c4", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 27.49);
+          tl.to("#rail-lab-c4", { opacity: 0, duration: 0.18, ease: "power1.in" }, 33.19);
+          tl.fromTo("#rail-mk", { x: 1175.2 }, { x: 1325.7, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 33.39);
+          tl.fromTo("#rail-lab-c5", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 33.64);
+          tl.to("#rail-lab-c5", { opacity: 0, duration: 0.18, ease: "power1.in" }, 36.89);
+          tl.fromTo("#rail-mk", { x: 1325.7 }, { x: 1340.7, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 37.09);
+          tl.fromTo("#rail-lab-c6", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 37.34);
+          tl.to("#rail-lab-c6", { opacity: 0, duration: 0.18, ease: "power1.in" }, 43.94);
+          tl.fromTo("#rail-mk", { x: 1340.7 }, { x: 1399.6, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 44.14);
+          tl.fromTo("#rail-lab-c7", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 44.39);
+          tl.to("#rail-lab-c7", { opacity: 0, duration: 0.18, ease: "power1.in" }, 50.64);
+          tl.fromTo("#rail-mk", { x: 1399.6 }, { x: 1624.0, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 50.84);
+          tl.fromTo("#rail-lab-c8", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 51.09);
+          tl.to("#rail-lab-c8", { opacity: 0, duration: 0.18, ease: "power1.in" }, 54.69);
+          tl.fromTo("#rail-dot", { scale: 1 }, { scale: 1.35, duration: 0.7, ease: "sine.inOut", yoyo: true, repeat: 39 }, 0);
+          tl.fromTo("#rail-ban", { opacity: 0.8 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 7.24);
+          tl.to("#rail-in", { opacity: 0, duration: 0.3, ease: "power1.in" }, 54.57);
+          window.__timelines["rail"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

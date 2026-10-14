@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0F1514; }
+      #root { position: relative; width: 100%; height: 100%; background: #0F1514; font-family: "IBM Plex Mono", monospace; color: #ECE6D8; }
+      .vid { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="87.33" data-width="1920" data-height="1080">
+      <video id="v-c1" class="clip vid" src="assets/clips/c1.mp4" data-start="3.5" data-duration="3.84"
+        data-media-start="1.98" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 3.76, "v": 1}, {"t": 3.84, "v": 0}]}]}' style="object-position: 50% 30%;  z-index: 1"></video>
+      <video id="v-c2" class="clip vid" src="assets/clips/c2.mp4" data-start="7.34" data-duration="3.4"
+        data-media-start="1.55" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 3.32, "v": 1}, {"t": 3.4, "v": 0}]}]}' style="object-position: 50% 35%; transform: scale(1.7); transform-origin: 54% 22%; z-index: 2"></video>
+      <video id="v-c3" class="clip vid" src="assets/clips/c3.mp4" data-start="12.74" data-duration="6.8"
+        data-media-start="1.4" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 6.72, "v": 1}, {"t": 6.8, "v": 0}]}]}' style="object-position: 50% 35%;  z-index: 3"></video>
+      <video id="v-c9" class="clip vid" src="assets/clips/c9.mp4" data-start="19.54" data-duration="5.0"
+        data-media-start="1.95" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 4.92, "v": 1}, {"t": 5.0, "v": 0}]}]}' style="object-position: 50% 30%;  z-index: 4"></video>
+      <video id="v-c4" class="clip vid" src="assets/clips/c4.mp4" data-start="30.74" data-duration="6.15"
+        data-media-start="1.8" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 6.07, "v": 1}, {"t": 6.15, "v": 0}]}]}' style="object-position: 50% 35%;  z-index: 5"></video>
+      <video id="v-c5" class="clip vid" src="assets/clips/c5.mp4" data-start="36.89" data-duration="3.7"
+        data-media-start="1.85" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 3.62, "v": 1}, {"t": 3.7, "v": 0}]}]}' style="object-position: 50% 35%;  z-index: 6"></video>
+      <video id="v-c6" class="clip vid" src="assets/clips/c6.mp4" data-start="40.59" data-duration="7.05"
+        data-media-start="1.7" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 6.97, "v": 1}, {"t": 7.05, "v": 0}]}]}' style="object-position: 50% 35%;  z-index: 7"></video>
+      <video id="v-c7" class="clip vid" src="assets/clips/c7.mp4" data-start="47.64" data-duration="6.7"
+        data-media-start="1.7" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 6.62, "v": 1}, {"t": 6.7, "v": 0}]}]}' style="object-position: 50% 35%;  z-index: 8"></video>
+      <video id="v-c8" class="clip vid" src="assets/clips/c8.mp4" data-start="54.34" data-duration="4.05"
+        data-media-start="1.5" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 3.97, "v": 1}, {"t": 4.05, "v": 0}]}]}' style="object-position: 50% 35%;  z-index: 9"></video>
+      <video id="v-x1" class="clip vid" src="assets/clips/x1.mp4" data-start="61.79" data-duration="5.57"
+        data-media-start="6.85" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 5.49, "v": 1}, {"t": 5.57, "v": 0}]}]}' style="object-position: 50% 30%; transform: scale(1.6); transform-origin: 58% 18%; z-index: 10"></video>
+      <video id="v-x2" class="clip vid" src="assets/clips/x2.mp4" data-start="67.36" data-duration="6.97"
+        data-media-start="12.33" data-track-index="0" playsinline data-has-audio="true" data-volume="1"
+        data-automation='{"version": 1, "lanes": [{"target": "volume", "points": [{"t": 0, "v": 0}, {"t": 0.06, "v": 1}, {"t": 6.89, "v": 1}, {"t": 6.97, "v": 0}]}]}' style="object-position: 50% 35%;  z-index: 11"></video>
+      <div id="h-quote-c1" data-composition-id="quote-c1" data-composition-src="compositions/quote-c1.html"
+        data-start="3.5" data-duration="3.84" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-c2" data-composition-id="quote-c2" data-composition-src="compositions/quote-c2.html"
+        data-start="7.34" data-duration="3.4" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-c3" data-composition-id="quote-c3" data-composition-src="compositions/quote-c3.html"
+        data-start="12.74" data-duration="6.8" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-c9" data-composition-id="quote-c9" data-composition-src="compositions/quote-c9.html"
+        data-start="19.54" data-duration="5.0" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-g1" data-composition-id="quote-g1" data-composition-src="compositions/quote-g1.html"
+        data-start="24.54" data-duration="6.2" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-c4" data-composition-id="quote-c4" data-composition-src="compositions/quote-c4.html"
+        data-start="30.74" data-duration="6.15" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-c5" data-composition-id="quote-c5" data-composition-src="compositions/quote-c5.html"
+        data-start="36.89" data-duration="3.7" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-c6" data-composition-id="quote-c6" data-composition-src="compositions/quote-c6.html"
+        data-start="40.59" data-duration="7.05" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-c7" data-composition-id="quote-c7" data-composition-src="compositions/quote-c7.html"
+        data-start="47.64" data-duration="6.7" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-c8" data-composition-id="quote-c8" data-composition-src="compositions/quote-c8.html"
+        data-start="54.34" data-duration="4.05" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-x1" data-composition-id="quote-x1" data-composition-src="compositions/quote-x1.html"
+        data-start="61.79" data-duration="5.57" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-quote-x2" data-composition-id="quote-x2" data-composition-src="compositions/quote-x2.html"
+        data-start="67.36" data-duration="6.97" data-track-index="2" data-width="1920" data-height="1080" style="z-index: 20"></div>
+      <div id="h-title" data-composition-id="title" data-composition-src="compositions/title.html"
+        data-start="0.0" data-duration="3.5" data-track-index="1" data-width="1920" data-height="1080" style="z-index: 15"></div>
+      <div id="h-ban" data-composition-id="ban" data-composition-src="compositions/ban.html"
+        data-start="10.74" data-duration="2.0" data-track-index="1" data-width="1920" data-height="1080" style="z-index: 15"></div>
+      <div id="h-election" data-composition-id="election" data-composition-src="compositions/election.html"
+        data-start="74.33" data-duration="7.0" data-track-index="1" data-width="1920" data-height="1080" style="z-index: 15"></div>
+      <div id="h-end" data-composition-id="end" data-composition-src="compositions/end.html"
+        data-start="81.33" data-duration="6.0" data-track-index="1" data-width="1920" data-height="1080" style="z-index: 15"></div>
+      <div id="h-contrast" data-composition-id="contrast" data-composition-src="compositions/contrast.html"
+        data-start="58.39" data-duration="3.4" data-track-index="1" data-width="1920" data-height="1080" style="z-index: 15"></div>
+      <div id="h-rail" data-composition-id="rail" data-composition-src="compositions/rail.html"
+        data-start="3.5" data-duration="54.89" data-track-index="3" data-width="1920" data-height="1080" style="z-index: 40"></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

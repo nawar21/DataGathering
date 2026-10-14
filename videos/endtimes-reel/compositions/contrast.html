@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+
+        #root { position: absolute; inset: 0; background: #0F1514; color: #ECE6D8; overflow: hidden; font-family: "IBM Plex Mono", monospace; }
+        .glow { position: absolute; width: 1400px; height: 1400px; left: 820px; top: -420px; border-radius: 50%;
+          background: radial-gradient(circle, rgba(201,162,74,0.24) 0%, rgba(201,162,74,0.08) 38%, rgba(201,162,74,0) 70%); }
+        .ghost { position: absolute; right: -40px; bottom: -150px; width: 1600px; height: 520px; }
+        .ghost::before { content: "آخر الزمان"; position: absolute; right: 0; bottom: 0; font-family: "Amiri", serif; font-weight: 700; font-size: 460px;
+          line-height: 1; color: rgba(236,230,216,0.10); direction: rtl; white-space: nowrap; }
+        .grid { position: absolute; inset: 0;
+          background-image: linear-gradient(rgba(236,230,216,0.07) 2px, transparent 2px), linear-gradient(90deg, rgba(236,230,216,0.07) 2px, transparent 2px);
+          background-size: 144px 144px; background-position: 96px 72px; }
+        .eyebrow { font-size: 24px; letter-spacing: 0.16em; text-transform: uppercase; color: #C9A24A; font-weight: 700; }
+
+        #contrast-box { position: absolute; left: 96px; top: 230px; width: 1600px; display: flex; flex-direction: column; gap: 26px; }
+        #contrast-h { font-family: "Amiri", serif; font-weight: 700; font-size: 96px; line-height: 1.02; color: #ECE6D8; }
+        #contrast-ar { font-family: "Amiri", serif; font-weight: 400; font-size: 46px; direction: rtl; text-align: left; color: #A9B3AE; }
+        #contrast-p { font-size: 28px; line-height: 1.45; color: #ECE6D8; max-width: 1500px; }
+
+      </style>
+      <div id="root" data-composition-id="contrast" data-width="1920" data-height="1080">
+        <div id="contrast-grid" class="grid"></div>
+        <div id="contrast-glow" class="glow" data-layout-allow-overflow></div>
+        <div id="contrast-ghost" class="ghost" aria-hidden="true" data-layout-allow-overflow></div>
+        <div id="contrast-box"><div class="eyebrow">Comparison</div><div id="contrast-h">Other leaders, other register</div>
+          <div id="contrast-ar" lang="ar">حسام أبو ليل · سليمان اغبارية · يوسف عواودة · زاهي نجيدات</div><div id="contrast-p">10 of their speeches transcribed in full: no end-times terms. They speak of patience and eventual victory instead.</div></div>
+      </div>
+      <script>
+        (function () {
+          const tl = gsap.timeline({ paused: true });
+          tl.fromTo("#contrast-glow", { scale: 0.92, opacity: 0.75 }, { scale: 1.06, opacity: 1, duration: 1.70, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+          tl.fromTo("#contrast-ghost", { x: 40 }, { x: -60, duration: 3.40, ease: "none" }, 0);
+          tl.fromTo("#contrast-grid", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 0);
+
+          tl.fromTo("#contrast-box .eyebrow", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0.05);
+          tl.fromTo("#contrast-h", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out" }, 0.12);
+          tl.fromTo("#contrast-ar", { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.5, ease: "back.out(1.4)" }, 0.4);
+          tl.fromTo("#contrast-p", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "sine.out" }, 0.7);
+          tl.to("#contrast-box", { opacity: 0, duration: 0.2, ease: "power1.in" }, 3.18);
+          window.__timelines["contrast"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

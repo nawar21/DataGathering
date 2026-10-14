@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+
+        #root { position: absolute; inset: 0; background: #0F1514; color: #ECE6D8; overflow: hidden; font-family: "IBM Plex Mono", monospace; }
+        .glow { position: absolute; width: 1400px; height: 1400px; left: 820px; top: -420px; border-radius: 50%;
+          background: radial-gradient(circle, rgba(201,162,74,0.24) 0%, rgba(201,162,74,0.08) 38%, rgba(201,162,74,0) 70%); }
+        .ghost { position: absolute; right: -40px; bottom: -150px; width: 1600px; height: 520px; }
+        .ghost::before { content: "آخر الزمان"; position: absolute; right: 0; bottom: 0; font-family: "Amiri", serif; font-weight: 700; font-size: 460px;
+          line-height: 1; color: rgba(236,230,216,0.10); direction: rtl; white-space: nowrap; }
+        .grid { position: absolute; inset: 0;
+          background-image: linear-gradient(rgba(236,230,216,0.07) 2px, transparent 2px), linear-gradient(90deg, rgba(236,230,216,0.07) 2px, transparent 2px);
+          background-size: 144px 144px; background-position: 96px 72px; }
+        .eyebrow { font-size: 24px; letter-spacing: 0.16em; text-transform: uppercase; color: #C9A24A; font-weight: 700; }
+
+        #end-l { position: absolute; left: 96px; top: 96px; width: 900px; display: flex; flex-direction: column; gap: 22px; }
+        #end-l .h { font-family: "Amiri", serif; font-weight: 700; font-size: 84px; line-height: 1.0; color: #ECE6D8; }
+        #end-l p { font-size: 24px; line-height: 1.5; color: #ECE6D8; }
+        #end-r { position: absolute; left: 1080px; top: 110px; width: 744px; display: flex; flex-direction: column; gap: 9px; }
+        #end-r .s { font-size: 19px; color: #A9B3AE; font-variant-numeric: tabular-nums; }
+        #end-r .s b { color: #C9A24A; margin-right: 10px; }
+        #end-stamp { position: absolute; left: 96px; bottom: 90px; font-size: 22px; letter-spacing: 0.14em; text-transform: uppercase; color: #0F1514; background: #C9A24A; padding: 10px 16px; font-weight: 700; }
+
+      </style>
+      <div id="root" data-composition-id="end" data-width="1920" data-height="1080">
+        <div id="end-grid" class="grid"></div>
+        <div id="end-glow" class="glow" data-layout-allow-overflow></div>
+        <div id="end-ghost" class="ghost" aria-hidden="true" data-layout-allow-overflow></div>
+        <div id="end-l"><div class="eyebrow">Method</div><div class="h">How this was made</div>
+          <p>Keyword scan of 2,453 items by Salah and Khatib, 2014–2026, plus speeches and columns by four other leaders.</p><p>Speeches without YouTube captions were transcribed in full with Whisper (large-v3).</p><p>Excerpts illustrate recurring themes. They are not a representative sample.</p><p>Footage is unaltered and cut only at pauses. Arabic captions are checked against the audio.</p></div>
+        <div id="end-r"><div class="eyebrow">Sources</div><div class="s"><b>01</b> 12 Dec 2014 · youtu.be/g21jNqk85GM @ 27:39</div><div class="s"><b>02</b> 13 Nov 2015 · youtu.be/BcGxbd1eD4w @ 37:26</div><div class="s"><b>03</b> 23 Jan 2016 · youtu.be/DJsjA8iPH0Y @ 27:12</div><div class="s"><b>04</b> 8 Feb 2020 · youtu.be/njSUccZoRGo @ 8:23</div><div class="s"><b>05</b> 15 Oct 2021 · mawteni48.com/archives/176933</div><div class="s"><b>06</b> 4 Nov 2022 · youtu.be/uQmO-UGXWl4 @ 12:52</div><div class="s"><b>07</b> 22 Dec 2023 · youtu.be/hmNqi3ehJos @ 36:58</div><div class="s"><b>08</b> 2 Feb 2024 · youtu.be/4-8sAX8t92M @ 4:44</div><div class="s"><b>09</b> 12 Jul 2024 · youtu.be/PAdDMEnC1a0 @ 13:47</div><div class="s"><b>10</b> 20 Mar 2026 · youtu.be/a8zCTawQbu4 @ 16:52</div><div class="s"><b>11</b> 8 Jan 2016 · youtu.be/LfDu4OkVP6E @ 1:11</div><div class="s"><b>12</b> 24 Feb 2018 · youtu.be/fuE5V9YFuD4 @ 9:20</div></div>
+        <div id="end-stamp">Private research compilation · not for distribution</div>
+      </div>
+      <script>
+        (function () {
+          const tl = gsap.timeline({ paused: true });
+          tl.fromTo("#end-glow", { scale: 0.92, opacity: 0.75 }, { scale: 1.06, opacity: 1, duration: 3.00, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+          tl.fromTo("#end-ghost", { x: 40 }, { x: -60, duration: 6.00, ease: "none" }, 0);
+          tl.fromTo("#end-grid", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 0);
+
+          tl.fromTo("#end-l > *", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out", stagger: 0.1 }, 0.05);
+          tl.fromTo("#end-r > *", { opacity: 0, x: 24 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out", stagger: 0.05 }, 0.3);
+          tl.fromTo("#end-stamp", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)", transformOrigin: "0% 50%" }, 0.9);
+          window.__timelines["end"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

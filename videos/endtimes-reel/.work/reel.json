@@ -1,0 +1,741 @@
+{
+ "message": "How the Northern Branch leadership uses end-times language, 2014-2026: concentrated in Salah, Khatib and a few others, absent in other leaders' speeches, and not rising before elections",
+ "people": {
+  "S": {
+   "ar": "رائد صلاح",
+   "en": "Raed Salah",
+   "role": "Head of the Northern Branch (banned 2015)"
+  },
+  "K": {
+   "ar": "كمال خطيب",
+   "en": "Kamal Khatib",
+   "role": "Deputy head of the Northern Branch"
+  },
+  "H": {
+   "ar": "هاشم عبد الرحمن",
+   "en": "Hashem Abd al-Rahman",
+   "role": "Ex-mayor of Umm al-Fahm"
+  },
+  "G": {
+   "ar": "حامد اغبارية",
+   "en": "Hamed Aghbariya",
+   "role": "Columnist, Mawteni48"
+  },
+  "U": {
+   "ar": "حسام أبو ليل",
+   "en": "Hussam Abu Leil",
+   "role": "Second deputy head of the Northern Branch"
+  },
+  "A": {
+   "ar": "سليمان اغبارية",
+   "en": "Sulaiman Aghbariya",
+   "role": "Head of the movement’s Jerusalem & Al-Aqsa file"
+  }
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "who": "K",
+   "date": "2014-12-12",
+   "date_label": "12 Dec 2014",
+   "in": 1.98,
+   "out": 5.82,
+   "media_start": 1.98,
+   "yt": "g21jNqk85GM",
+   "src_time": "27:39",
+   "words": [
+    {
+     "w": "من",
+     "s": 0.12,
+     "e": 0.32
+    },
+    {
+     "w": "علامات",
+     "s": 0.32,
+     "e": 0.8
+    },
+    {
+     "w": "الساعة",
+     "s": 0.8,
+     "e": 1.2
+    },
+    {
+     "w": "أن",
+     "s": 1.2,
+     "e": 1.38
+    },
+    {
+     "w": "يُخوَّن",
+     "s": 1.38,
+     "e": 1.82
+    },
+    {
+     "w": "الأمين",
+     "s": 1.82,
+     "e": 2.48
+    },
+    {
+     "w": "ويُؤتمَن",
+     "s": 2.48,
+     "e": 3.26
+    },
+    {
+     "w": "الخائن",
+     "s": 3.26,
+     "e": 3.8
+    }
+   ],
+   "theme": "Signs of the Hour",
+   "period": "Before the ban",
+   "note": "",
+   "venue": "Friday sermon (“Abu Bakr al-Siddiq”)",
+   "channel": "YouTube · Kamal Khateb (official)",
+   "pos": "50% 30%"
+  },
+  {
+   "id": "c2",
+   "who": "S",
+   "date": "2015-11-13",
+   "date_label": "13 Nov 2015",
+   "in": 1.55,
+   "out": 4.95,
+   "media_start": 1.55,
+   "yt": "BcGxbd1eD4w",
+   "src_time": "37:26",
+   "words": [
+    {
+     "w": "أبشروا،",
+     "s": 0.11,
+     "e": 0.69
+    },
+    {
+     "w": "الاحتلال",
+     "s": 1.11,
+     "e": 1.77
+    },
+    {
+     "w": "الإسرائيلي",
+     "s": 1.77,
+     "e": 2.53
+    },
+    {
+     "w": "إلى",
+     "s": 2.53,
+     "e": 2.81
+    },
+    {
+     "w": "زوال",
+     "s": 2.81,
+     "e": 3.29
+    }
+   ],
+   "theme": "The “second promise” (Q 17:7)",
+   "period": "Before the ban",
+   "note": "4 days before the ban",
+   "venue": "Friday sermon, al-Hilal mosque, Rahat",
+   "channel": "YouTube · Q PRESS",
+   "pos": "50% 35%",
+   "zoom": [
+    1.7,
+    "54% 22%"
+   ]
+  },
+  {
+   "id": "c3",
+   "who": "K",
+   "date": "2016-01-23",
+   "date_label": "23 Jan 2016",
+   "in": 1.4,
+   "out": 8.2,
+   "media_start": 1.4,
+   "yt": "DJsjA8iPH0Y",
+   "src_time": "27:12",
+   "words": [
+    {
+     "w": "ثم",
+     "s": 0.08,
+     "e": 0.55
+    },
+    {
+     "w": "تكون",
+     "s": 0.55,
+     "e": 1.2
+    },
+    {
+     "w": "خلافة",
+     "s": 1.2,
+     "e": 2.2
+    },
+    {
+     "w": "راشدة",
+     "s": 2.2,
+     "e": 3.13
+    },
+    {
+     "w": "على",
+     "s": 3.7,
+     "e": 4.0
+    },
+    {
+     "w": "منهاج",
+     "s": 4.0,
+     "e": 4.55
+    },
+    {
+     "w": "النبوة،",
+     "s": 4.55,
+     "e": 5.23
+    },
+    {
+     "w": "تعمّ",
+     "s": 5.79,
+     "e": 6.2
+    },
+    {
+     "w": "الأرض",
+     "s": 6.2,
+     "e": 6.65
+    }
+   ],
+   "theme": "Caliphate on the prophetic method",
+   "period": "After the ban",
+   "note": "2 months after the ban",
+   "venue": "Friday sermon (“They will not prevail over Islam”)",
+   "channel": "YouTube · Kamal Khateb (official)",
+   "pos": "50% 35%"
+  },
+  {
+   "id": "c9",
+   "who": "H",
+   "date": "2020-02-08",
+   "date_label": "8 Feb 2020",
+   "in": 1.95,
+   "out": 6.95,
+   "media_start": 1.95,
+   "yt": "njSUccZoRGo",
+   "src_time": "8:23",
+   "words": [
+    {
+     "w": "والآن",
+     "s": 0.17,
+     "e": 0.9
+    },
+    {
+     "w": "اقترب",
+     "s": 0.9,
+     "e": 1.5
+    },
+    {
+     "w": "وعد",
+     "s": 1.5,
+     "e": 1.9
+    },
+    {
+     "w": "الآخرة،",
+     "s": 1.9,
+     "e": 2.2
+    },
+    {
+     "w": "اقترب",
+     "s": 3.13,
+     "e": 3.65
+    },
+    {
+     "w": "وعد",
+     "s": 3.65,
+     "e": 4.0
+    },
+    {
+     "w": "الآخرة",
+     "s": 4.0,
+     "e": 4.75
+    }
+   ],
+   "theme": "The “promise of the Hereafter” (Q 17:104)",
+   "period": "After the ban",
+   "note": "Rally against the “deal of the century”",
+   "venue": "Speech, Wadi Ara imams’ rally, Ara’ara",
+   "channel": "YouTube · Mawteni48",
+   "pos": "50% 30%"
+  },
+  {
+   "id": "g1",
+   "kind": "text",
+   "who": "G",
+   "date": "2021-10-15",
+   "date_label": "15 Oct 2021",
+   "dur": 6.2,
+   "text": "لا يمكنك أن تتخيل إسلاميًا في أروقة الكنيست الصهيوني… إلا إذا أدركت أننا نعيش فتنة من فتن آخر الزمان",
+   "theme": "End-times “fitna” and the Knesset",
+   "period": "Written column",
+   "note": "4 months after Ra’am joined the government",
+   "venue": "Column “The Battle of Awareness (87)”, Mawteni48",
+   "short_url": "mawteni48.com/archives/176933"
+  },
+  {
+   "id": "c4",
+   "who": "S",
+   "date": "2022-11-04",
+   "date_label": "4 Nov 2022",
+   "in": 1.8,
+   "out": 7.95,
+   "media_start": 1.8,
+   "yt": "uQmO-UGXWl4",
+   "src_time": "12:52",
+   "words": [
+    {
+     "w": "نحن",
+     "s": 0.13,
+     "e": 0.5
+    },
+    {
+     "w": "الآن",
+     "s": 0.5,
+     "e": 1.0
+    },
+    {
+     "w": "في",
+     "s": 1.0,
+     "e": 1.25
+    },
+    {
+     "w": "عامين",
+     "s": 1.79,
+     "e": 3.02
+    },
+    {
+     "w": "سيحملان",
+     "s": 3.56,
+     "e": 4.4
+    },
+    {
+     "w": "تغيير",
+     "s": 4.4,
+     "e": 5.1
+    },
+    {
+     "w": "جذري",
+     "s": 5.1,
+     "e": 6.01
+    }
+   ],
+   "theme": "A two-year horizon",
+   "period": "After the ban",
+   "note": "3 days after the Knesset election",
+   "venue": "Friday sermon (“Fateful glad tidings at the door”)",
+   "channel": "YouTube · Mawteni48",
+   "pos": "50% 35%"
+  },
+  {
+   "id": "c5",
+   "who": "K",
+   "date": "2023-12-22",
+   "date_label": "22 Dec 2023",
+   "in": 1.85,
+   "out": 5.55,
+   "media_start": 1.85,
+   "yt": "hmNqi3ehJos",
+   "src_time": "36:58",
+   "words": [
+    {
+     "w": "لا",
+     "s": 0.09,
+     "e": 0.4
+    },
+    {
+     "w": "نقول",
+     "s": 0.4,
+     "e": 0.83
+    },
+    {
+     "w": "كما",
+     "s": 2.25,
+     "e": 2.55
+    },
+    {
+     "w": "يقول",
+     "s": 2.55,
+     "e": 2.95
+    },
+    {
+     "w": "العرّافين",
+     "s": 2.95,
+     "e": 3.58
+    }
+   ],
+   "theme": "Against date-setting",
+   "period": "After the ban",
+   "note": "",
+   "venue": "Friday sermon (“The turn is ours”)",
+   "channel": "YouTube · Kamal Khateb (official)",
+   "pos": "50% 35%"
+  },
+  {
+   "id": "c6",
+   "who": "S",
+   "date": "2024-02-02",
+   "date_label": "2 Feb 2024",
+   "in": 1.7,
+   "out": 8.75,
+   "media_start": 1.7,
+   "yt": "4-8sAX8t92M",
+   "src_time": "4:44",
+   "words": [
+    {
+     "w": "ماذا",
+     "s": 0.1,
+     "e": 0.58
+    },
+    {
+     "w": "بعد",
+     "s": 0.58,
+     "e": 1.06
+    },
+    {
+     "w": "اليوم",
+     "s": 1.06,
+     "e": 1.7
+    },
+    {
+     "w": "التالي",
+     "s": 1.7,
+     "e": 2.42
+    },
+    {
+     "w": "في",
+     "s": 2.42,
+     "e": 2.54
+    },
+    {
+     "w": "الأرض؟",
+     "s": 2.54,
+     "e": 3.3
+    },
+    {
+     "w": "الجواب:",
+     "s": 3.3,
+     "e": 4.42
+    },
+    {
+     "w": "خلافة",
+     "s": 4.59,
+     "e": 5.14
+    },
+    {
+     "w": "على",
+     "s": 5.14,
+     "e": 5.54
+    },
+    {
+     "w": "منهاج",
+     "s": 5.54,
+     "e": 6.22
+    },
+    {
+     "w": "النبوة",
+     "s": 6.22,
+     "e": 6.92
+    }
+   ],
+   "theme": "Caliphate on the prophetic method",
+   "period": "After the ban",
+   "note": "After 7 October",
+   "venue": "Friday sermon (“What after the day after in Gaza”)",
+   "channel": "YouTube · Mawteni48",
+   "pos": "50% 35%"
+  },
+  {
+   "id": "c7",
+   "who": "K",
+   "date": "2024-07-12",
+   "date_label": "12 Jul 2024",
+   "in": 1.7,
+   "out": 8.4,
+   "media_start": 1.7,
+   "yt": "PAdDMEnC1a0",
+   "src_time": "13:47",
+   "words": [
+    {
+     "w": "ينزل",
+     "s": 0.11,
+     "e": 0.68
+    },
+    {
+     "w": "بأمتي",
+     "s": 0.68,
+     "e": 1.54
+    },
+    {
+     "w": "في",
+     "s": 1.54,
+     "e": 1.81
+    },
+    {
+     "w": "آخر",
+     "s": 1.81,
+     "e": 2.27
+    },
+    {
+     "w": "الزمان",
+     "s": 2.27,
+     "e": 3.17
+    },
+    {
+     "w": "بلاءٌ",
+     "s": 3.18,
+     "e": 3.99
+    },
+    {
+     "w": "من",
+     "s": 5.05,
+     "e": 5.45
+    },
+    {
+     "w": "سلطانهم",
+     "s": 5.45,
+     "e": 6.43
+    }
+   ],
+   "theme": "Signs of the Hour",
+   "period": "After the ban",
+   "note": "",
+   "venue": "Friday sermon (“Don’t listen to the fools”)",
+   "channel": "YouTube · Kamal Khateb (official)",
+   "pos": "50% 35%"
+  },
+  {
+   "id": "c8",
+   "who": "K",
+   "date": "2026-03-20",
+   "date_label": "20 Mar 2026",
+   "in": 1.5,
+   "out": 5.55,
+   "media_start": 1.5,
+   "yt": "a8zCTawQbu4",
+   "src_time": "16:52",
+   "words": [
+    {
+     "w": "كيف",
+     "s": 0.11,
+     "e": 0.56
+    },
+    {
+     "w": "سيثبت",
+     "s": 0.56,
+     "e": 1.44
+    },
+    {
+     "w": "أمام",
+     "s": 2.03,
+     "e": 2.48
+    },
+    {
+     "w": "فتنة",
+     "s": 2.48,
+     "e": 2.96
+    },
+    {
+     "w": "الدجال",
+     "s": 2.96,
+     "e": 3.56
+    },
+    {
+     "w": "الكبير؟",
+     "s": 3.56,
+     "e": 3.92
+    }
+   ],
+   "theme": "The Dajjal",
+   "period": "After the ban",
+   "note": "",
+   "venue": "Friday sermon (“The small Dajjal’s trial”)",
+   "channel": "YouTube · Kamal Khateb (official)",
+   "pos": "50% 35%"
+  }
+ ],
+ "ban_after": "c2",
+ "elections": [
+  "2015-03-17",
+  "2018-10-30",
+  "2019-04-09",
+  "2019-09-17",
+  "2020-03-02",
+  "2021-03-23",
+  "2022-11-01",
+  "2024-02-27"
+ ],
+ "election_q": "Does end-times language rise before elections?",
+ "election_stats": [
+  {
+   "ar": "كمال خطيب",
+   "en": "Kamal Khatib",
+   "bars": [
+    {
+     "label": "60 days before an election",
+     "pct": 11,
+     "n": 142
+    },
+    {
+     "label": "All other times",
+     "pct": 14,
+     "n": 1581
+    }
+   ]
+  },
+  {
+   "ar": "رائد صلاح",
+   "en": "Raed Salah",
+   "bars": [
+    {
+     "label": "60 days before an election",
+     "pct": 27,
+     "n": 48
+    },
+    {
+     "label": "All other times",
+     "pct": 21,
+     "n": 616
+    }
+   ]
+  }
+ ],
+ "election_verdict": "No consistent rise: lower for Khatib, slightly higher for Salah (small sample).",
+ "election_foot": "Share of each man’s own items (2014–2026) containing end-times terms. Elections: Knesset 2015, 2019 ×2, 2020, 2021, 2022 · municipal 2018, 2024.",
+ "method": [
+  "Keyword scan of 2,453 items by Salah and Khatib, 2014–2026, plus speeches and columns by four other leaders.",
+  "Speeches without YouTube captions were transcribed in full with Whisper (large-v3).",
+  "Excerpts illustrate recurring themes. They are not a representative sample.",
+  "Footage is unaltered and cut only at pauses. Arabic captions are checked against the audio."
+ ],
+ "contrast": [
+  {
+   "id": "x1",
+   "who": "U",
+   "date": "2016-01-08",
+   "date_label": "8 Jan 2016",
+   "in": 6.85,
+   "out": 12.42,
+   "media_start": 6.85,
+   "yt": "LfDu4OkVP6E",
+   "src_time": "1:11",
+   "words": [
+    {
+     "w": "المظلوم…",
+     "s": 0.1,
+     "e": 0.68
+    },
+    {
+     "w": "صاحب",
+     "s": 2.43,
+     "e": 2.83
+    },
+    {
+     "w": "الحق…",
+     "s": 2.83,
+     "e": 3.23
+    },
+    {
+     "w": "منصور",
+     "s": 4.59,
+     "e": 5.5
+    }
+   ],
+   "theme": "Patience and victory",
+   "period": "No end-times terms in this speech",
+   "note": "Protest tent against the ban",
+   "venue": "Friday sermon in the protest tent",
+   "channel": "YouTube · Q PRESS",
+   "pos": "50% 30%",
+   "zoom": [
+    1.6,
+    "58% 18%"
+   ]
+  },
+  {
+   "id": "x2",
+   "who": "A",
+   "date": "2018-02-24",
+   "date_label": "24 Feb 2018",
+   "in": 12.33,
+   "out": 19.3,
+   "media_start": 12.33,
+   "yt": "fuE5V9YFuD4",
+   "src_time": "9:20",
+   "words": [
+    {
+     "w": "مسيرة",
+     "s": 0.07,
+     "e": 0.52
+    },
+    {
+     "w": "التحرير",
+     "s": 0.52,
+     "e": 1.22
+    },
+    {
+     "w": "إخوانا",
+     "s": 1.22,
+     "e": 1.82
+    },
+    {
+     "w": "تبدأ",
+     "s": 1.82,
+     "e": 2.52
+    },
+    {
+     "w": "اليوم،",
+     "s": 2.52,
+     "e": 3.37
+    },
+    {
+     "w": "محتمل",
+     "s": 3.37,
+     "e": 3.82
+    },
+    {
+     "w": "تنتهي",
+     "s": 3.82,
+     "e": 4.22
+    },
+    {
+     "w": "بأبنائنا،",
+     "s": 4.22,
+     "e": 4.72
+    },
+    {
+     "w": "بأبناء",
+     "s": 4.72,
+     "e": 5.12
+    },
+    {
+     "w": "أبنائنا",
+     "s": 5.12,
+     "e": 5.67
+    },
+    {
+     "w": "بإذن",
+     "s": 5.67,
+     "e": 6.17
+    },
+    {
+     "w": "الله",
+     "s": 6.17,
+     "e": 6.67
+    }
+   ],
+   "theme": "A generational horizon",
+   "period": "No end-times terms in this speech",
+   "note": "“Al-Quds is ours” rally",
+   "venue": "Speech, “Al-Quds is ours” rally, Ara’ara",
+   "channel": "YouTube · Mawteni48",
+   "pos": "50% 35%"
+  }
+ ],
+ "title_others_ar": "هاشم عبد الرحمن · حامد اغبارية · حسام أبو ليل · سليمان اغبارية",
+ "title_en": "Raed Salah · Kamal Khatib · and four other leaders · 2014–2026",
+ "contrast_head": {
+  "h": "Other leaders, other register",
+  "ar": "حسام أبو ليل · سليمان اغبارية · يوسف عواودة · زاهي نجيدات",
+  "p": "10 of their speeches transcribed in full: no end-times terms. They speak of patience and eventual victory instead."
+ }
+}

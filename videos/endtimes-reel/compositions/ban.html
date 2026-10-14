@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+
+        #root { position: absolute; inset: 0; background: #0F1514; color: #ECE6D8; overflow: hidden; font-family: "IBM Plex Mono", monospace; }
+        .glow { position: absolute; width: 1400px; height: 1400px; left: 820px; top: -420px; border-radius: 50%;
+          background: radial-gradient(circle, rgba(201,162,74,0.24) 0%, rgba(201,162,74,0.08) 38%, rgba(201,162,74,0) 70%); }
+        .ghost { position: absolute; right: -40px; bottom: -150px; width: 1600px; height: 520px; }
+        .ghost::before { content: "آخر الزمان"; position: absolute; right: 0; bottom: 0; font-family: "Amiri", serif; font-weight: 700; font-size: 460px;
+          line-height: 1; color: rgba(236,230,216,0.10); direction: rtl; white-space: nowrap; }
+        .grid { position: absolute; inset: 0;
+          background-image: linear-gradient(rgba(236,230,216,0.07) 2px, transparent 2px), linear-gradient(90deg, rgba(236,230,216,0.07) 2px, transparent 2px);
+          background-size: 144px 144px; background-position: 96px 72px; }
+        .eyebrow { font-size: 24px; letter-spacing: 0.16em; text-transform: uppercase; color: #C9A24A; font-weight: 700; }
+
+        #ban-box { position: absolute; left: 96px; top: 210px; display: flex; flex-direction: column; gap: 20px; }
+        #ban-date { font-size: 150px; font-weight: 700; letter-spacing: -0.02em; color: #C9A24A; line-height: 1; }
+        #ban-en { font-family: "Amiri", serif; font-weight: 700; font-size: 84px; line-height: 1.05; color: #ECE6D8; }
+        #ban-ar { font-family: "Amiri", serif; font-weight: 400; font-size: 52px; direction: rtl; text-align: left; color: #A9B3AE; }
+
+      </style>
+      <div id="root" data-composition-id="ban" data-width="1920" data-height="1080">
+        <div id="ban-grid" class="grid"></div>
+        <div id="ban-glow" class="glow" data-layout-allow-overflow></div>
+        <div id="ban-ghost" class="ghost" aria-hidden="true" data-layout-allow-overflow></div>
+        <div id="ban-box"><div class="eyebrow">Event</div><div id="ban-date">17·11·2015</div>
+          <div id="ban-en">Northern Branch outlawed</div><div id="ban-ar" lang="ar">حظر الحركة الإسلامية – الشق الشمالي</div></div>
+      </div>
+      <script>
+        (function () {
+          const tl = gsap.timeline({ paused: true });
+          tl.fromTo("#ban-glow", { scale: 0.92, opacity: 0.75 }, { scale: 1.06, opacity: 1, duration: 1.00, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+          tl.fromTo("#ban-ghost", { x: 40 }, { x: -60, duration: 2.00, ease: "none" }, 0);
+          tl.fromTo("#ban-grid", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 0);
+
+          tl.fromTo("#ban-box .eyebrow", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0.05);
+          tl.fromTo("#ban-date", { opacity: 0, scale: 1.18 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power4.out", transformOrigin: "0% 50%" }, 0.08);
+          tl.fromTo("#ban-en", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+          tl.fromTo("#ban-ar", { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.45, ease: "sine.out" }, 0.45);
+          tl.to("#ban-box", { opacity: 0, duration: 0.2, ease: "power1.in" }, 1.78);
+          window.__timelines["ban"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

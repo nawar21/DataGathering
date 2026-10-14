@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/nawarsgier/.cache/hyperframes/whisper/models/ggml-large-v3.bin",
+		"language": "ar",
+		"translate": false
+	},
+	"result": {
+		"language": "ar"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1020
+			},
+			"text": " وعجل"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,020",
+				"to": "00:00:02,180"
+			},
+			"offsets": {
+				"from": 1020,
+				"to": 2180
+			},
+			"text": " في"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,180",
+				"to": "00:00:03,560"
+			},
+			"offsets": {
+				"from": 2180,
+				"to": 3560
+			},
+			"text": " فرجنا"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,560",
+				"to": "00:00:04,000"
+			},
+			"offsets": {
+				"from": 3560,
+				"to": 4000
+			},
+			"text": " وفرج"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,000",
+				"to": "00:00:04,940"
+			},
+			"offsets": {
+				"from": 4000,
+				"to": 4940
+			},
+			"text": " المسلمين"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,940",
+				"to": "00:00:07,130"
+			},
+			"offsets": {
+				"from": 4940,
+				"to": 7130
+			},
+			"text": " أما"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,130",
+				"to": "00:00:07,580"
+			},
+			"offsets": {
+				"from": 7130,
+				"to": 7580
+			},
+			"text": " بعد"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,580",
+				"to": "00:00:10,040"
+			},
+			"offsets": {
+				"from": 7580,
+				"to": 10040
+			},
+			"text": " المظلوم"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,040",
+				"to": "00:00:11,040"
+			},
+			"offsets": {
+				"from": 10040,
+				"to": 11040
+			},
+			"text": " صاحب"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,040",
+				"to": "00:00:12,050"
+			},
+			"offsets": {
+				"from": 11040,
+				"to": 12050
+			},
+			"text": " الحق"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,050",
+				"to": "00:00:13,340"
+			},
+			"offsets": {
+				"from": 12050,
+				"to": 13340
+			},
+			"text": " منصور"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,340",
+				"to": "00:00:14,220"
+			},
+			"offsets": {
+				"from": 13340,
+				"to": 14220
+			},
+			"text": " والظالم"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,220",
+				"to": "00:00:16,000"
+			},
+			"offsets": {
+				"from": 14220,
+				"to": 16000
+			},
+			"text": " مقهور"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,000",
+				"to": "00:00:16,390"
+			},
+			"offsets": {
+				"from": 16000,
+				"to": 16390
+			},
+			"text": " في"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,390",
+				"to": "00:00:17,540"
+			},
+			"offsets": {
+				"from": 16390,
+				"to": 17540
+			},
+			"text": " الدنيا"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,540",
+				"to": "00:00:19,120"
+			},
+			"offsets": {
+				"from": 17540,
+				"to": 19120
+			},
+			"text": " والآخرة"
+		}
+	]
+}

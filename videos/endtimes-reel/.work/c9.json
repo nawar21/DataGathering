@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/nawarsgier/.cache/hyperframes/whisper/models/ggml-large-v3.bin",
+		"language": "ar",
+		"translate": false
+	},
+	"result": {
+		"language": "ar"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,370"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 370
+			},
+			"text": " جاء"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,370",
+				"to": "00:00:00,740"
+			},
+			"offsets": {
+				"from": 370,
+				"to": 740
+			},
+			"text": " وعد"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,740",
+				"to": "00:00:01,660"
+			},
+			"offsets": {
+				"from": 740,
+				"to": 1660
+			},
+			"text": " الآخرة"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,660",
+				"to": "00:00:02,450"
+			},
+			"offsets": {
+				"from": 1660,
+				"to": 2450
+			},
+			"text": " والآن"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,450",
+				"to": "00:00:03,140"
+			},
+			"offsets": {
+				"from": 2450,
+				"to": 3140
+			},
+			"text": " اقترب"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,140",
+				"to": "00:00:03,480"
+			},
+			"offsets": {
+				"from": 3140,
+				"to": 3480
+			},
+			"text": " وعد"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,480",
+				"to": "00:00:04,160"
+			},
+			"offsets": {
+				"from": 3480,
+				"to": 4160
+			},
+			"text": " الآخرة"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,160",
+				"to": "00:00:05,260"
+			},
+			"offsets": {
+				"from": 4160,
+				"to": 5260
+			},
+			"text": " اقترب"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,260",
+				"to": "00:00:05,900"
+			},
+			"offsets": {
+				"from": 5260,
+				"to": 5900
+			},
+			"text": " وعد"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,900",
+				"to": "00:00:06,000"
+			},
+			"offsets": {
+				"from": 5900,
+				"to": 6000
+			},
+			"text": " الآخرة"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,720",
+				"to": "00:00:07,130"
+			},
+			"offsets": {
+				"from": 6720,
+				"to": 7130
+			},
+			"text": " وما"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,130",
+				"to": "00:00:08,280"
+			},
+			"offsets": {
+				"from": 7130,
+				"to": 8280
+			},
+			"text": " بين"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,280",
+				"to": "00:00:08,850"
+			},
+			"offsets": {
+				"from": 8280,
+				"to": 8850
+			},
+			"text": " وعد"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,850",
+				"to": "00:00:09,000"
+			},
+			"offsets": {
+				"from": 8850,
+				"to": 9000
+			},
+			"text": " الآخرة"
+		}
+	]
+}

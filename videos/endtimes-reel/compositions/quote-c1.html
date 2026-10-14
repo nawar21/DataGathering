@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+
+        #root { position: absolute; inset: 0; color: #ECE6D8; font-family: "IBM Plex Mono", monospace; }
+        #quote-c1-scrimb { position: absolute; left: 0; right: 0; bottom: 0; height: 520px;
+          background: linear-gradient(to top, rgba(15,21,20,0.94) 0%, rgba(15,21,20,0.78) 42%, rgba(15,21,20,0) 100%); }
+        #quote-c1-scrimt { position: absolute; left: 0; right: 0; top: 0; height: 240px;
+          background: linear-gradient(to bottom, rgba(15,21,20,0.82) 0%, rgba(15,21,20,0) 100%); }
+        #quote-c1-tag { position: absolute; left: 80px; top: 52px; display: flex; align-items: center; gap: 22px; padding: 10px 16px; background: rgba(15,21,20,0.72); }
+        #quote-c1-tag .idx { font-size: 24px; font-weight: 700; color: #C9A24A; letter-spacing: 0.06em; }
+        #quote-c1-tag .rule { width: 72px; height: 3px; background: #C9A24A; transform-origin: left center; }
+        #quote-c1-tag .theme { font-size: 24px; letter-spacing: 0.12em; text-transform: uppercase; color: #ECE6D8; }
+        #quote-c1-badges { position: absolute; right: 96px; top: 60px; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+        .period { font-size: 20px; letter-spacing: 0.14em; text-transform: uppercase; padding: 8px 14px; border: 2px solid #ECE6D8; color: #ECE6D8; background: rgba(15,21,20,0.55); }
+        .note { font-size: 20px; letter-spacing: 0.1em; text-transform: uppercase; padding: 8px 14px; background: #C9A24A; color: #0F1514; font-weight: 700; }
+        #quote-c1-name { position: absolute; left: 96px; bottom: 212px; width: 640px; display: flex; flex-direction: column; gap: 10px; }
+        #quote-c1-name .ar { font-family: "Amiri", serif; font-weight: 700; font-size: 60px; line-height: 1.05; color: #ECE6D8; direction: rtl; text-align: left; }
+        #quote-c1-name .en { font-size: 24px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #ECE6D8; }
+        #quote-c1-name .role { font-size: 20px; color: #ECE6D8; opacity: 0.85; }
+        #quote-c1-name .meta { font-size: 20px; letter-spacing: 0.04em; color: #A9B3AE; }
+        #quote-c1-name .src { font-size: 20px; letter-spacing: 0.02em; color: #C9A24A; }
+        #quote-c1-cap { position: absolute; right: 96px; bottom: 212px; max-width: 1060px; direction: rtl; background: rgba(15,21,20,0.82); padding: 10px 30px 14px;
+          display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: baseline; column-gap: 20px; row-gap: 4px;
+          font-family: "Amiri", serif; font-weight: 700; font-size: 70px; line-height: 1.35; }
+        #quote-c1-cap .w { display: inline-block; color: rgb(150,157,153); transform-origin: 50% 70%; }
+      </style>
+      <div id="root" data-composition-id="quote-c1" data-width="1920" data-height="1080">
+        <div id="quote-c1-scrimt"></div>
+        <div id="quote-c1-scrimb"></div>
+        <div id="quote-c1-tag"><span class="idx">01 / 12</span><span class="rule"></span><span class="theme">Signs of the Hour</span></div>
+        <div id="quote-c1-badges"><div class="period">Before the ban</div></div>
+        <div id="quote-c1-name">
+          <div class="ar" lang="ar">كمال خطيب</div>
+          <div class="en">Kamal Khatib · 12 Dec 2014</div>
+          <div class="role">Deputy head of the Northern Branch</div>
+          <div class="meta">Friday sermon (“Abu Bakr al-Siddiq”)</div>
+          <div class="src">YouTube · Kamal Khateb (official) · youtu.be/g21jNqk85GM @ 27:39</div>
+        </div>
+        <div id="quote-c1-cap" lang="ar"><span class="w" data-i="0">من</span><span class="w" data-i="1">علامات</span><span class="w" data-i="2">الساعة</span><span class="w" data-i="3">أن</span><span class="w" data-i="4">يُخوَّن</span><span class="w" data-i="5">الأمين</span><span class="w" data-i="6">ويُؤتمَن</span><span class="w" data-i="7">الخائن</span></div>
+      </div>
+      <script>
+        (function () {
+          const ID = "quote-c1";
+          const D = 3.84;
+          const T = [[0.12, 0.32], [0.32, 0.8], [0.8, 1.2], [1.2, 1.38], [1.38, 1.82], [1.82, 2.48], [2.48, 3.26], [3.26, 3.8]];
+          const tl = gsap.timeline({ paused: true });
+          // entrances: tag slides from the left edge, rule draws, badges drop, name block wipes, caption rises
+          tl.fromTo("#" + ID + "-tag .idx", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.05);
+          tl.fromTo("#" + ID + "-tag .rule", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "expo.out" }, 0.12);
+          tl.fromTo("#" + ID + "-tag .theme", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 0.2);
+          tl.fromTo("#" + ID + "-badges > div", { opacity: 0, y: -18 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.6)", stagger: 0.08 }, 0.15);
+          tl.fromTo("#" + ID + "-name", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.55, ease: "power4.out" }, 0.1);
+          tl.fromTo("#" + ID + "-cap", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.4, ease: "sine.out" }, 0.0);
+          // karaoke: one linear driver, per-word attack/sustain/release envelope (asr-keyword-glow, karaoke variant)
+          const words = Array.prototype.slice.call(document.querySelectorAll("#" + ID + "-cap .w"));
+          const REST = [150, 157, 153], ACT = [236, 230, 216], ATTACK = 0.12, RELEASE = 0.35, REST_LEVEL = 0.75;
+          function env(t, s, e) {
+            if (t < s) return 0;
+            if (t < e) return Math.min((t - s) / ATTACK, 1);
+            if (t < e + RELEASE) return 1 - ((t - e) / RELEASE) * (1 - REST_LEVEL);
+            return REST_LEVEL;
+          }
+          function paint(t) {
+            words.forEach(function (el, k) {
+              const a = env(t, T[k][0], T[k][1]);
+              const peak = (t >= T[k][0] && t < T[k][1] + RELEASE) ? a : 0;
+              el.style.color = "rgb(" + Math.round(REST[0] + (ACT[0] - REST[0]) * a) + "," + Math.round(REST[1] + (ACT[1] - REST[1]) * a) + "," + Math.round(REST[2] + (ACT[2] - REST[2]) * a) + ")";
+              el.style.transform = "scale(" + (1 + 0.1 * peak).toFixed(4) + ")";
+              el.style.textShadow = "0 0 " + (26 * peak).toFixed(1) + "px rgba(201,162,74," + (0.55 * peak).toFixed(3) + ")";
+            });
+          }
+          const drv = { t: 0 };
+          tl.fromTo(drv, { t: 0 }, { t: D, duration: D, ease: "none", onUpdate: function () { paint(drv.t); } }, 0);
+          // exit: text fades in the last 0.22s (inner nodes only; the framework owns the clip)
+          tl.to(["#" + ID + "-tag", "#" + ID + "-badges", "#" + ID + "-name", "#" + ID + "-cap"], { opacity: 0, duration: 0.2, ease: "power1.in" }, D - 0.22);
+          window.__timelines[ID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Amiri"; src: url("assets/fonts/Amiri-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+
+        #root { position: absolute; inset: 0; background: #0F1514; color: #ECE6D8; overflow: hidden; font-family: "IBM Plex Mono", monospace; }
+        .glow { position: absolute; width: 1400px; height: 1400px; left: 820px; top: -420px; border-radius: 50%;
+          background: radial-gradient(circle, rgba(201,162,74,0.24) 0%, rgba(201,162,74,0.08) 38%, rgba(201,162,74,0) 70%); }
+        .ghost { position: absolute; right: -40px; bottom: -150px; width: 1600px; height: 520px; }
+        .ghost::before { content: "آخر الزمان"; position: absolute; right: 0; bottom: 0; font-family: "Amiri", serif; font-weight: 700; font-size: 460px;
+          line-height: 1; color: rgba(236,230,216,0.10); direction: rtl; white-space: nowrap; }
+        .grid { position: absolute; inset: 0;
+          background-image: linear-gradient(rgba(236,230,216,0.07) 2px, transparent 2px), linear-gradient(90deg, rgba(236,230,216,0.07) 2px, transparent 2px);
+          background-size: 144px 144px; background-position: 96px 72px; }
+        .eyebrow { font-size: 24px; letter-spacing: 0.16em; text-transform: uppercase; color: #C9A24A; font-weight: 700; }
+
+        #quote-g1-tag { position: absolute; left: 96px; top: 64px; display: flex; align-items: center; gap: 22px; }
+        #quote-g1-tag .idx { font-size: 24px; font-weight: 700; color: #C9A24A; letter-spacing: 0.06em; }
+        #quote-g1-tag .rule { width: 72px; height: 3px; background: #C9A24A; transform-origin: left center; }
+        #quote-g1-tag .theme { font-size: 24px; letter-spacing: 0.12em; text-transform: uppercase; color: #ECE6D8; }
+        #quote-g1-badges { position: absolute; right: 96px; top: 60px; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+        #quote-g1-badges .period { font-size: 20px; letter-spacing: 0.14em; text-transform: uppercase; padding: 8px 14px; border: 2px solid #ECE6D8; color: #ECE6D8; }
+        #quote-g1-badges .note { font-size: 20px; letter-spacing: 0.1em; text-transform: uppercase; padding: 8px 14px; background: #C9A24A; color: #0F1514; font-weight: 700; }
+        #quote-g1-q { position: absolute; right: 96px; top: 200px; width: 1560px; direction: rtl; display: flex; flex-wrap: wrap; column-gap: 18px; row-gap: 2px;
+          font-family: "Amiri", serif; font-weight: 700; font-size: 66px; line-height: 1.38; color: #ECE6D8; }
+        #quote-g1-q .w { display: inline-block; }
+        #quote-g1-name { position: absolute; left: 96px; bottom: 212px; width: 900px; display: flex; flex-direction: column; gap: 10px; }
+        #quote-g1-name .ar { font-family: "Amiri", serif; font-weight: 700; font-size: 56px; line-height: 1.05; color: #ECE6D8; direction: rtl; text-align: left; }
+        #quote-g1-name .en { font-size: 24px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #ECE6D8; }
+        #quote-g1-name .role { font-size: 20px; color: #ECE6D8; opacity: 0.85; }
+        #quote-g1-name .meta { font-size: 20px; color: #A9B3AE; }
+        #quote-g1-name .src { font-size: 20px; color: #C9A24A; }
+
+      </style>
+      <div id="root" data-composition-id="quote-g1" data-width="1920" data-height="1080">
+        <div id="quote-g1-grid" class="grid"></div>
+        <div id="quote-g1-glow" class="glow" data-layout-allow-overflow></div>
+        <div id="quote-g1-ghost" class="ghost" aria-hidden="true" data-layout-allow-overflow></div>
+        <div id="quote-g1-tag"><span class="idx">05 / 12</span><span class="rule"></span><span class="theme">End-times “fitna” and the Knesset</span></div>
+        <div id="quote-g1-badges"><div class="period">Written column</div><div class="note">4 months after Ra’am joined the government</div></div>
+        <div id="quote-g1-q" lang="ar"><span class="w">«لا</span><span class="w">يمكنك</span><span class="w">أن</span><span class="w">تتخيل</span><span class="w">إسلاميًا</span><span class="w">في</span><span class="w">أروقة</span><span class="w">الكنيست</span><span class="w">الصهيوني…</span><span class="w">إلا</span><span class="w">إذا</span><span class="w">أدركت</span><span class="w">أننا</span><span class="w">نعيش</span><span class="w">فتنة</span><span class="w">من</span><span class="w">فتن</span><span class="w">آخر</span><span class="w">الزمان»</span></div>
+        <div id="quote-g1-name"><div class="ar" lang="ar">حامد اغبارية</div>
+          <div class="en">Hamed Aghbariya · 15 Oct 2021</div><div class="role">Columnist, Mawteni48</div>
+          <div class="meta">Column “The Battle of Awareness (87)”, Mawteni48</div><div class="src">mawteni48.com/archives/176933</div></div>
+      </div>
+      <script>
+        (function () {
+          const tl = gsap.timeline({ paused: true });
+          tl.fromTo("#quote-g1-glow", { scale: 0.92, opacity: 0.75 }, { scale: 1.06, opacity: 1, duration: 3.10, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+          tl.fromTo("#quote-g1-ghost", { x: 40 }, { x: -60, duration: 6.20, ease: "none" }, 0);
+          tl.fromTo("#quote-g1-grid", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 0);
+
+          tl.fromTo("#quote-g1-tag .idx", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.05);
+          tl.fromTo("#quote-g1-tag .rule", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "expo.out" }, 0.12);
+          tl.fromTo("#quote-g1-tag .theme", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 0.2);
+          tl.fromTo("#quote-g1-badges > div", { opacity: 0, y: -18 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.6)", stagger: 0.08 }, 0.15);
+          tl.fromTo("#quote-g1-q .w", { opacity: 0.12, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", stagger: 0.120 }, 0.3);
+          tl.fromTo("#quote-g1-name", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.55, ease: "power4.out" }, 0.4);
+          tl.to(["#quote-g1-tag", "#quote-g1-badges", "#quote-g1-q", "#quote-g1-name"], { opacity: 0, duration: 0.2, ease: "power1.in" }, 5.98);
+          window.__timelines["quote-g1"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

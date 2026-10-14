@@ -15,3 +15,15 @@ logs/
 failed.csv
 __pycache__/
 data/
+videos/*/node_modules/
+videos/*/assets/clips/
+videos/*/renders/
+videos/*/.hyperframes/
+videos/*/.media/
+videos/*/.work/*.wav
+videos/*/.work/*.mp4
+videos/*/.work/snap-*/
+videos/*/.work/verify/
+videos/*/.thumbnails/
+videos/*/.waveform-cache/
+videos/*/.work/asr/*.err
