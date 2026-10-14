@@ -87,7 +87,7 @@ for who, slug in PRIMARY.items():
 stream_rows = defaultdict(list)
 for r in rows:
     p = r["file"].split("/")
-    stream_rows[p[0] if p[0] in ("mawteni48", "news") else "/".join(p[:2])].append(r)
+    stream_rows[p[0] if p[0] in ("mawteni48", "news", "speeches") else "/".join(p[:2])].append(r)
 
 SOURCES = [  # (group, stream, label, official, original link, note)
     ("Their own channels", "youtube/KamalKhateb", "Kamal Khatib · YouTube", "Official", "https://www.youtube.com/@KamalKhateb", "Friday sermons from Omar ibn al-Khattab mosque, Kafr Kanna; captions as text"),
@@ -111,6 +111,7 @@ SOURCES = [  # (group, stream, label, official, original link, note)
     ("Unofficial re-uploads", "youtube/ahrrarr", "@ahrrarr · YouTube", "Unofficial", "https://www.youtube.com/@ahrrarr", "Only videos whose titles name a subject"),
     ("Unofficial re-uploads", "youtube/waelawadegy", "@waelawadegy · YouTube", "Unofficial", "https://www.youtube.com/@waelawadegy", "Only videos whose titles name a subject"),
     ("Press", "news", "Press articles", "Press", "", "Al Jazeera, Arab48, Haaretz, Ynet, MEE and others listed in sources.csv"),
+    ("Transcribed speeches", "speeches", "Other leaders · speeches", "Unclear", "", "25 uncaptioned speeches and interviews transcribed in full with Whisper"),
 ]
 peak = max(1, max(Counter(year_of(r["date"]) for r in v).most_common(1)[0][1] for v in stream_rows.values()))
 

@@ -189,6 +189,31 @@ def build_wayback():
             }, body)
 
 
+def build_whisper():
+    """Speeches without YouTube captions, transcribed in full with whisper.cpp large-v3 (max-context 0)."""
+    for f in sorted(glob.glob(str(TEXT / "whisper" / "*.json"))):
+        r = json.load(open(f, encoding="utf-8"))
+        W = r["words"]
+        if not W:
+            continue
+        url = r["url"]
+        paras, cur, t0 = [], [], None
+        for w in W:
+            t0 = w["start"] if t0 is None else t0
+            cur.append(w["text"])
+            if w["end"] - t0 >= 60:
+                paras.append((int(t0), " ".join(cur))); cur, t0 = [], None
+        if cur:
+            paras.append((int(t0), " ".join(cur)))
+        body = "\n\n".join(f"**[{fmt_t(t)}]({url}&t={t}s)** {txt}" for t, txt in paras)
+        d = r.get("date") or "0000-00-00"
+        write_item(f"speeches/{r['who']}/{d[:4]}/{d}_{r['id']}.md", {
+            "source": f"YouTube (no captions): {r.get('ch')}", "title": r.get("title"), "date": d,
+            "author": PEOPLE.get(r["who"], (r["who"],))[0], "official": "unclear", "type": "speech transcript (Whisper)",
+            "url": url, "archived_from": "live", "text_origin": r.get("engine", "whisper"),
+        }, body)
+
+
 # --- indexes ----------------------------------------------------------------------------------
 
 def source_link(it):
@@ -285,7 +310,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    for step in (build_youtube, build_mawteni48, build_telegram, build_news, build_wayback):
+    for step in (build_youtube, build_mawteni48, build_telegram, build_news, build_wayback, build_whisper):
         n = len(ITEMS)
         step()
         print(f"{step.__name__}: {len(ITEMS) - n} items", flush=True)
