@@ -1,0 +1,401 @@
+{
+ "appearance_id": "K20180727-1",
+ "source_id": "YT:8HtQuwfWYTA",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Friday sermon by Sheikh Kamal Khatib (from his own channel) about a week after the Knesset passed the Jewish Nation-State Law in July 2018. He calls the law the codification of long-standing discrimination and a 'slap of the century' to Arab parties and MKs who promised equality through the Knesset, labels Israeli talk of peace and of Arab citizenship through elections 'new Isra'iliyyat' (lies), contrasts the accepted alliance of synagogue and Knesset with the condemnation of 'political Islam', rejects 'diluted' versions of Islam and regime-approved symbols, and in the second khutba argues the law's one benefit is to reveal the conflict as religious and civilisational. The transcript opens with the post-adhan supplication and ends with the supplications and call for the iqama.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 0.3,
+   "end": 23.39,
+   "speaker": "unknown",
+   "speaker_evidence": "post-adhan supplication (likely the muezzin)",
+   "question_ref": "",
+   "segs": [
+    0,
+    1
+   ],
+   "raw_text": "اللهم رب هذه الدعوة التامة والصلاة القائمة آتِ سيدنا محمدًا الوسيلة والفضيلة وابعثُ اللهم المقام المحمود الذي وعدتَه إنك لا تُخلفُ الميعاد رضينا بالله ربًّا وبالإسلام دينًا وبسيدنا محمدٍ صلى الله عليه وسلم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 23.39,
+   "end": 236.43,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    2,
+    32
+   ],
+   "raw_text": "نبيًّا ورسولًا إن الحمد لله نحمدُه ونستعينُه ونستغفره ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا من يهدي الله فهو المهتد ومن يضلل فلا هادي له وأشهد أن لا إله إلا الله وحده لا شريك له القائل في محكم آياته بسم الله الرحمن الرحيم ولا تتبعوا خطوات الشيطان إنه لكم عدوٌ مُبين فإن زللتم من بعد ما جاءتكم البيِّنات فاعلموا أن الله عزيزٌ حكيم هل ينظرون إلا أن يأتيهم الله في ظُللٍ من الغمام والملائكة وقُضِيَ الأمر وإلى الله تُرجَع الأمور وأشهد أن سيدنا محمدًا عبدُ الله ورسولُه بلَّغ الرسالة وأدَّى الأمانة ونصَهَ الأمة وكشفَ الغُمَّة وتركَها على المحجَّة البيضاء ليلُها كنهارِها لا يزيغُ عنها إلا هالك أيها المسلمون يا عباد الله نهاية الأسبوع الماضي نهاية الأسبوع الماضي فجر الخميس الماضي قبل الأخير تم إقرار قانون في الكنيسة اسمه قانون القومية أو قانون يهودية الدولة هذا القانون الذي بمجمل بنوده يشير إلى شيء واحد ووحيد وهو أن هذه الدولة دولة اليهود واليهود فقط سواء كان عبر الحديث الواضح والصريح على أنها دولة إسرائيل قامت كما زعموا على أرض الشعب اليهودي وفيها حق تقرير المصير لليهود فقط حق تقرير المصير لليهود فقط اليهود اللي في العالم يأتوا إليها والفلسطين ما إلو حق أبداً الذي هجر والحديث عن القدس عاصمة إسرائيل الأبدية والموحدة والعطلة الرسمية يوم السبت والأعياد وما سوى ذلك وطبعاً اللغة الرسمية هي اللغة العبرية حتى الآن كانت اللغة العربية لغة رسمية في الدولة متجاهلين متجاهلين بل داعسين بالجرين على عشرين بالمئة من السكان هم الأصل هم الأصل وهم التاريخ وهم الماضي وهم الحاضر 20% من العرب الفلسطينيين خرجوا الآن خارج التاريخ بهذا القانون الظالم هذه",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 238.57,
+   "end": 447.24,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    33,
+    54
+   ],
+   "raw_text": "الضجة التي أعقبته ليس معنى ذلك أن الأمر كان يختلف قبل القانون والأمر سيختلف بعده أبداً هي الممارسات العنصرية الممارسات التي تميز كانت بس كانت بلا قانون الآن ستصبح تمارس بقانون وإلا هل كانوا يتعاملون بأفضل مما يمكن أن يكون في المستقبل سوى أن وكما ترامب وجه صفقة العصر كما ترامب وجه صفعة العصر للقادة العرب والمسلمين والفلسطينيين صدقوا كذبة السلام ومرة واحدة أجا قلهم لا ننقل السفارة والقدس عاصمة إسرائيل ودورولكوا على عاصمة وإذا بدكوش هيك فلسطينيين الحقوني استنوا صفعة القرن وجهها لهم نتنياهو يوجه صفعة القرن للقادة الفلسطينيين المحليين وللأحزاب العربية ولأعضاء الكنيسة الذين طالما طالما تغنوا بأنه إسرائيل يمكن يكون فيها ديمقراطية ومساواة وحقوق وهات مننا انخوض اللعب الانتخابي البرلماني من خلالها سنحصل حقوقنا جاء نتنياهو وحكومة ليقولوا لهم بهذا القانون احلاموا أنتم إياه انسوا هذه دولة اليهود واليهود فقط صفعة قرن بعد سبعين سنة من حلم السلام والمساواة الذي اعتمدوه في الماضي والحاضر هو مشروع تهويد العقل قبل تهويد الأرض قبل تهويد الدولة تهويد العقل تزييف التاريخ تهويد العقل تزييف التاريخ من منا لم يسمع ولو بالبسيط عن شيء في التاريخ اسمه الإسرائيليات ويكون عنده علم ومعرفة ويصفت كلام هيك ويرويه ينسب إلى النبي صلى الله عليه وسلم يقول قال رسول الله صلى الله عليه وسلم وينسروا ويصدقوا البعض إلى درجة أن يصبح يتعامل معه كأنه حديث أو عن الصحابة رضي الله عنهم أو تزييف للتاريخ لمواقف تاريخية يزيفونها وعرفت فيما بعد بـ الإسرائيليات إلى أن يقيد الله عز وجل علماء صادقين مخلصين يظلوا ينبشوا وراء هذه الكلمة من مين طلعتوا لوين؟ ليعرفوا أنها من الإسرائيليات لذلك اليوم لما نقرأ الأحاديث بتشوفوا مبوب وانفصل حديث صحيح حديث حسن حديث حديث ومنه إيش؟ حديث موضوع لا بس فيه حديث مكتوب من الإسرائيليات عن اللي حطه إسرائيلي يعني مقصود يهودي زمان كان يقول عنهم بني إسرائيل",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 448.97,
+   "end": 622.31,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    55,
+    73
+   ],
+   "raw_text": "اليوم هناك إسرائيليات جديدة من نوع جديد حينما تحدث الإسرائيليون عن السلام في المنطقة والمفاوضات والنحاج في حروب ما عادي يلزم ولازم نعيش مع بعض وإحنا ناس بنحب السلام والسلام سيقوي ويعزز اقتصاد المنطقة والحروب ما بتجيب غير الويلات وغير الدماء وصدقوهم صدقوهم العرب أجي يركضوا أجت مصر بعدين بالأول وأجت الفلسطينيين في أوسلو قبل 25 سنة وأجت الأردن وكله يعمل سلام والآن بتسابق العرب في من يأتي ليجري مفاوضات ومعاهدات سلام معهم وكأنه فعلاً بدي يصير شرق أوسط جديد تذكرون بيرس وكتابه المشهور ونظريته الشرق الأوسط الجديد قال شرق أوسط لا فيه حرب ولا فيه غل ولا فيه بغضاء ولا كراهية ونعيش بجنب بعضنا البعض وحبايب ولاد عم وأبناء إبراهيم ما الذي يحصل الآن؟ ما الذي يحصل الآن؟ تبين أنها من الإسرائيليات يا شعر من الإسرائيليات يعني كذب الكذب أي سلام؟ أي سلام من هذا الذي تم تحقيقه؟ خمس وعشرين سنة والفلسطينيين يركضوا ركاض يجرون خلف وهم سراب اسمه أوسلو اسمه سلام بده يصير ولم يأتي حتى الآن تبدد هذا السلام تبدد إسرائيليات جديدة جاءوا بها ورددناها كما الببغاء تردد من نوع الإسرائيليات ما قالوا عن اللعب الديمقراطي في البلاد عن الانتخابات وأنها يمكن أن ترفع الفلسطين العربي إلى أن يكون مواطن كامل الحقوق وصير المساواة وفرص عمل وعدالة ولكن الطريق في الشيارة تشكلوا يعرب وعملوا أحزاب وفوتوا انتخابات ويصير أقدوا وصيحوا على منبر الكنيسة ويصير منكم ناس أخرى يرأسوا جلسات على مقعد رئيس الكنيسة ومين مثلكم؟ والله بسوريا ما في من هالشكل مش هيك كانوا يقولوا؟ بمصر فيش يجي من هالشكل وينوا اللي بيقفوا يصيح؟ طيب وبالنهاية وإذا بهم بعد إذ أشاعوا هذا النوع من الإسرائيليات الجديدة يتبين إنه زيف إنه كذب لا عدالة ولا مساواة ولا حقوق وتمييز صارخ في كل شيء وهدم بيوت ومصادرة أراضي وميزانيات لا مجال للمقارنة فيها ليتبين أنها من الإسرائيليات الجديدة لماذا يا ترى؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 623.56,
+   "end": 819.37,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    74,
+    92
+   ],
+   "raw_text": "قانون أقر ويتحدث بشكل فاضح وواضح عن مشهد عنصري غير عادي يهودية الدولة الدولة اليهود الدولة لليهود واللي مش يهودي يا بسكت وبنخرس وقبل بالأمر الواقع يا يحمل إشراش ويرحل سبحان الله من حامل هذا الخطاب وهذا شيء مهم جدا حامل هذا الخطاب المتدينين والعلمانيين المتدينون الأحزاب المتدينة اللي انطلقوا من الكنيس الأحزاب اليهودية اللي اليوم جزء من الحكومة اللي إلهن أعضاء في ما يسمى المجلس الوزاري المصغر الكابينيت يعني أعضاء فيه حخمات ولابسين طواقي ومربيين لها وبيصلوا بالكنيس وبيعطوا دروس وفي نفس الوقت يؤيد هذا القرار علمانيون موجودون في الكنيسة من الأحزاب العلمانية اليهودية المقصود أن هناك توافق بين الكنيس وبين الكنيسة بين الكنيس وبين الدين وبين الدنيا بين المتدين وبين العلماني لماذا هذا مقبول؟ بينما بينما إذا دع المسلمون إلى إقامة دولة الإسلام على أساس الشريعة بتقوم الدنيا وبتقعدش كيف بتكون دخلوا الدين في حياة الدولة؟ شو دخل؟ شو دخل الدين بالحكم؟ هذا اسمه؟ شو بصير يسموه النيا؟ يسموه الإسلام السياسي الإسلام السياسي هذا إسلام متطرف ممنوع نقبل فيه طيب ليش في الشيء اليهودي السياسي وليش في الشيء المسيحي السياسي لماذا ينخرس هؤلاء إلا لما يكون الحديث عن الإسلام فيجب أن يقوقع الإسلام في داخل المسجد يجب أن ينخرس الإسلام فلا يتحدث إلا عن الحيض عذراً وعن النفاس وعن أحكام الطلاق وعن صلاة الجنازة وعن أداب زيارة المريض يعني الإسلام كأنه دين رهباني ما له علاقة في الحياة اليومية ما له علاقة في الحكم من قال ذلك من قال أن الإسلام رهبانية جديدة لا الإسلام دين حياة منهج حياة دين ودولة شريعة وقانون مصحف وسيف دنيا وآخرة الإسلام دين ليقود الحياة وليس ليزوى في زوايا المساجد كما يطالب البعض من المسلمين خل الدين بالجامع يا عمي سبحان الله وحتى بالجامع بلاحقون فيه حتى العلمانيين من أبناء شعبنا قال الجامع هذا صار لفئات أو فئات لا مين يعني فئات أو فئات لا يعني العلمان اللي بحياتهم ما حقش إجروا بالجامع إيش إلو الحق أن يتدخل في المسجد مع ذلك ليخرس المسجد هكذا يقولون ولن يكون لهم إن شاء الله لكن أريد أن أوضح مفهومهم لماذا إذن",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 819.37,
+   "end": 972.82,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    93,
+    108
+   ],
+   "raw_text": "دولة يهودية نعم ولياش لما أقول دولة إسلامية لا لماذا ممنوع المسلمون أن يكون لهم دولة تعكم بالشريعة لماذا لأن الذين تهودت أفكارهم لأن الذين كما قلنا تهويد العقول وتزييف التاريخ هؤلاء الذين يتبعون إسلام هجين إسلام يعني مركب تركيب الذين يريدون إسلاماً مسخاً هؤلاء هم الذين يحاربوا أكثر من الأعداء أن يكون للمسلمين دولة وأن يحكموا بشرع الله جل جلاله إنه نزل من أجل كما قال الله وأن يحكم بينهم بما أنزل الله الله اللي قال الله اللي قال ومن لم يحكم بما أنزل الله فأولئك هم الكافرون الفاسقون الظالمون نحن ديننا جاء ليحكم مش جاءت نحط المصحف على الرف ولا جاءتنا نقرأ بالليل على الولد اللي مش نايم جيبوا يقرؤوا عليه القرآن نعم برك القرآن ونقرأوا على المريض فيعافى بإذن الله لكن جاء القرآن من أجل أن يقود مجتمعاً ويحكم مجتمعاً بشرع الله جل جلاله قال النبي صلى الله عليه وسلم دعاة على أبواب جهنم واقفين على أبواب جهنم دعاة على أبواب جهنم من أجابهم اللي برد عليهم قذفوه فيها اللي برد عليهم بورتوب وقعوا في جهنم قالوا صفهم لنا يا رسول الله مين هذول الدعاء على أبواب جهنم من قال عليه الصلاة والسلام قوم من بني جلدتنا ويتكلمون بألسنتنا لا لا ما تفكروا هذا بريطاني وأميركاني وروسي لا ويهودي وإسرائيلي لا هؤلاء قوم من بني جلدتنا يتكلمون بألسنتنا مثلنا عرب مسلمين لكن واقفين عبا بجهنم بمعنى اللي بتبعهم وبرد عليهم وبصدق افتراءاتهم سيوردوه إلى جهنم مين هذول؟ الذين يتطاولون على المساجد وعلى القرآن وعلى الحجاب وعلى حكم الشريعة وعلى الدين ويزيفون التاريخ وبدهم إسلام كسيح بدهم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 973.59,
+   "end": 1222.1,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    109,
+    132
+   ],
+   "raw_text": "إسلام كسيح بدهم إسلام مشوه بدهم إسلام ممسوغ بدهم إسلام يرضى عنه الأعداء وكيف سيرضى الأعداء عنه كيف شنو نسمع بهذه الأيام من يقول من بين المسلمين من يقول أنا بدي وبيعجبني إسلام العربي تحكي ليش عن الإسلام التركي كأنه في إسلام تركي جديد بدي إسلام عربي إسلام تركي بديش شو أخرى يا حبيبي يلا طلبياتك أنا بقنعني الإسلام الشيعي الإسلام السني أنا بديش إياه أخرى؟ يا ما في خار أخرى نوع ثالث؟ إسلام شيعي إسلام القتل والسلخ والذبح والزواج المتعاون والاعتداء على الأعراض وقتل الأبرياء والبعض يقول أنا أريد إسلام ثوري لا أريد إسلام رجعي وأريد إسلام متنور مبحبح الإسلام ليس إسلام ظلامي متزمت أنا أريد إسلام روحاني فقط ينقّي الروح والقلب وأعبد الرب القيوم وأبعد عن النار ماذا يعني عكسه؟ أنا لا أريد الإسلام السياسي يعني أريد أن أكون مسلم أصلي وأصوم وليس مهم من يركبني عذراً وليس مهم من يحكمني وليس مهم من يذلني المهم أن أعبد ربنا وهو ربنا يقبل أن يكون المسلم ذليلاً يقبل ربنا ويأتي اليوم الذي يقول لبعض أنا أريد إسلام روسي يا جماعة لا أريد إسلام أمريكاني تكرم بارغوا فيه أخرى الذي أريده إسلام روسي مش إسلام أمريكاني بدو إسلام بوتين بدوش إسلام ترامب فعلهم فعل شنيع فلعنة الله على الجميع كما قال الشاعر فعلهم فعل شنيع فلعنة الله على الجميع بوتين وترامب أمريكا وروسيا هذول هذول يصيروا الخيارات هؤلاء يصبحوا خيارات هذا المسلم يريدون إسلاماً مشوهاً كسيحاً تابعاً ذليلاً مركوباً هذا الإسلام ما منعرفوش شو منعرفوش شو بس وبدناش إياه بدناش هذا الإسلام لا نؤمن بهذا الإسلام نحن نؤمن بإسلام من سمعنا عنهم إسلام ولله العزة ولرسوله وللمؤمنين هذا الإسلام الذي نريده وإلا يريدون في النهاية أن يخيرونا خيرونا إيش يعني خيرونا يعني يا بتقبل هيك يا هيك يا بتصير مغضوب عليك كيف يعني مغضوب عليك يا مسلم؟ من الذي سيغضب عليك؟ من؟ من؟ يا بتقبل بإسلام له علاقة بس بالدين والعبادات يا مغضوب عليك إذا تحدثت بالسياسة مش قال السادات زمان وأي دولة اليوم ما يزالوا قال لا سياسة في الدين ولا دين في السياسة منين هذا؟ منين يا أبو الخيان الكبرى منين يا سداد لا سياسي في الدين معناته نظريته أنه السياسي المسلم لازم يكون بلدين والمتدين المسلم لازم يكون ماله جاهل بالسياسي بعرفش شيء اطرم اطرم لا راح زمن الطرمان راح زمن الطرم اليوم المسلم بعرف سياسي وبعرف كل شيء ويتدخل في كل شيء يريدون فعلاً أنه يا بتكون مسلم ليبرالي مثل ما حكينا ام باح باح هيك دلوع يقبلوا منك كليات يقبلوا هذا الإسلام يا إذا بتقبلش أنت إسلامي متطرف متزمت لا أنا الله قال عني وكذلك جعلناكم أمة وسطاء يا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 1222.1,
+   "end": 1405.99,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    133,
+    150
+   ],
+   "raw_text": "بتكون مسلم تقبل تقبل علي سمعة فتوي وعمر خالد وفتويه والحبيب الجفري وفتويه وبالشيخ نسيت اسمه إن شاء الله بذكره شو بحياتي قبل جمعتين شيخ مصري قال داعي مصري داعي مصري يتزوج رقاصة لا إله إلا الله رقاصة قال من شان خايف عليها من جهنم يوم القيامة بده الله يهديها جهنم جهنم رقاصة هذا الإسلام جديد البدهنية أما أن تتحدث عن علماء وأخيار بدهناء الرموز العاجة تتخير عن تتحدث عن القرضاوي تتحدث عن سلمان العودة تتحدث عن سفر الحوالي تتحدث عن عظماء باعوا دنياهم من أجل دينهم ويزنون ويطاردون من أجل كلمة الحق لا قال هذول دعاة الإسلام السياسي وممنوع تقرب منهم ولا تجيب سيرتهم ممنوع وكتبهم ممنوعة ويا والو اللي بيسمع لهم هكذا يريدون يريدون أن تتشوه رموزنا أن تتشوه الرموز لدرجة أنه علي وخالد وسعد وطارق وصلاح الدين ومحمد الفاتح وغيره من العظماء هذول يصير الحديث عنهم كأن الحديث عن التطرف والإسلام المتزمد طيب لحد مين رموزنا اليوم؟ من أين يأتيهم الرموز يا عمي؟ ها كيف؟ فيه بشار والسيسي وبن زايد وحسن نصر الله هاي الرموز لا لا لا لن يكون رموزاً لا أبداً هذا الإسلام الذي يريدون أن يصيغوا منه حاضرنا ومستقبلنا لا يمكن أن نقبله لا يمكن لماذا إذن؟ لماذا إذن لليهود الحق في أن يبن دولة على أساس شريعة الدين والمسلم حرام عليه على أن يُحكم بالدين لماذا؟ لن نحتار نحن من زمان والحمد لله دللنا ربنا على الطريق ربنا دلنا عليه وعرفناه ولن نحتار بعد اليوم ولن نحتار كما قال الشاعر ولن تروا بعد منا أمة همجاً تمضي سفينتها من غير ربان ويل لمن حسبونا قطعةً نُظِمَت من غير قافيةٍ من غير أوزاني معاذَ ربي أن تنحلَّ عروتنا أو أن نتيه وفينا نورُ قرآني معاذَ الله أن نتيه أعوذُ بالله إن ننتيه وإن ضلُّ ونحتار بعد إذ نوَّر الله عز وجلَّ قلوبَنا وعقولَنا بالقرآن أقولُ قولي هذا وأستغفرُ الله لي ولكم فيا فوز المستغفرين استغفرُ الله",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 1418.41,
+   "end": 1739.08,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    151,
+    183
+   ],
+   "raw_text": "الحمد لله رب العالمين اللهم صلِّ على سيدنا محمدٍ وعلى آل سيدنا محمدٍ كما صليت على سيدنا إبراهيم وعلى آل سيدنا إبراهيم وبارِك على سيدنا محمدٍ وعلى آل سيدنا محمدٍ كما باركت على سيدنا إبراهيم وعلى آل سيدنا إبراهيم في العالمين إنك حميدٌ مجيدٌ أيها المسلمون يا عباد الله رغم السلبيات وكل كون سلبيات هذا القانون اللي قلنا كان يمارس ضدنا قبل إذ يسن لكن لو لم تكن فيه إلا حسنة واحدة لكفا في حسن كبير كبير كبير إن بجوز من تبهو الهاش أو عارفينها ولكن بعدهم يتعاملون مع أمتنا كأنها أمة غثاء من أهم منافع سن هذا القانون أنه كشف حقيقة الصراع كشف هوية الصراع أنه صراع ديني صراع عقائدي صراع صراع حضاري صراع من خلال إسرائيل واللي بيرس جملة قلتها مرارا بيرس في تصريح شهير له قال منذ العام 48 يعني منذ النكبة منذ قيام إسرائيل ونحن حريصون أن يظل الصراع سياسياً ليس له هوية دينية ليش يا بيرس؟ يا ثعلب؟ لا لا ثعلب فعلاً هو ليش؟ قال لأن الصراع إذا تحول إلى صراع ديني سيجعل إسرائيل ليس في مواجهة 13 مليون فلسطيني ولا في مواجهة 400 مليون عربي سيجعلها في صراع مع 1700 مليون مسلم والصراع الديني سيخلق طاقات كامنة في الأمة الآن هذا القانون لما أقر يهودية الدولة كأنه يقول الصراع بين اليهود وبين المسلمين طب هات لك عاد يا نتنياهو ويا لبرمن هات لقي هات لا ترى أمامك الآن لا جيوش ولا معسكرات ولا لكنك أنت بهذا تعجل في وجود مثل هذه المشاهد أنت بهذا تحول الصراع إلى صراع ديني عقائدي حضاري خاصة خاصة وهذا الشيء اللي يبدو كما قال أحدهم إن الغباء جندي من جنود الله الغباء جندي من جنود الله الله يبعثه على واحد من شان يحقق فيه شيء وإلا ما سر استهداف المسجد الأقصى المبارك الذي لا تجمع الأمة إلا على مثل قضيته ما هذا؟ ما هذا؟ لذلك لما يتحدث عن يهودية الدولة طيب يهودية الدولة قوانين ونظم لكن هناك أرض وهناك شعب هذه أرض لشعب موجود فيها أرض اليابوسيين الكنعانيين العرب اللي موجودين فيها من آلاف آلاف السنين ولما إبراهيم عليه السلام كما نعلم جاء إلى فلسطين من العراق جاء وقد رحب به ملك العرب ملكي صادق وإبراهيم ما كانش يهودي يومها كيف لهم أن يزيفوا التاريخ فالأرض عربية وهويتها عربية وفلسطينية وإسلامية في الدرجة الأولى فلو فرضنا أنك سننت قانون يهودية الدولة ماذا ستفعل بهوية الأرض العربية؟ وماذا ستفعل بهوية الأرض الإسلامية؟ الدول دائماً تذهب بتروح وبتيجي بس الأرض بتروحش ولا بتيجي الأرض محلها ولأصحابها وللتاريخ وللأصلح وللأبقى لذلك من غباوتهم من غباوتهم أنهم سنوا هذا القانون سنوا والأيام كفينة بأن تجعلهم يعضوا إصبع الندم على أنهم عجلوا في حسم وتوضيح بل وإماطة اللثام عن حقيقة الصراع أنه صراع ديني عقائدي حضاري وهذا يعني أنها حرب دينية ومشعلها هو من ستحرق اليد النار يده أولاً هو من ستحرق النار يده أولاً هو الغباء وهي حالة الصلف والغرور تسود هؤلاء",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 1739.08,
+   "end": 1922.18,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    184,
+    199
+   ],
+   "raw_text": "اللهم ألف بين قلوب المسلمين اللهم ألف بين قلوب المسلمين اللهم ألف بين قلوب المسلمين واصلح ذات بين المسلمين واحقن دماء المسلمين وأهدهم سبل السلام وأخرجهم من الظلمات إلى النور يا رب العالمين اللهم انصر من نصر الدين واخذل من خذل الدين اللهم ولي أمورنا خيارنا ولا تولي أمورنا شرارنا اللهم ابعث في أمة سيدنا محمد صلى الله عليه وسلم من يجدد لها أمر دينها اللهم واجعلنا من خاصة جنده يا رب العالمين اللهم أبرم لهذه الأمة إبرام رشد يعز فيه وليك يهزم فيه عدوك يُؤمَر فيه بطاعتك وينهى فيه عن معصيتك يا رب العالمين اللهم إنا نعوذُ بك من الخوف إلا منك ومن الثقة إلا فيك ومن التوكل إلا عليك ومن الرجاء إلا بالذي عندك ومن الوقوف إلا على بابك يا رب العالمين اللهم ابعث فينا قائدًا ربانيًّا يقودُنا لطاعتك والعمل بسرعتك يا رب العالمين اللهم كل أهلنا وإخواننا المظلومين المستضعفين فوق كل أرض وتحت كل سماء اللهم قد اشتد عليهم الجوع فأطعمهم واشتد عليهم الخوف فآمنهم واشتد عليهم الظلم فارفع الظلم عنهم يا رب العالمين اللهم عليك بمن ظلمهم وبغى عليهم اللهم عليك ببشار وبالسيسي والعبادي وبن زايد وبن سلمان وكل الطواغيت وأعوانهم يا رب العالمين اللهم عليك بروسيا وأمريكا ومن والاهم يا رب العالمين اللهم لا ترفع لهم راية لا تحقق لهم غاية اللهم اجعلهم للناس عبرةً وآية اللهم إنهم تغوا في البلاد وأكثروا فيها الفساد فصُب عليهم يا ربنا سوط عذاب اللهم احفظ المسجد الأقصى يا رب العالمين من أراد به خيرًا فاخذ بيده ومن أراد به سوءًا وسرًا فأرِنا فيه عجائب قدرتك يا رب العالمين إلهنا ومولانا لا تدع لنا في هذا اليوم العظيم ذنبًا إلا غفرته ولا ديناً إلا قضيته ولا همًا إلا فرجته ولا ميتًا إلا رحمته ولا مريضًا إلا شافيته ولا غائبًا إلا رددته ولا أسيرًا إلا فككت أسره ولا مزجونًا إلا أطلقته وَلَا مَظْلُومًا إِلَّا نَصَرْتَ وَلَا ظَالِمًا إِلَّا قَصَمْتَ وَلَا ظَالًّا إِلَّا هَدَيْتَ وَلَا طَالِبَ عِلْمٍ إِلَّا إِلَى كُلِّ خَيْرٍ وَفَّقْتَهُ يَا رَبَّ الْعَالَمِينَ عباد الله إن الله يأمر بالعدل والإحسان وإتاء ذي القربة وينهى عن الفحشاء والمنكر والبذي يعوذكم لعلكم تذكرون اذكروا الله يذكركم وسلوه يعطيكم وأنت يا مقيم الصلاة أق",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 2,
+   "evidence": "يشير إلى شيء واحد ووحيد وهو أن هذه الدولة دولة اليهود واليهود فقط",
+   "issue": "identity",
+   "position": "The Nation-State ('Jewishness of the state') law, in all its clauses, says one thing: this is the state of the Jews and only the Jews (self-determination for Jews only, united Jerusalem as capital, Hebrew as the only official language).",
+   "stance": "unqualified",
+   "reason": "Lists the law's clauses (Jewish self-determination, Jerusalem, Sabbath, downgrading Arabic).",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded other (Israeli legislation)."
+  },
+  {
+   "turn": 2,
+   "evidence": "20% من العرب الفلسطينيين خرجوا الآن خارج التاريخ بهذا القانون الظالم",
+   "issue": "identity",
+   "position": "The unjust law tramples on the 20% of the population who are the original inhabitants, the history, past and present, and puts them outside history.",
+   "stance": "unqualified",
+   "reason": "Arab Palestinians are 'the origin' of the land.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "هي الممارسات العنصرية الممارسات التي تميز كانت بس كانت بلا قانون الآن ستصبح تمارس بقانون",
+   "issue": "identity",
+   "position": "The law changes nothing in substance: the racist, discriminatory practices existed before and will now be practised by law.",
+   "stance": "unqualified",
+   "reason": "Rhetorical: were they treating us better before?",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "كما ترامب وجه صفعة العصر للقادة العرب والمسلمين والفلسطينيين",
+   "issue": "arab-regimes",
+   "position": "Trump's 'deal of the century' was a slap to the Arab, Muslim and Palestinian leaders who believed the lie of peace, as shown by moving the embassy and recognising Jerusalem as Israel's capital.",
+   "stance": "unqualified",
+   "reason": "The embassy move and Jerusalem recognition.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "نتنياهو يوجه صفعة القرن للقادة الفلسطينيين المحليين وللأحزاب العربية ولأعضاء الكنيسة الذين طالما طالما تغنوا بأنه إسرائيل يمكن يكون فيها ديمقراطية ومساواة وحقوق",
+   "issue": "arab-parties",
+   "position": "With the law, Netanyahu slaps the local Palestinian leaders, Arab parties and Arab MKs who long claimed Israel could offer democracy, equality and rights through the parliamentary game.",
+   "stance": "unqualified",
+   "reason": "The law tells them to forget equality: this is a state for Jews only, after seventy years of the dream of peace and equality.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded knesset."
+  },
+  {
+   "turn": 4,
+   "evidence": "اليوم هناك إسرائيليات جديدة من نوع جديد حينما تحدث الإسرائيليون عن السلام في المنطقة والمفاوضات",
+   "issue": "arab-regimes",
+   "position": "Israeli talk of regional peace and negotiations is a 'new Isra'iliyyat' (fabrication); the Arabs believed it, Egypt, the Palestinians at Oslo and Jordan made peace, and Arab states now race to make treaties, yet 25 years of Oslo have produced no peace.",
+   "stance": "unqualified",
+   "reason": "Analogy with the fabricated Isra'iliyyat traditions; Peres's 'New Middle East' never materialised.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 4,
+   "evidence": "نوع الإسرائيليات ما قالوا عن اللعب الديمقراطي في البلاد عن الانتخابات وأنها يمكن أن ترفع الفلسطين العربي إلى أن يكون مواطن كامل الحقوق",
+   "issue": "knesset",
+   "position": "The claim that the democratic game and Knesset elections could make the Arab Palestinian a citizen with full rights is another 'new Isra'iliyyat', now exposed as a lie.",
+   "stance": "unqualified",
+   "reason": "No justice, equality or rights resulted: blatant discrimination, house demolitions, land confiscation, unequal budgets.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 4,
+   "evidence": "ومين مثلكم؟ والله بسوريا ما في من هالشكل مش هيك كانوا يقولوا؟",
+   "issue": "knesset",
+   "position": "Participants used to say that Arab MKs can shout from the Knesset podium and even chair sessions, something impossible in Syria or Egypt.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Knesset-participation advocates (unnamed)",
+   "prompted": "no",
+   "alt_reading": "Could be coded arab-parties."
+  },
+  {
+   "turn": 5,
+   "evidence": "المقصود أن هناك توافق بين الكنيس وبين الكنيسة",
+   "issue": "other",
+   "position": "Israeli religion and politics: the law is backed by both religious parties (rabbis in the cabinet) and secular parties, i.e. synagogue and Knesset, religious and secular, are in agreement.",
+   "stance": "unqualified",
+   "reason": "Religious Jewish parties sit in government and the security cabinet; secular parties also support the law.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 5,
+   "evidence": "بينما إذا دع المسلمون إلى إقامة دولة الإسلام على أساس الشريعة بتقوم الدنيا وبتقعدش",
+   "issue": "religion-dawa",
+   "position": "Double standard: a Jewish religious state is accepted, but when Muslims call for an Islamic state based on sharia it is condemned as extremist 'political Islam'.",
+   "stance": "unqualified",
+   "reason": "Comparison with Jewish (and Christian) political religion.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded eschatology (Islamic state)."
+  },
+  {
+   "turn": 5,
+   "evidence": "الإسلام دين حياة منهج حياة دين ودولة شريعة وقانون مصحف وسيف دنيا وآخرة الإسلام دين ليقود الحياة",
+   "issue": "religion-dawa",
+   "position": "Islam is not monastic or confined to ritual; it is a way of life, religion and state, law, 'Quran and sword', meant to lead life.",
+   "stance": "unqualified",
+   "reason": "Quran 5:44-49 (rule by what God revealed), stated later in the sermon.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 5,
+   "evidence": "وليس ليزوى في زوايا المساجد كما يطالب البعض من المسلمين خل الدين بالجامع يا عمي",
+   "issue": "religion-dawa",
+   "position": "Some Muslims, including secularists 'from our own people', say religion should stay in the mosque, and even want to silence the mosque.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "some Muslims / secularists among Palestinians in Israel",
+   "prompted": "no",
+   "alt_reading": "The speaker answers «ولن يكون لهم إن شاء الله» (they will not get it, God willing)."
+  },
+  {
+   "turn": 7,
+   "evidence": "إسلام شيعي إسلام القتل والسلخ والذبح والزواج المتعاون والاعتداء على الأعراض وقتل الأبرياء",
+   "issue": "other",
+   "position": "Sectarian: rejects 'Shia Islam' as an option, describing it as an Islam of killing, flaying, slaughter, temporary marriage, assault on honour and killing of innocents.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Part of a list mocking 'menus' of Islam (Arab, Turkish, Shia, revolutionary, spiritual, Russian, American); «المتعاون» is likely ASR for المتعة."
+  },
+  {
+   "turn": 7,
+   "evidence": "قال السادات زمان وأي دولة اليوم ما يزالوا قال لا سياسة في الدين ولا دين في السياسة",
+   "issue": "arab-regimes",
+   "position": "Sadat, and states today, say 'no politics in religion and no religion in politics'.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Anwar Sadat and current Arab states",
+   "prompted": "no",
+   "alt_reading": "The speaker rejects it: today's Muslim knows politics and everything else."
+  },
+  {
+   "turn": 8,
+   "evidence": "تتحدث عن القرضاوي تتحدث عن سلمان العودة تتحدث عن سفر الحوالي تتحدث عن عظماء باعوا دنياهم من أجل دينهم",
+   "issue": "arab-regimes",
+   "position": "Great scholars such as al-Qaradawi, Salman al-Awda and Safar al-Hawali, who are imprisoned and pursued for speaking the truth, are banned as 'political Islam' while regime-friendly preachers (Amr Khaled, al-Jifri) are promoted.",
+   "stance": "unqualified",
+   "reason": "Their books are banned and listening to them is forbidden; the aim is to distort our symbols.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 8,
+   "evidence": "فيه بشار والسيسي وبن زايد وحسن نصر الله هاي الرموز لا لا لا لن يكون رموزاً",
+   "issue": "arab-regimes",
+   "position": "Bashar al-Assad, Sisi, Bin Zayed and Hassan Nasrallah will never be the symbols of the umma; the Islam they want to shape the future with cannot be accepted.",
+   "stance": "unqualified",
+   "reason": "Our symbols are the companions and heroes such as Salah al-Din and Muhammad al-Fatih.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 9,
+   "evidence": "أنه كشف حقيقة الصراع كشف هوية الصراع أنه صراع ديني صراع عقائدي صراع صراع حضاري",
+   "issue": "identity",
+   "position": "The law's one great benefit is that it reveals the true identity of the conflict: religious, doctrinal and civilisational.",
+   "stance": "unqualified",
+   "reason": "Peres said Israel worked since 1948 to keep the conflict political, because a religious conflict would pit it against 1.7 billion Muslims and release the umma's latent energies.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded eschatology (religious war whose kindler will be burnt)."
+  },
+  {
+   "turn": 9,
+   "evidence": "وإلا ما سر استهداف المسجد الأقصى المبارك الذي لا تجمع الأمة إلا على مثل قضيته",
+   "issue": "aqsa",
+   "position": "The targeting of Al-Aqsa, the one cause that unites the umma, is part of the 'stupidity' that turns the conflict into a religious one.",
+   "stance": "unqualified",
+   "reason": "'Stupidity is one of God's soldiers.'",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 9,
+   "evidence": "فالأرض عربية وهويتها عربية وفلسطينية وإسلامية في الدرجة الأولى",
+   "issue": "identity",
+   "position": "The land is Arab, and its identity is Arab, Palestinian and above all Islamic; a law on the Jewishness of the state cannot change that, and Israel will regret having passed it.",
+   "stance": "unqualified",
+   "reason": "Jebusite/Canaanite Arabs lived there for millennia; Abraham was welcomed by the Arab king Melchizedek and was not Jewish; states come and go, the land stays.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 10,
+   "evidence": "اللهم عليك ببشار وبالسيسي والعبادي وبن زايد وبن سلمان وكل الطواغيت وأعوانهم",
+   "issue": "arab-regimes",
+   "position": "Supplication against Bashar, Sisi, al-Abadi, Bin Zayed, Bin Salman and all tyrants and their helpers (and against Russia and America).",
+   "stance": "unqualified",
+   "reason": "They tyrannised the lands and spread corruption (Quranic phrase).",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "A prayer formula rather than an argued position; the 2015 version named only Bashar and Sisi."
+  }
+ ]
+}

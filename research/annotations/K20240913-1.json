@@ -1,0 +1,401 @@
+{
+ "appearance_id": "K20240913-1",
+ "source_id": "YT:jSDwIgTxoMg",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Friday sermon by Sheikh Kamal Khatib (from his own channel) two days before the Prophet's birthday (Mawlid), September 2024, eleven months into the Gaza war. He builds it on Muhammad Iqbal's poem offering the Prophet 'a bottle of the blood of the martyrs of Tripoli' (the Italian massacre in Libya) and says today's gift is the blood of Gaza's martyrs; he then retells the story of Abraha's army against the Kaaba and the Arab chiefs' passivity and the guide Abu Righal, applying it to the 'Israeli Abraha' in Gaza and at Al-Aqsa (Ben Gvir's synagogue plan, a Temple-group video of the Dome burning) and to Arab rulers who cooperate with Israel (Bin Salman, Sisi as 'Abu Righal', the UAE). The second khutba promises a coming 'spring of the umma' after the labour pains, and the closing supplications ask relief for Gaza and 'for us' without naming any ruler.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 9.55,
+   "end": 180.56,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    0,
+    21
+   ],
+   "raw_text": "إن الحمد لله نحمده ونستعينه ونستغفره ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا من يهدي الله فهو المهتد ومن يضلل فلا هادي له وأشهد أن لا إله إلا الله وحده لا شريك له القائل في محكم آياته بسم الله الرحمن الرحيم لقد جاءكم رسول من أنفسكم عزيز عليه ما عاندتم حريص عليكم بالمؤمنين رؤوف رحيم فإن تولوا فقل حسبي الله فإن تولوا فقل حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم وأشهد أن سيدنا محمداً عبد الله ورسوله بلغ الرسالة وأدى الأمانة ونصح الأمة وكشف الغمة وتركها على المحجة البيضاء ليلها كنهارها لا يزيغ عنها إلا هالك أيها المسلمون يا عباد الله يوم بعد غد يوم الأحد القريب إن شاء الله تهل علينا تهل علينا الأمة الإسلامية خاصة والبشرية عامة ذكرى مولد الهادي الأمين حبيب رب العالمين رحمة الله للناس أجمعين سيدنا محمد صلى الله عليه وعلى آله وأصحابه أجمعين إنه يوم الثاني عشر من ربيع الأول اليوم الذي فيه فعلاً تكون البشرية عامة والمسلمون خاصة على موعد مع مولد النور مولد النور مولد الرحمة المهدى والنعمة المسداة مولد الحب الذي لا يدانيه حب محمد صلى الله عليه وسلم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 181.68,
+   "end": 373.75,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    22,
+    44
+   ],
+   "raw_text": "سكنت الجوارح والأعظم خاطبه شاعر سكنت الجوارح والأعظم سكنت الشعور حبيبي أنت سكنت الجوارح والأعظم سكنت الشعور حبيبي أنت وما زال طيفك لي ملهماً حبيبي أنت رضعت مع اللبن المشتهى حبك الأكرمى حبيبي أنت وروحي أنت أنت الذي نهيت أصحابك من أن يقوموا لك إذا دخلت عليهم وقلت لهم لا تقوموا لي كما كانت تقوم الفرس للأكاسرة والروم للقياصرة كانوا إذا دخل مليكهم أو زعيمهم أو كبير منهم قاموا على أرجلهم قال لا تقوموا إذا دخلت عليكم ليس مخالفة منهم ولا رغبة في معصية منهم أصحابه وقد دخل عليهم ذات مرة وإذا بهم يقوموا تلقائياً بلا شعور وليس رغبة بالمخالفة دخل على بعض أصحابه جالسين فقاموا فرأى حسان وكان منهم من بين الحاضرين حسان بن ثابت رضي الله عنه رأى في وجه رسول الله صلى الله عليه وسلم غضبٌ وامتعاض زعل زعل كيف قاموا إلو وهو الذي نهاهم ألا يقوموا له إذا دخل عليه فرأى الغضب في وجه رسول الله صلى الله عليه وسلم فخاطب رسول الله يقول له بيتين من الشعر وقوفي للحبيب علي فرض كيف يعني ما أقومش وقوفي للحبيب علي فرض وترك الفرض ما هو مستقيم مش معقول مش مليح يعني واحد يترك فرض عليه وقوفي للحبيب علي فرض وترك الفرض ما هو مستقيم عجبت لمن له عقل وفهم يرى هذا الجمال ولا يقوم كيف أحد بعقل العقل برأسه وبشوف هذا الجمال وهالهيب والوقار فيك يا رسول الله ولا يقوم على رجليه عجبت لمن له فهم وعقل يرى هذا الجمال ولا يقوم صلى الله عليه وعلى آله وأصحابه أجمعين حبيبنا محمد صلى الله عليه وسلم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 374.96,
+   "end": 553.15,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    45,
+    72
+   ],
+   "raw_text": "اعتاد الناس أقول إعتاد الناس لا هو شرع ولا دين أن يحتفوا بميلاد أحبة لهم أن يحتفلوا بذكرى مولد أعزة عليهم فبين من يقدم هدية لمن يحبه في ذكرى مولده كما قلت هذه لا من شرع ولا من دين وهي من تقاليد الأجنب الغريب فمنهم من يقدم ساعة يد هدي ومنهم من يقدم باقة ورد هدية ومنهم من يقدم ثوب ومنهم من يقيم وليمة ومنهم من يقدم زجاجة عطر من يحبه في ذكرى مولده وإنها الحيرة التي تلازم كل واحد منا ماذا عسى أن يقدم لرسول الله صلى الله عليه وسلم في ذكرى مولده حيرة قطعت وكان جوابها وكان الرد على تلك الحيرة ما فعله أحد أشهر المحبين إلى رسول الله صلى الله عليه وسلم محمد إقبال رحمه الله فيلسوف والعالم والشاعر والأديب المسلم الهند الكبير محمد إقبال والذي تزامن يوما ذكرى مولد رسول الله صلى الله عليه وسلم فاحتاره وكتب قصيدة اسمها هدية إلى الرسول هدية إلى الرسول صلى الله عليه وسلم في ذكرى مولده لكن ذكرى مولد رسول الله يومها تزامن مع المجزرة الكبيرة الشهيرة التي ارتكبها الطليان المستعمرون المحتلون بحق أهالي مدينة طرابلس وبرقة في ليبيا في العام 1914 جاء ذكرى مولد رسول الله صلى الله عليه وسلم مع عنف وظلم وقتل وذبح يرتكبه الطليان المستعمرون بحق أهالي طرابلس وبرقة في ليبيا كما قلت في العام 1914 فتخيل",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 554.56,
+   "end": 806.63,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    73,
+    107
+   ],
+   "raw_text": "محمد إقبال نفسه كما قلت هي قصيدة تخيل نفسه واقفا بين يدي رسول الله صلى الله عليه وسلم وإذا برسول الله يسأله ماذا حملت إلينا اليوم هدية الشاعر بيصرح بخياله ولا لا يتخيل نفسه ذاهب إلى حيث حضرت رسول الله صلى الله عليه وسلم وقبره الشريف فيسأله الرسول ما هو الهدية يا محمد إقبال ماذا حملت إلينا من هدية فيجد نفسه محرجا شو بتقدم لهديه للرسول في يوم مولده فيقول له إن كل هدايا الدنيا لا تليق بمقامك يا رسول الله ولا هدي بتليق كلها أقل من مقامك السامي أنت حبيب الله محمد إن كل هدايا الدنيا لا تليق بمقامك يا رسول الله ولكني حملت إليك هدية هي زجاجة لكنها ليست زجاجة عطر حملت إليك هدية هي زجاجة فيها دم شهداء طرابلس يا رسول الله الذين ذبحهم الطليان كأنه يقول له أنت مش عارف يعني ماذا حل بأهل طرابلس حملت إليك هدية هي شرف دماء طرابلس يا رسول الله وها هي ذكرى مولد رسول الله محمد صلى الله عليه وسلم تهل علينا والمستعمر والمحتل الإسرائيلي يرتكب مجزرة منذ أكثر من 11 شهرا بحق أهلنا وأبناء شعبنا في غزة مجزرة طرابلس كانت في العام 1914 مجزرة غزة تجري في العام 2024 110 سنوات بين مجزرتين طرابلس وغزة تلك ارتكبها المستعمر الطلياني والمحتل وهذه يرتكبها المحتل والمستعمل الإسرائيل بحق أبناء شعبنا في غزة يترى فماذا عسانا نقدم اليوم هدية لرسول الله صلى الله عليه وسلم في ذكرى مولده إن كان محمد إقبال يتخيل نفسه أمام الحضرة النبوية الشريفة معتذرا ماذا عسانا أن نقدم لك من هدايا الدنيا يا رسول الله وكلها لا تليق بمقامك ولكننا نقدم هدية هي شرف دماء أهل طرابلس ونحن نقول يا رسول الله كل هدايا الدنيا لا تليق بمقامك لا يقدم لك إلا هدية هي دم شهداء غزة دم أكثر من خمسين ألفا من شهداء غزة نسائهم وأطفالهم وشيوخهم ومئة ألف جريح فيهم مئة ألف هو ليس دم شهداء غزة هو دم شرف الأمة المسفوح هو دم كرامة الأمة المهدورة وعرضها المستباح يقدم لرسول الله صلى الله عليه وسلم في ذكرى مولده",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 808.48,
+   "end": 1069.8,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    108,
+    144
+   ],
+   "raw_text": "العام 570 لميلاد السيد المسيح نبي الله عيسى بن مريم عليه وعلى أمه الصلاة والسلام هو العام الذي فيه ولد رسول الله صلى الله عليه وسلم هو العام الذي كانت العرب فيه تعيش على وقع تهديد ووعيد من طاغية جبار عنيد اسمه أبره الحبشي يتوعد بأن يأتي أرض العرب ويصل إلى عاصمة العرب ويصل إلى قبلة العرب البيت الحرام مقسماً أن يهدم الكعبة قبلة العرب الأولى انتقاماً ورغبة في التخفيف من وطأة ما فعله عربي عربي واحد وقد سمع بأن الأحباش الذين يحتلون أرض اليمن العربية قد بنى هناك كنيسة كبيرة عظيمة فيها كل الإبداع الفني والبذغ وأسماها القليس لتشد أنظار العرب من مكة إلى هناك من البيت الحرام الكعبة المشرفة إلى كنيسة القليس ظنا أن العرب سيبدأوا يحجون إليها ما كان من هذا العربي الذي سمع بما بني في أرض اليمن إلا أن ذهب إليها ودخل كنيسة القليس وبال فيها هيك عقل وصل لهذه الفعلة يريد أن ينتصر للكعبة المشرفة أن يبول في صحن كنيسة القليس فغضب أبرهة الحبشي وأقسمه على أن يأتي أرض العرب ويهدم قبلتهم ليس فقط بالمناسبة ليس فقط اليمن يومها كانت محتلة مش بس اليمن العربي كانت محتلة كل الشام العربي كانت محتلة من قبل الروم وكل العراق العربي كانت محتلة من قبل الفرس والعرب يقبعون في قلب الصهراء في صراعات بينهم على أدفه الأسباب كان اللافت كان اللافت أن زعماء الغبائل العربية يومها أمراء العشائر الزعماء العرب يومها ليس فقط أنهم لم يفعلوا شيء من أجل مواجهة أبرها الحبشي والحلولة دون أن يهدم البيت الحرام لم يفعلوا شيء ولا شيء وهم الذين كانوا يجيشون الجيوش بسرعة بين بعضهم البعض لأن فرساً سبقت حصاناً ودارت الداحس والغبراء أربعين سنة تجيش الجيوش والمعارك لأن فرساً سبقت حصاناً ذول الزعماء انخرسوا يومها وهم يعلمون نية وإعلان أبره أنه يريد أن يهدم قبلة العرب الكعبة المشرفة في مكة ليس أنهم انخرسوا فقط ليس أنهم لم يجيشوا جيوشاً أبداً لم يفعلواها وإنما هم الذين انتدموا من بينهم شخص اسمه أبو رغال يقوم يتقدم جيش أبرها ليكون دليلا له يوصله إلى أقصر الطرق الموصلة إلى مكة حتى لا يتيه ويضيع في الصحراء فتبتلعه صحراء العرب بعد واحد اسمه أبو رغال يكون دليل مشان ما يضعش يعني يصل دوز دغري كما يقال مباشرة زعماء العرب هكذا فعلوا يومه",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 1071.18,
+   "end": 1311.92,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    145,
+    175
+   ],
+   "raw_text": "وتدور الأيام ويدور الزمان ونحن نعيش ما يجري في غزة ومجزرة ترتكب بحق أهلها على مرأة العالم ومسمع على مرأة المسلمين ومسمع على مرأة العرب ومسمع حرب يقودها أبرها لكنه ليس الحبشي وإنما هو أبرها الإسرائيلي يومها أبرها تسلح بسلاح الفيلة سلاح الرب سلاح الخوف السلاح الذي لا تستطيع أن تواجهه خيول العرب الأصيلة فيل فيل وأبرهة الإسرائيل اليوم يتسلح بكل سلاح صنعته عقلية الشر في أمريكا وبريطانيا وفرنسا وألمانيا وإيطاليا وكلها صبت لتكون من عتاد أبرهة الإسرائيلي الذي يفعل ما يفعل بأهلنا في غزة هناك وليس أن أبره هذا يريد أن يكمل مشوار الدمار لما بقي حتى من حطام غزة يدمره وإنما هو الذي يعلن على لسان وزيره بن كفير من أنه يريد أن يبني كنيسا في المسجد الأقصى المبارك وأن يسمح لليهود بالصلاة رسميا في المسجد الأقصى المبارك هذا العرب يعرفونه زعماء العرب يسمعونه ويعلمون ما هي نية ومخططات أبره الإسرائيلي تماما كما عرف العرب يومها مخططات أبره الحبشي كما يومها لم يفعلوا شيء اليوم كذلك لا يفعلون شيء أي شيء ليس أنهم لم يفعلوا شيء وإنما كما يومها سخروا وبعثوا أبو رغال دليلا لأبره اليوم مستمرون مستمرون أجهزة المخابرات بناتهم بتنسق مع مخابرات إسرائيل ضباط جيوشهم يجتمعون مع رئيس أركان إسرائيل في البحرين لا قطع علاقات سفرات شغالة ومطارات شغالة وهم يعلمون ماذا يخطط وإلى ما يريد أن يصل أبره الإسرائيلي هذا ليس غزة فقط وإنما رأيتم بالأمس ماذا نشرت جماعة أمناء الهيكل جماعة أمناء الهيكل التي كل مرة هي تخطط لاقتحام الأقصى بالأمس لأول مرة يكون واضحين على الآخر يصدر فيديو فيديو تظهر فيه النار تأكل قبة الصخرة والمسجد الأقصى المبارك ويكتبون هذا هو القادم يعني قريباً بدنا نحرق الأقصى ندمره ونبني مكانه هيكلاً العرب يعرفون ذلك ومع ذلك ابن سلمان يمد اسرائيل بالنفط كما كل التقارير يمد اسرائيل بالنفط والسيسي يفتح موانئ مصر لتوصل الى موانئ اسرائيل البضائع التي لا تستطيع الوصول من البحر الاحمر وموانئ الامارات مفتوحة لسفن اسرائيل تنزل فيها بضاعتها القادمة من كل الدنيا فتبر كما ذكرنا مرارا من الامارات للسعودي للاردن حتى تصل إلى معابر الأغوار هؤلاء هم العرب الذين يعرفون ماذا يريد أبره الإسرائيلي بمخططاته ليس غزة وإنما المزد الأقصى المبارك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 1314.61,
+   "end": 1466.39,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    176,
+    195
+   ],
+   "raw_text": "أبو رغال السيسي أبو رغال السيسي زعل قبل أسبوع زعل زعل لأن إسرائيل نتنياهو بخطابه يتهم بأنه لم يقوم بتدمير كل الأنفاق بين غزة ومصر زعل مش لأنه اتهمه زعل لأنه اتهمه بالنسبة له كذب هو يقول نحن دمرنا مئة بالمئة من الأنفاق كيف أنت بتفترع علينا بتقول احنا ما دمرناش وبيطلع وزيره أول أمس بدر عبد العاطي يا جماعة بيجي واحد أوسخ من الثاني كان هذا اللي قبلش اسمه أبو سيتوس وزير خارجي المصري الأخير ما حدا يحكي لأنه ممنوع يحكي بالصلاة بدر عبد العاطي وزير خارجية مصر الجديد أول أمس يقول نعم نحن قمنا بتدمير قرى ومئات البيوت المحاذية للسياج لأن منها تخرج فتحات أنفاق وهذا يشكل خطر على الأمن القوم المصري أنفاق كانت توصل للطعام والشراب والدواء يفاخر أبو رغان كما كما أن الله عز وجل لم يجعل يومها لزعماء العرب شرفا شرفا في تسجيل موقف عز للبيت الحرام سيحرم الله عز وجل وقد حرم زعماء العرب في هذا الزمان من موقف عز يسجل لهم في التاريخ تجاه المسجد الأقصى المبارك وتجاه غزة من كان يومها ينظر إلى جيش أبرهة متوجه إلى مكة لهدم الكعبة المشرفة تتقدم الفيلة كان يدرك تماما أن المسجد الحرام سيتحول إلى كوم حجارة وبجوز حتى يحملوه ويسرقوا حجارته ويصبح الكعبة تصبح الكعبة أثرا بعد عينه اللي كان يشوف هذاك الجيش العرمرم الجيش اللجب الجيش غير المسبوق الذي تحرك دوافع دينية عنصرية انتصاراً لكنيسة القليس",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 1468.5,
+   "end": 1675.56,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    196,
+    221
+   ],
+   "raw_text": "سبحان الله لكن أحداً لم يكن يخطر بباله أن من يخططون لهدم الحجارة الكبيرة بنيت بها الكعبة سيهلكهم الله عز وجل بحجارة صغيرة لا تتجاوز حبة الحمص جايين بدهن يهدموا الحجارة الكبيرة مبنية بها الكعبة فأهلكهم الله ألم تر كيف فعل ربك بأصحاب الفيل ألم يجعل كيدهم في تضليل وأرسل عليهم طيرا أبابيل ترميهم بحجارة من سجيل فجعلهم كعصف مأكول من كانوا يخططوا لهدم الحجارة الكبيرة هدمهم الله عز وجل بحجارة صغيرة بل صغيرة جدا من لم ينالوا شرف الدفاع عن المسجد الحرام يومها ولو بموقف هم من سيحرموا وقد حرموا الشرف تسجيل أي موقف مع المسجد الأقصى المبارك هذا البيت الحرام يومها قبلة المسلمين قبلة العرب ثم بعد الإسلام أصبح قبلة المسلمين وهو المسجد الأقصى اليوم وكم توعد هذا البيت أبرهة وكم توعد هذا البيت أبرهة والفيل هاج وهذا الجفن ما رفى يعني جفن المسلم بقفش رغم أن الفيل الظلم والطيان كان قد أزبد وأربد وكم توعد هذا البيت أبرهة والفيل هاج وهذا الجفن ما رفى نحن الطير الأبابيل التي جُبلت من طين سجيل حتفا يحمل الحتفا غدا سينهض هذا الطفل ابن العشر في فمه مليون لا يتحدى عشره ألفا على جدار بلا قلم سيكتب لا للطارئين ولا للسجن والمنفى إن كان حظك إن كان حظك أن الدعوة انطلقت وأنت حي فهذا حظك الأوثى إذا كان إلك نصيب يا مسلم إذا كان إلك نصيب في أن تقول موقف ولو كلمة انتصاراً للمسجد الأقصى المبارك هذا حظك وهذا حظ وافي وهذا حظ وافي فيا سيدي يا رسول الله في يوم ذكرى مولدك سنظل نرفع رايتك ونسير على دربك وننصر دينك ونرابط في مسراك نحن الذين أحببناك وبايعناك دون أن نراك صلى الله عليك وعلى آلك وأصحابك أجمعين أقول قولي هذا وأستغفر الله لي ولكم فيا فوز المستغفرين استغفر الله الحمد",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 1695.36,
+   "end": 1952.88,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    222,
+    256
+   ],
+   "raw_text": "لله رب العالمين اللهم صل على سيدنا محمد وعلى آل سيدنا محمد كما صليت على سيدنا إبراهيم وعلى آل سيدنا إبراهيم وبارك على سيدنا محمد وعلى آل سيدنا محمد كما باركت على سيدنا إبراهيم وعلى آل سيدنا إبراهيم في العالمين إنك حميد مجيد أيها المسلمون يا عباد الله بين يدي ذكرى المولد النبوي الشريف إذن في شهر الربيع فلنكن على يقين أننا مقبلون على ربيع أمة إن شاء الله فلنكن على يقين كما الله واحد أننا مقبلون على ربيع للأمة إن شاء الله رغم المخاض وعادة المخاض في ألم في دموع وفي دماء وفي أوجاع لكن حتما بعد كل مخاض يوجد ميلاد نحن على موعد مع ميلاد مبارك إن شاء الله ربيع للأمة إن شاء الله وكما نحن على موعد بعد غد مع الربيع بعد عشر أيام سيكون بداية الخريف سيكون بداية الخريف غيرنا يعيشون شعور الخريف نحن نعيش شعور الربيع وغيرنا يعيش شعور الخريف ما أغباهم ما أغباهم الذين يظنون أن إشعال مزيد من النار على الذهب سيفسده أغبياء لأنهم لا يعلمون أن مزيدا من النار على الذهب شو بتساوي فيه تزيده صفاء ونقاء وأصالة ولمعانا النار بتهمش الذهب بتفيدوا أغبياء وواهمون من يظنون أن مزيدا من الضرب على الوتد في الأرض سيحطمه لا يعلمون بأن مزيدا من الضرب على الوتد في الأرض ستزيده تجذرا وثباتا ولا يستطيع ابن آدم أي كان أن يزحزح بمثل هذا اليقين إن شاء الله ما النار ولا القهر ولا الظلم ولا العداء ولا الكيد ولا كل ما يجري للأمة لن يزيدها إلا صفاء ونقاء ولمعانا وبريقا وتألقا إن شاء الله كما نحن سنتنسم إن شاء الله نفحات ربيعنا غيرنا سيعيش لفحات خريفه سيعيش لفحات خريفه والفارق كبير بين نفحات الربيع ولفحات الخريف بيقين كهذا بيقين كهذا بثقة كهذه ننظر إلى المستقبل ننظر إلى المستقبل كما قلنا مرارا وتكرارا إيانا وسواد الليل هذا أن يخيفنا إيانا وعتمة الليل هذه أن ترهبنا إيانا وزمجرة الباطل أن ترعبنا إيانا وحبل الظلم أن يخيفنا لا كله ليس له في مقياس الإيمان حساب إن شاء الله اللهم يا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 1952.88,
+   "end": 2080.61,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    257,
+    268
+   ],
+   "raw_text": "ربنا يا ربنا يا ربنا بمقدار حبك لمحمد صلى الله عليه وسلم اللهم بجاه محمد عندك أن تفرج عنا وعن أهلنا في غزة ما هم وما نحن فيه يا رب العالمين اللهم يا حي يا قيوم يا حي يا قيوم يا من إذا سئل أعطى يا من إذا دعي أجاب نسألك بأسمائك الحسنى وصفاتك العظمى اللهم انصر من نصر الدين واخذ المن خذل الدين ولي أمورنا خيارنا ولا تولي أمورنا شرارنا ابعث فينا يا ربنا قائد الربانية يقودنا لطاعتك والعمل بشريعتك يا رب العالمين إلهنا ومولانا اللهم إنا نعوذ بك من الخوف إلا منك ومن الثقة إلا فيك ومن التوكل إلا عليك ومن الرجاء إلا بالذي عندك ومن الوقوف إلا على بابك يا رب العالمين اللهم إن زرع الباطل قد استحصد وحان أوانه فابعث له يدا مؤمنة تحصده يا رب العالمين آمنا في أوطاننا واهلك أعداءنا واجعل الدائرة على من ظلمنا وبغى علينا يا رب العالمين إلهنا ومولانا لا تدع لنا في هذا اليوم العظيم ذنبا إلا غفرته ولا ديناً إلا قضيته ولا هماً إلا فرجته ولا ميتاً إلا رحمته ولا مريضاً إلا شافيته ولا ضالاً إلا هديته ولا أسيراً إلا فككت أسره ولا مسجوناً إلا أطلقته ولا مظلوماً إلا نصرته ولا ظالماً إلا قصمته ولا ضالاً إلا هديته ولا طالب علم إلا إلى كل خير وفقته يا رب العالمين عباد الله إن الله أمر بالعدو والإحسان وإتاء ذي القربى وينهى عن الفحشاء والمنكر والبغي يعذكم لعلكم تذكرون أذكروا الله يذكركم وسلوه يعطيكم وأنت يا مقيم الصلاة أقيم الصلاة يا رحمنا وإياك الله",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 3,
+   "evidence": "كما قلت هذه لا من شرع ولا من دين وهي من تقاليد الأجنب الغريب",
+   "issue": "religion-dawa",
+   "position": "Celebrating loved ones' birthdays with gifts is a custom, not part of religious law; it is a foreign tradition.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "A framing device for the question of what 'gift' to bring the Prophet on the Mawlid."
+  },
+  {
+   "turn": 4,
+   "evidence": "والمستعمر والمحتل الإسرائيلي يرتكب مجزرة منذ أكثر من 11 شهرا بحق أهلنا وأبناء شعبنا في غزة",
+   "issue": "gaza-resistance",
+   "position": "The Israeli colonial occupier has been committing a massacre against 'our people' in Gaza for more than eleven months.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 4,
+   "evidence": "تلك ارتكبها المستعمر الطلياني والمحتل وهذه يرتكبها المحتل والمستعمل الإسرائيل بحق أبناء شعبنا في غزة",
+   "issue": "gaza-resistance",
+   "position": "The Gaza massacre of 2024 parallels the Italian colonial massacre in Tripoli 110 years earlier: Israel is a colonial occupier like Italy in Libya.",
+   "stance": "unqualified",
+   "reason": "Analogy with Iqbal's poem on the Tripoli massacre.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "He dates the Tripoli massacre to 1914; the Italian invasion and the massacres Iqbal wrote about were in 1911-12."
+  },
+  {
+   "turn": 4,
+   "evidence": "هو ليس دم شهداء غزة هو دم شرف الأمة المسفوح هو دم كرامة الأمة المهدورة",
+   "issue": "gaza-resistance",
+   "position": "The blood of Gaza's more than 50,000 martyrs and 100,000 wounded is the umma's shed honour and squandered dignity; it is the only gift the umma can bring the Prophet.",
+   "stance": "unqualified",
+   "reason": "Iqbal's image of offering the Prophet the blood of the Tripoli martyrs.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "The casualty figures (50,000 dead, 100,000 wounded) are the speaker's; implies a reproach of the umma's inaction."
+  },
+  {
+   "turn": 6,
+   "evidence": "حرب يقودها أبرها لكنه ليس الحبشي وإنما هو أبرها الإسرائيلي",
+   "issue": "gaza-resistance",
+   "position": "The war on Gaza, conducted before the eyes of the world, the Muslims and the Arabs, is led by an 'Israeli Abraha', armed with every weapon made in America, Britain, France, Germany and Italy.",
+   "stance": "unqualified",
+   "reason": "Analogy with Abraha's campaign against the Kaaba.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 6,
+   "evidence": "الذي يعلن على لسان وزيره بن كفير من أنه يريد أن يبني كنيسا في المسجد الأقصى المبارك",
+   "issue": "aqsa",
+   "position": "Israel's aim goes beyond Gaza: through minister Ben Gvir it declares it wants to build a synagogue in Al-Aqsa and allow official Jewish prayer there.",
+   "stance": "unqualified",
+   "reason": "Ben Gvir's public statements.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 6,
+   "evidence": "أجهزة المخابرات بناتهم بتنسق مع مخابرات إسرائيل ضباط جيوشهم يجتمعون مع رئيس أركان إسرائيل في البحرين",
+   "issue": "arab-regimes",
+   "position": "Arab rulers know Israel's plans, as the Arab chiefs knew Abraha's, yet do nothing; their intelligence services coordinate with Israel's, their officers meet Israel's chief of staff in Bahrain, and embassies and airports stay open.",
+   "stance": "unqualified",
+   "reason": "Analogy with the Arab chiefs who sent Abu Righal to guide Abraha.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 6,
+   "evidence": "تظهر فيه النار تأكل قبة الصخرة والمسجد الأقصى المبارك ويكتبون هذا هو القادم يعني قريباً بدنا نحرق الأقصى",
+   "issue": "aqsa",
+   "position": "The Temple Mount Faithful published a video showing the Dome of the Rock and Al-Aqsa on fire captioned 'this is what is coming', meaning they intend to burn Al-Aqsa and build the Temple.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Temple Mount Faithful (as interpreted by the speaker)",
+   "prompted": "no",
+   "alt_reading": "The speaker's gloss «يعني قريباً بدنا نحرق الأقصى» is his reading of the video."
+  },
+  {
+   "turn": 6,
+   "evidence": "ومع ذلك ابن سلمان يمد اسرائيل بالنفط كما كل التقارير يمد اسرائيل بالنفط",
+   "issue": "arab-regimes",
+   "position": "Despite knowing the threat to Al-Aqsa, Bin Salman supplies Israel with oil, Sisi opens Egypt's ports to Israel-bound goods, and the UAE runs a land route via Saudi Arabia and Jordan to Israel.",
+   "stance": "unqualified",
+   "reason": "Cites 'all the reports'.",
+   "condition_or_uncertainty": "«كما كل التقارير» (sourcing)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 7,
+   "evidence": "أبو رغال السيسي أبو رغال السيسي زعل قبل أسبوع زعل زعل لأن إسرائيل نتنياهو بخطابه يتهم",
+   "issue": "arab-regimes",
+   "position": "Sisi is today's Abu Righal (the traitor who guided Abraha): he was upset only because Netanyahu accused him of not destroying all the Gaza tunnels, tunnels that brought food, water and medicine.",
+   "stance": "unqualified",
+   "reason": "Egypt boasts of having destroyed 100% of the tunnels.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 7,
+   "evidence": "بدر عبد العاطي وزير خارجية مصر الجديد أول أمس يقول نعم نحن قمنا بتدمير قرى ومئات البيوت المحاذية للسياج",
+   "issue": "arab-regimes",
+   "position": "Egypt's foreign minister Badr Abdelatty said Egypt destroyed villages and hundreds of houses along the border fence because tunnel openings threatened Egyptian national security.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Badr Abdelatty, Egyptian foreign minister",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 7,
+   "evidence": "سيحرم الله عز وجل وقد حرم زعماء العرب في هذا الزمان من موقف عز يسجل لهم في التاريخ تجاه المسجد الأقصى المبارك",
+   "issue": "arab-regimes",
+   "position": "As God denied the Arab chiefs of Abraha's time any honourable stand for the Kaaba, He has denied today's Arab leaders any honourable stand for Al-Aqsa and Gaza.",
+   "stance": "unqualified",
+   "reason": "Historical-scriptural analogy.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded aqsa."
+  },
+  {
+   "turn": 8,
+   "evidence": "هذا البيت الحرام يومها قبلة المسلمين قبلة العرب ثم بعد الإسلام أصبح قبلة المسلمين وهو المسجد الأقصى اليوم",
+   "issue": "eschatology",
+   "position": "Al-Aqsa today stands where the Kaaba stood when Abraha threatened it; those who planned to destroy the Kaaba's great stones were destroyed by God with tiny stones (Sura al-Fil).",
+   "stance": "unqualified",
+   "reason": "Sura al-Fil (105) and a poem: 'we are the birds of Ababil'.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "The promise of divine destruction of Al-Aqsa's attackers is implied by analogy, not stated outright; could be coded aqsa (holy site other than Al-Aqsa: the Kaaba)."
+  },
+  {
+   "turn": 8,
+   "evidence": "إذا كان إلك نصيب يا مسلم إذا كان إلك نصيب في أن تقول موقف ولو كلمة انتصاراً للمسجد الأقصى المبارك هذا حظك",
+   "issue": "aqsa",
+   "position": "Any Muslim who has the chance to take a stand, even one word, in support of Al-Aqsa should count it as his great fortune.",
+   "stance": "conditional",
+   "reason": "Implicit contrast with the Arab leaders denied that honour.",
+   "condition_or_uncertainty": "«إذا كان إلك نصيب»",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "The «إذا» is rhetorical ('if it falls to you'), not a real condition on the position."
+  },
+  {
+   "turn": 8,
+   "evidence": "سنظل نرفع رايتك ونسير على دربك وننصر دينك ونرابط في مسراك",
+   "issue": "aqsa",
+   "position": "Addressing the Prophet: we will keep raising your banner, supporting your religion and maintaining ribat at the place of your Night Journey (Al-Aqsa).",
+   "stance": "unqualified",
+   "reason": "Love and allegiance to the Prophet.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 9,
+   "evidence": "فلنكن على يقين أننا مقبلون على ربيع أمة إن شاء الله",
+   "issue": "eschatology",
+   "position": "The umma is about to enter its 'spring'; the present blood, tears and pain are labour pains that will be followed by a blessed birth.",
+   "stance": "unqualified",
+   "reason": "'After every labour there is a birth'; certainty 'as God is One'.",
+   "condition_or_uncertainty": "«إن شاء الله» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 9,
+   "evidence": "نحن نعيش شعور الربيع وغيرنا يعيش شعور الخريف",
+   "issue": "eschatology",
+   "position": "While the umma lives in the feeling of spring, its enemies ('others') are entering their autumn.",
+   "stance": "unqualified",
+   "reason": "Seasonal metaphor (Mawlid in Rabi' al-Awwal, autumn ten days later).",
+   "condition_or_uncertainty": "«إن شاء الله» (formulaic, in the following lines)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 9,
+   "evidence": "النار ولا القهر ولا الظلم ولا العداء ولا الكيد ولا كل ما يجري للأمة لن يزيدها إلا صفاء ونقاء",
+   "issue": "religion-dawa",
+   "position": "Fire, oppression, injustice and plotting will only purify and strengthen the umma, like fire on gold or hammering on a tent peg; those who think otherwise are fools.",
+   "stance": "unqualified",
+   "reason": "Metaphors of gold refined by fire and a peg driven deeper by blows.",
+   "condition_or_uncertainty": "«إن شاء الله» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded ban-persecution if read as a veiled reference to pressure on the speaker's own movement; no explicit reference."
+  },
+  {
+   "turn": 10,
+   "evidence": "تفرج عنا وعن أهلنا في غزة ما هم وما نحن فيه",
+   "issue": "gaza-resistance",
+   "position": "Supplication for relief for 'our people in Gaza' and for 'us' from what both are suffering.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "«ما نحن فيه» may allude to the situation of Palestinians in Israel; unlike the 2015 and 2018 sermons, the closing supplications name no ruler."
+  },
+  {
+   "turn": 10,
+   "evidence": "اللهم إن زرع الباطل قد استحصد وحان أوانه فابعث له يدا مؤمنة تحصده",
+   "issue": "eschatology",
+   "position": "Supplication: the crop of falsehood is ripe and its time has come; may God send a believing hand to reap it.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "A prayer formula rather than an argued position."
+  }
+ ]
+}

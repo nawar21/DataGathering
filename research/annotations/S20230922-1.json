@@ -1,0 +1,203 @@
+{
+ "appearance_id": "S20230922-1",
+ "source_id": "YT:I70c0e6mifs",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Friday sermon by Sheikh Raed Salah in Umm al-Fahm (Mawteni48 upload), titled 'The illusions of the Israeli occupation at Al-Aqsa', around the Jewish High Holidays of September 2023. Almost entirely theological: he argues that Al-Aqsa is a 'Quranic fact' preserved by God as the Quran is preserved, so red heifers, sieges, daily incursions and shofar-blowing will come to nothing, and calls worshippers to hold Al-Aqsa in their hearts as they hold the Quran. Only the first sermon (about 13.5 minutes) is recorded; it ends at the call to supplication.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 0.98,
+   "end": 187.1,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    0,
+    34
+   ],
+   "raw_text": "الحمد لله رب العالمين والصلاة والسلام على سيد المرسلين سيدنا محمد بن عبد الله صلى الله عليه وسلم أشهد أن لا إله إلا الله وأشهد أن محمدًا عبده ورسوله أما بعد فخطبتي ستكون بعنوان أوهام الاحتلال الإسرائيلي في المسجد الأقصى حول هذا العنوان أبدأ بقول الله تعالى وَاتْلُوا مَا أُوحِيَ إِلَيْكَ مِنْ كِتَابِ رَبِّكَ لَا مُبَدِّلَ لِكَلِمَاتِهِ وَلَنْ تَجِدَ مِنْ دُونِهِ مُلْتَحَدًا وَاتْلُوا أي إلزم كراءة القرآن الذي أوحي إليك والزم العمل به هذه العلاقة المطلوبة بين كل مسلم وبين القرآن الكريم أو بين كل مسلم وبين كل آية من القرآن الكريم يؤكل ما أقول قول الله تعالى الذين آتيناهم الكتاب يتلونه حق تلاوته حق تلاوته أن نقرأ القرآن الكريم آي آي وأن نسعى أن نعمل بالقرآن الكريم آي آي مثال على ذلك كون الله تعالى سبحان الذي أصرى بعبده ليلا من المسجد الحرام إلى المسجد الأقصى الذي باركنا حوله لنريه من آياتنا إنه هو السميع البصير",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 188.03,
+   "end": 491.0,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    35,
+    81
+   ],
+   "raw_text": "بناء على ما قلت نحن مطالبون أن نقرأ هذه الآية وأن نعمل بها ما معنات أن نعمل بها؟ أن نعمل بها؟ أن نظل موقنين أن المسجد الأقصى سيبقى المسجد الأقصى ما دام القرآن في الأرض وتفصيلاً أكثر اسمعوني جيداً في الآية الأولى التي بدأنا بها حديثنا في هذه الآية يقول الله تعالى لا مبدل لكلماته ما معنات لا مبدل لكلماته؟ أي أن الله تعالى قضى بحفظ القرآن إلى يوم الدين الله تعالى قضى بمنع تغيير القرآن أو تحريفه إلى يوم الدين وهذا يتضمن حفظ كل آية في القرآن الكريم بيان وتفسير كل آية في القرآن الكريم ما دام القرآن في الأرض مثال واضح متين عظيم على ذلك مرة أخرى نقول هو قول الله تعالى سبحان الذي أصرى بعبده ليلاً من المسجد الحرام إلى المسجد الأقصى الذي باركنا حوله لنريه من آياتنا إنه هو السميع البصير بناءً على ما قلت هذا يعني أن هذه الآية التي تتحدث عن المسجد الأقصى محفوظة بحفظ الله إلى يوم الدين هذا يعني أن الله العظيم تكفَّل بحفظ تفسيرها وبيانها للناس إلى يوم الدين هذا يعني تلقائياً حفظ المسجد الأقصى وبقاء المسجد الأقصى لأنه هو التفسير المحفوظ بحفظ الله لهذه الآية لأن المسجد الأقصى المبارك هو البيان المحفوظ بحفظ الله لهذه الآية بشكل واضح بشكل مبسط أنا أستنبت وأقول المسجد الأقصى بناء على ما قلت هو حقيقة كرآنية حقيقة كرآنية محفوظة بحفظ الكرآن الكريم ومن هنا عندما أقرأ قول الله تعالى إنا نحن نزلنا الذكرى وإنا له لحافظون من ضمن هذا الحفظ هو حفظ المسجد الأكسى المبارك لأنه حقيقة قرآنية بناء عليه أقوله بلا تردد وبيقين لا ريب فيه ما دام القرآن الكريم حقيقة قرآنية وما دام المسجد الأقصى المبارك حقيقة قرآنية وما دام المسجد الأقصى المبارك محفوظ بحفظ الله كما هو القرآن الكريم محفوظ بحفظ الله ما دام الأمر كذلك أقولها بمؤنان ويقين",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 493.39,
+   "end": 625.05,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    82,
+    102
+   ],
+   "raw_text": "لو جاء الاحتلال الإسرائيلي بمليون بكر حمراء ستموت كل هذه الأبقار وسيبقى المسجد الأقصى هو المسجد الأقصى ولن ينال الاحتلال الإسرائيلي إلا الأوهام لو حاصر الاحتلال الإسرائيلي المسجد الأقصى بالطائرات والدبابات ستزول كل هذه الطائرات والدبابات وسيبقى المسجد الأقصى هو المسجد الأقصى لو وفَّر الإحتلال الإسرائيلي الحماية يومياً لألف اكتحام للمسجد الأقصى المبارك ستنتهي كل هذه الاكتحامات إلى لا شيء إلى وهم إلى خسران وسيبقى المسجد الأكسى المبارك هو المسجد الأكسى لو نفخ الاحتلال الإسرائيلي بألف بوك سينتهي صوت كل هذه الأبواك وسيبقى المسجد الأكسى المبارك هو المسجد الأكسى إنه حقيقة قرآني محفوظة بحفظ الله كما أن القرآن الكريم محفوظ بحب الله هذا يقيننا الذي نرتبط من خلاله مع المسجد الأقصى المبارك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 625.79,
+   "end": 809.34,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    103,
+    124
+   ],
+   "raw_text": "ولذلك أقول لنفسي وأقول لكم أيها الإخوة المصلون أيها الأخوات المصليات لنحفظ المسجد الأقصى بكلوبنا كما نحفظ الكرآن الكريم لنتواصل مع المسجد الأقصى صباح مساء كما نتواصل مع الكرآن الكريم لنزين صدورنا بالمسجد الأقصى كما نزينها بالكرآن الكريم هذا هو الانسجام المطلوب بيننا وبين المسجد الأقصى كجزء لا بد منه من انسجامنا الواجب المطلوب الإيماني العقائدي الديني مع القرآن الكريم هي قضية يجب أن تكون واضحة لنا بهذا الموضوح الذي اجتهدته أن أبينه بإذن الله رب العالمين جل جلاله حتى نلقى الله على هذه العقيدة على هذا الموقف على هذا الرباط مع المسجد الأقصى المبارك أسأل الله سبحانه وتعالى أن نعيه هذه الكلمات وأن نحفظ هذه المعاني وأن نظل على العهد مع المسجد الأقصى المبارك نقتفي أثار رسول الله صلى الله عليه وسلم يوم أن بارك بجبهته الشريفة طراب المسجد الأقصى ويوم أن داست أقدامه الطاهرة على ثرى المسجد الأقصى ويوم أن صلى بكل الأنبياء إيماناً في المسجد الأقصى المبارك نحن خلف هذه الصلاة العظيمة التي قام بها رسول الله صلى الله عليه وسلم في المسجد الأقصى المبارك حتى نلقى الله سبحانه وتعالى ادعو الله وأنتم موقنون بالإجابة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 1,
+   "evidence": "أن نقرأ القرآن الكريم آي آي وأن نسعى أن نعمل بالقرآن الكريم آي آي",
+   "issue": "religion-dawa",
+   "position": "Every Muslim must recite the Quran verse by verse and strive to act on each verse; the Night Journey verse (17:1) is given as the example.",
+   "stance": "unqualified",
+   "reason": "Quran 18:27 and 2:121 ('they recite it as it should be recited').",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 2,
+   "evidence": "أن نظل موقنين أن المسجد الأقصى سيبقى المسجد الأقصى ما دام القرآن في الأرض",
+   "issue": "aqsa",
+   "position": "Acting on the Night Journey verse means remaining certain that Al-Aqsa will remain Al-Aqsa as long as the Quran exists on earth.",
+   "stance": "unqualified",
+   "reason": "Quran 17:1 names Al-Aqsa; Muslims are required to act on every verse.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 2,
+   "evidence": "هذا يعني تلقائياً حفظ المسجد الأقصى وبقاء المسجد الأقصى",
+   "issue": "aqsa",
+   "position": "God's guarantee to preserve the Quran and its meaning automatically entails preserving Al-Aqsa, which is the 'preserved explanation' of verse 17:1.",
+   "stance": "unqualified",
+   "reason": "Quran 18:27 ('none can change His words') and 15:9 ('We will preserve it').",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 2,
+   "evidence": "بشكل مبسط أنا أستنبت وأقول المسجد الأقصى بناء على ما قلت هو حقيقة كرآنية",
+   "issue": "aqsa",
+   "position": "Al-Aqsa is a 'Quranic fact', preserved as the Quran is preserved; he states it 'without hesitation and with certainty'.",
+   "stance": "unqualified",
+   "reason": "Presented explicitly as his own inference («أستنبت», I deduce) from the preservation verses.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "ASR 'أستنبت' = أستنبط (I infer); marks the reasoning as his own ijtihad, not a hedge."
+  },
+  {
+   "turn": 3,
+   "evidence": "لو جاء الاحتلال الإسرائيلي بمليون بكر حمراء ستموت كل هذه الأبقار وسيبقى المسجد الأقصى هو المسجد الأقصى",
+   "issue": "aqsa",
+   "position": "Even if the occupation brought a million red heifers, they would all die and Al-Aqsa would remain Al-Aqsa.",
+   "stance": "unqualified",
+   "reason": "Al-Aqsa is a Quranic fact preserved by God.",
+   "condition_or_uncertainty": "«لو» (concessive: even if)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "وسيبقى المسجد الأقصى هو المسجد الأقصى ولن ينال الاحتلال الإسرائيلي إلا الأوهام",
+   "issue": "aqsa",
+   "position": "The Israeli occupation will gain nothing at Al-Aqsa but illusions.",
+   "stance": "unqualified",
+   "reason": "Divine preservation of Al-Aqsa.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "لو حاصر الاحتلال الإسرائيلي المسجد الأقصى بالطائرات والدبابات ستزول كل هذه الطائرات والدبابات",
+   "issue": "eschatology",
+   "position": "Even if Israel besieged Al-Aqsa with planes and tanks, that military power would vanish while Al-Aqsa remains.",
+   "stance": "unqualified",
+   "reason": "Divine preservation of Al-Aqsa.",
+   "condition_or_uncertainty": "«لو» (concessive: even if)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded aqsa."
+  },
+  {
+   "turn": 3,
+   "evidence": "لو وفَّر الإحتلال الإسرائيلي الحماية يومياً لألف اكتحام للمسجد الأقصى المبارك ستنتهي كل هذه الاكتحامات إلى لا شيء",
+   "issue": "aqsa",
+   "position": "Even a thousand daily police-protected incursions into Al-Aqsa would end in nothing, illusion and loss.",
+   "stance": "unqualified",
+   "reason": "Divine preservation of Al-Aqsa.",
+   "condition_or_uncertainty": "«لو» (concessive: even if)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "نفخ الاحتلال الإسرائيلي بألف بوك سينتهي صوت كل هذه الأبواك",
+   "issue": "aqsa",
+   "position": "Even if a thousand shofars were blown (at Al-Aqsa), their sound would fade and Al-Aqsa would remain.",
+   "stance": "unqualified",
+   "reason": "Divine preservation of Al-Aqsa.",
+   "condition_or_uncertainty": "«لو» (concessive: even if)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 4,
+   "evidence": "لنحفظ المسجد الأقصى بكلوبنا كما نحفظ الكرآن الكريم لنتواصل مع المسجد الأقصى صباح مساء كما نتواصل مع الكرآن الكريم",
+   "issue": "religion-dawa",
+   "position": "Worshippers should keep Al-Aqsa in their hearts and stay connected to it morning and evening as they do with the Quran; this attachment is part of required faith and creed.",
+   "stance": "unqualified",
+   "reason": "Harmony with Al-Aqsa is an inseparable part of the obligatory religious harmony with the Quran.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "No call to physical travel or mobilisation to Al-Aqsa in this sermon (contrast with 2015)."
+  },
+  {
+   "turn": 4,
+   "evidence": "حتى نلقى الله على هذه العقيدة على هذا الموقف على هذا الرباط مع المسجد الأقصى المبارك",
+   "issue": "aqsa",
+   "position": "Commits to remain on this creed, position and 'ribat' with Al-Aqsa until death, following the Prophet's prayer there.",
+   "stance": "unqualified",
+   "reason": "The Prophet's Night Journey and his leading the prophets in prayer at Al-Aqsa.",
+   "condition_or_uncertainty": "«بإذن الله رب العالمين» (formulaic); «الذي اجتهدته أن أبينه» (which I strove to explain)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  }
+ ]
+}

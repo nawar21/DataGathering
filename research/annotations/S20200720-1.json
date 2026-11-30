@@ -1,0 +1,567 @@
+{
+ "appearance_id": "S20200720-1",
+ "source_id": "YT:gWIwbWMsAHQ",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Husna FM (Jordan) radio interview with Sheikh Raed Salah, recorded shortly before he began serving a 28-month sentence in the 'constants file' on 16 Aug 2020; a single host asks the questions. Main subjects: the sentence as criminalisation of ribat and the Quran, the Deal of the Century/annexation, personal persecution since 1981, Jordanian custodianship of al-Aqsa and rival Arab roles, normalisation, and a message to Jordan and the Arab/Muslim world.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 1.23,
+   "end": 61.81,
+   "speaker": "host",
+   "speaker_evidence": "introduction (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": "",
+   "segs": [
+    0,
+    5
+   ],
+   "raw_text": "المقابلة الكاملة لم ينفك يوما عن ملاحقته واستهدافه الأمر الذي يثير التساؤل عن الأسباب الحقيقية التي تقلق سلطات الاحتلال من الشيخ رائد صلاح القيادي الفلسطيني الذي انشغل بملف القدس المحتلة والمسجد الأقصى المبارك لعقود قضت محكمة الاحتلال تحكم عليه بالسجن الفعلي 28 شهراً في قضية عرفت بملف الثوابت على أن يبدأ تنفيذ الحكم اعتباراً من السادس عشر من آب المقبل نلتقي اليوم في المقابلة الكاملة مع رئيس الحركة الإسلامية في الداخل الفلسطيني المحتل الشيخ رائد صلاح مرحباً بكم شيخ رائد دعنا نبدأ بسؤالنا عن وصفكم لقرار الحكم بالسجن الصادر بحقكم في ملف الثوابت كان",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 68.66,
+   "end": 103.21,
+   "speaker": "raed-salah",
+   "speaker_evidence": "handoff (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": 1,
+   "segs": [
+    6,
+    8
+   ],
+   "raw_text": "تجريما لآيات من القرآن الكريم ولأحاديث نبوية شريفة وكانت تجريما للفلكلور الشعبي الذي تربينا عليه مثل أي شعب له حق أن يتمتع بذلك ولذلك إذا أردنا أن ننظر إلى هذا الملف وإلى حكمه هو أبعد ما يكون عن الحكم على شخص هو حكم على أمة إسلامية وعالم عربي وشعب فلسطيني",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 103.21,
+   "end": 125.96,
+   "speaker": "host",
+   "speaker_evidence": "question-form (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": "",
+   "segs": [
+    9,
+    10
+   ],
+   "raw_text": "يلتقون في دائرة هذه الثوابت الإسلامية العربية الفلسطينية هو حكم وصفته بأنه حكم على الأمة الإسلامية والعالم العربي والشعب الفلسطيني هل لسجنكم إذن تداعيات على ثوابت الجامعة للشعب الفلسطيني على العمل الوطني داخل الخط الأخضر؟ هكذا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 127.59,
+   "end": 244.27,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": 3,
+   "segs": [
+    11,
+    22
+   ],
+   "raw_text": "إسرائيلية هذا الملف أن تجرم على سبيل المثال مبدأ عبادة الرباط في المسجد الأقصى المبارك وكما تعلم حضرتك هي حق ليس حق شخصي قابل للتجارة أو للتنازل هي ثابت من ثوابتنا نجد في قول الله تعالى وصابر ورابط هي آية من القرآن الكريم تدعونا إلى الرباط نجد في قول رسول الله عليه الصلاة والسلام في ختام حديث مبارك وكفرت الخطى إلى المساجد ألا فذلكم الرباط ألا فذلكم الرباط ألا فذلكم الرباط لذلك نحن عندما نتمسك في عبادة الرباط في المسجد الأقصى نتمسك في قرآننا وفي سنة رسول الله عليه الصلاة والسلام والاحتلال إن ظن يوما أنه سينجح بمحاربة القرآن أو السن النبوي فهذا تفكير صبياني هزلي لن يعود عليه إلا بالحصرة والخيب والفشل بإذن الله رب العالمين لذلك ليكن قرار إدانة هذه الثوابت مرة بعد مرة بل ملايين المرات ستبقى كل جماهيرنا ترفع صوتها بلا تردد نحن مع ثوابتنا مهما كان الأذى مهما كانت التضحيات وهذا ما نجسد بالشعار الذي بات عالميا الذي بدأنا نقول فيه بالروح بالدم نفديك يا أقصى أي معنى هذا الشعار أن المسجد الأقصى المقبارك أحب علينا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 244.27,
+   "end": 265.32,
+   "speaker": "host",
+   "speaker_evidence": "question-form (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": "",
+   "segs": [
+    23,
+    24
+   ],
+   "raw_text": "من أرواحنا ودمائنا ولكن هل هناك علاقة بين قرار سجنكم وما تتعرض له القضية الفلسطينية اليوم والقدس وتحديدا المسجد الأقصى من مخاطر ونحن نعلم بأن القضية الفلسطينية اليوم تمر في منعطف خطير هذه",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 266.86,
+   "end": 362.26,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 5,
+   "segs": [
+    25,
+    35
+   ],
+   "raw_text": "هو كلام جوهري ويجب أن نقف عنده بشكل متأني نعم الاحتلال الإسرائيلي طمع من وراء تجريم عبادة الرباط في المسجد الأقصى المبارك طمع من وراء ذلك تفريغ المسجد الأقصى المبارك وتخويف الأهل وإبعادهم عن المسجد الأقصى المبارك ولكن ماذا كانت النتيجة زاد عدد الحافلات التي تشد الرحال يومياً في المسجد الأقصى المبارك من يؤدون عبادة الرباط في المسجد الأقصى المبارك من الإخوة المرابطين ومن الإخوة المرابطات من كل شعبنا الفلسطيني الذين يلتقون في عبادة الرباط في المسجد الأقصى المبارك ارتفع منسوب الصبر والاستعداد للثبات عند أهلنا أمام عدوانية الاحتلال الإسرائيلي في المسجد الأقصى وخارج المسجد الأقصى وفي الكدس المبارك وخارج الكدس المبارك هذا الأذى لم ولن يكثر إرادة وضمير شعبنا الفلسطيني وشعور بواجب الصبر والصمود للانتصار لكل ثوابتنا لأنه يدرك أنه ينوب عن كل الأمة الإسلامية والعالم العربي وهذه أماني في عنقه لن يتخلى عنها",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 363.98,
+   "end": 384.36,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    36,
+    37
+   ],
+   "raw_text": "من المؤكد أن ما حدث لك وما يحدث سينعكس على نضال الشعب الفلسطيني بطريقة ما حكومة الاحتلال اليوم تتعمد اعتقال الشيخ رائد صلاح في وقت تتعالى فيه بعض الأصوات الإقليمية المروجة لصفقة القرن وما تسمى أيضا بخطة الضم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 396.56,
+   "end": 530.97,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (opening words of answer garbled; ~20 s gap in ASR before seg 38)",
+   "question_ref": 7,
+   "segs": [
+    38,
+    51
+   ],
+   "raw_text": "أنه إذا قام بقال الشيخ رئيسه وإلى جانب ذلك إذا واصل اعتقال العشرات من الرجال والنساء ممن يؤدون عبادة الرباط في المسجد الأقصى المبارك وإذا واصل سياسة هدم بيوت ومصابرة أراضي وإذا واصل سياسة الحاق الأذى في الأهل المقدسيين في ثباتهم في بيوتهم وفي أرضهم وفي كل حارات القدس المباركة وإذا واصل سياسة الاعتقالات يوميا في الضف الغربي وسياسة حصار غزة هو يظن أنه قد يهيئ الأجواء للتمهيد لفرض صفقة القرن أو لفرض صفقة الضم والترحيل ولكن مرة أخرى أقول هو واهم لسبب بسيط جدا لأنه قد يؤذي من أجساد وارد قد يحاصر من حرياتنا بلغة السجون وارد قد يفرض علينا لحظات جوع بلغة الحصار وارد ولكن هناك شيء لا يمكن أن يؤذيه هو ضمير ضمير شعب حي لن يموت ما دام هذا الضمير الحي لن يموت قطةه لن تموت مواقفه لن تموت مواجهته لصفقة القرن وطم وما إلى ذلك من مصر يقف في وجهها بإذن الله رب العالمين ولذلك أقول جملي أخيرا الاحتلال الإسرائيلي هو احتلال ولا يوجد في كل الدنيا احتلال ذو وجه جميل كل احتلال هو وجه قبيح وسلوك شرير لذلك سلفا نحن ندرك أن ما دام هناك احتلال فهناك أداء هناك ممارسات شريري قبيحة تتصاعد يوم بعد يوم وكما قالها سيدنا عبدالقادر الجيلاني",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 531.07,
+   "end": 554.6,
+   "speaker": "host",
+   "speaker_evidence": "question-form (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": "",
+   "segs": [
+    52,
+    53
+   ],
+   "raw_text": "الشجاعة صبر ساعة وهذا هو المطلوب ولكن شيخ رائد ألم تتعب لسنوات وأنت ملاحق من قبل الاحتلال منذ العام 1981 في العام 2000 تعرضتم لمحاولة اغتيال حبس وإقامة جبرية ومحاولات لكتم صوتكم كيف تتعايش مع كل هذا القمع؟ يا أخي",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 561.77,
+   "end": 666.84,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 9,
+   "segs": [
+    54,
+    62
+   ],
+   "raw_text": "تتعلق بشخصي أنا فقط تتعلق بحدود الدنيا التي تحيط به هذه الحدود الضيقة فقط لا تنازلت عن هذا الموضوع نهائيا منذ سنوات طويلة ولكن أنا أعلم أن دوري هو دور الانتصار لثوابتنا والثوابت هي ثوابت يعني هناك واجب ذات الانتصار للثوابت مهما كانت الظروف بالعكس تماما نحن نقول لا قيمة للثوابت إذا لم يكن هناك ثمن حتى نحافظ عليها لا قيمة لها إذا لم يكن هناك ثمن لنقدم لها تضحيات ونصبر على هذه التضحيات ولذلك مرة أخرى أقول الوصف الذي تفضلت به هو وصف دقيق ولكن أنا لست الوحيد الذي يعاني من هذا الوصف بل هناك كوافل إما هم شهداء وإما من الأسرة وإما من المبعدين وإما من المطاردين وإما من ساكني الخيام في أرض الشتات ملايين تعيش هذا الظرف ما ذنبهم؟ ما الجريمة التي ارتكبوها؟ هم أصحاب حق في أرضهم في بيوتهم؟ بمقدساتهم في القدس في المسجد الأقصى المبارك جاهروا بحقهم أصروا على حقهم انتصروا لحقهم لا استعداد لديهم أن يتنازلوا عن كل ذلك وأنا واحد منهم أنا خلفهم ولذلك سنبقى على هذا الموقف بحب بصبر بتفاؤل حتى نلقى الله تعالى دعنا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 11,
+   "start": 666.84,
+   "end": 690.56,
+   "speaker": "host",
+   "speaker_evidence": "question-form (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": "",
+   "segs": [
+    63,
+    64
+   ],
+   "raw_text": "نتوقف عندها ملف مهم جدا يتعلق بالقدس والمسجد الأقصى المبارك هل تعتقد بأن سلطات الاحتلال نجحت اليوم بتحييد دور الأوقاف أو الوصاية الأردنية على المسجد وكان لك تصريحات صحفية أن هناك محاولات من قبل الاحتلال من أجل بتر الوصاية الأردنية عن المسجد الأقصى المبارك كل عاقص",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 12,
+   "start": 702.4,
+   "end": 856.55,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": 11,
+   "segs": [
+    65,
+    78
+   ],
+   "raw_text": "المبارك في مرحلة جديدة يعني ما قبل سنوات كان الاحتلال الإسرائيلي يدن من ويدعي أن هناك هيئة أوقاف ويأخذ بعين الاعتبار هيئة الأوقاف ويأخذ بعين الاعتبار السيادة الأردنية وسيادة وزارة الأوقاف الأردنية في المسجد الأقصى كان هكذا يدن للاحتلال الإسرائيلي ولكن اليوم يا أخي الكريم إذا لاحظنا سلوكيات الاحتلال الإسرائيلي وكأنه بات يتعمل في مرحلة أخرى في مرحلة حقيقة بات يتجاهل وجود أي سيادة أخرى غير سيادته التي هي باطلة أصلا وعلى فكرة أود أن أقول لك سرا أنا عندما كنت سجينا ما بين عام 2016 و2017 قبل أن أخرج من السجن بأيام معدودة تاكوني بسيارة الترشيلات إلى مقر أمني عسكري إسرائيلي يسمى سالم وهناك جرى نقاش طويل أحقيق طويل ما بيني وبين أضرع مخابراتي فقلت لهم الأقصى في خطر ووجودكم يجعل الأقصى في خطر ماذا قالوا لي؟ قالوا لي اعلم أن ما يسمى بينكسين الوضع القائم أو تكفوه يتغير قلت لهم هذا تغير في عقولكم أما المسجد الأقصى فهو ثابت لا يتغير ما الذي أريد أن أقول؟ هم هكذا عقليتهم يظنون أنهم دخلوا إلى مرحلة جديدة؟ هكذا يظنون طبعا ويدعون ويتصرفون كأن لهم الحق الوحيد والقرار الوحيد والسياد الوحيد في المسجد الأقصى المبارك ولذلك لاحظ يا أخي الكريم ومن الآن بمكيدة شريرة يحاولون محاولة تجاهل هذه السيادة الأردنية طبعا الرد الواضح والوحيد المطلوب من كل الأمة الإسلامية والعالم العربي أن تنتصر للمسجد الأقصى المبارك وأن تدعم ديمومة وقوة تأثير السيادة الأردنية في المسجد الأقصى لأنها باتت العنوان الذي يتحدث باسم الأمة الإسلامية والعالم العربي في حقنا الأبدي في المسجد الأقصى المبارك شيخ رائد هناك من يبدي تخوفه من أن يكون هناك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 13,
+   "start": 856.55,
+   "end": 869.43,
+   "speaker": "host",
+   "speaker_evidence": "question-form (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": "",
+   "segs": [
+    79,
+    80
+   ],
+   "raw_text": "دور عربي لأطراف معينة في إدارة شؤون المسجد الأقصى المبارك ولكن ألا تعتقد أنه يحق للعرب أن يكون لهم دور في المسجد الأقصى المبارك هكذا يتساءلون دعني",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 14,
+   "start": 870.81,
+   "end": 874.15,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 13,
+   "segs": [
+    81,
+    81
+   ],
+   "raw_text": "أقف بتمهل وبكلمات هادئة اسمح لي",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 15,
+   "start": 874.82,
+   "end": 878.17,
+   "speaker": "overlap",
+   "speaker_evidence": "host says 'تفضل' then guest resumes",
+   "question_ref": "",
+   "segs": [
+    82,
+    82
+   ],
+   "raw_text": "تفضل إذا كان هناك المقصود",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 16,
+   "start": 878.81,
+   "end": 1021.86,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (end of answer looks cut/edited, segs 96-97)",
+   "question_ref": 13,
+   "segs": [
+    83,
+    97
+   ],
+   "raw_text": "بالدور النابع من السيادة الدينية على المسجد الأقصى المبارك هذه السيادة الدينية هي سيادة لكل مسلم في كل العالم بدون استثناء وكلنا فيها سواء كأسنان المشت لا يوجد هناك من له سيادة دينية على المسجد الأقصى أكثر من الآخر ما بين الملياري مسلم في العالم الآن ولكن وهنا ولكن مهم جدا ولكن إذا تحدثنا عن المفهوم المقصود وهو السيادي السياسي ذات الدور الإداري والقرار الذي يتابع هموم وقضايا المسجد الأقصى المبارك اليومي يجب أن نكون صادقين مع أنفسنا وصادقين مع المسجد الأقصى المبارك يجب أن نقول بشكل واضح هناك الآن سيادي ذات بعد سياسي إداري متابع يوميا هي هيئة الأوقاف الإسلامية في المسجد الأقصى المبارك من خلال وزارة الأوقاف الأردنية ووزارة الأوقاف الأردنية تستمد هذا الدور من خلال السيادة الأردنية هذا الأمر الواضح الذي يجب أن نؤكد عليه بلا تلعتم قد يأتي من يقول أنا صاحب دور أريد أن يكون لي تأثيري في المسجد الأقصى عراسي وعيني ليكن دورك رضيف لهذه السيادة الأردنية من خلالها من خلال وزارة الأوقاف من خلال هيئة الأوقاف الإسلامية في المسجد الأكثر مبارك ليكون دور رديف وليس دور منازع إذا كان دور رديف يعزز من هذه السيادة نقول أهلا وسهلا ميت أهلا وسهلا وكان دور منازع هنا نضع الأمر موضع الشك والتساؤل لصالح من يكون هناك دور مناسع ليس هذا هو الموقف ولا هو الوقت يظهر فيه من ينازع في هذه القضية هذا الوضوح مطلوب الآن لا تلعتم وتنكت المبارك بإذن الله",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 17,
+   "start": 1022.73,
+   "end": 1042.03,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    98,
+    99
+   ],
+   "raw_text": "شيخ رائد هناك نقطة يجب أن لا نغفلها في الحوار معكم هذه النقطة تتعلق بالمزاج العربي اليوم هناك من يرى أن المزاج العربي يميل إلى التطبيع مع الاحتلال إلى أي حد تتفق مع ذلك وهل تعتقد بأن الأجواء فعلا مهيئة مرة أخرى",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 18,
+   "start": 1049.71,
+   "end": 1133.81,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 17,
+   "segs": [
+    100,
+    107
+   ],
+   "raw_text": "هناك مزاج أمة وشعوب فنقول كل الأمة المسلمة وكل العالم العربي ضد التطبيع يرفض أصلا ويرى فيه تنكر لثوابتنا الإسلامية العربية الفلسطينية وهذا ما هو قائم وحي في ضمير الأمة الإسلامية والعالم العربي والشعب الفلسطيني ولذلك أنا أقولها إذا ظهر من يحاول أن يصادم هذا الضمير الإسلامي العربي الفلسطيني فهو يكتب على نفسه الفشل بغض النظر عن اسمه بغض النظر عن منصبه هو يكتب على نفسه الخسران المبين في الدنيا والآخر لذلك أنا أقولها ناصحا رغم ألمي أقولها ناصحا رغم ألمي كم أتمنى على كل مطبع أن لا يتعب نفسه والقرار الأخير والوحيد لثوابتنا ولضمير الأمة ولإرادتها ولتمسكها الحق الأبدي بالانتصار الأبدي",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 19,
+   "start": 1134.7,
+   "end": 1146.08,
+   "speaker": "host",
+   "speaker_evidence": "question-form (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": "",
+   "segs": [
+    108,
+    108
+   ],
+   "raw_text": "إذا ما سألتك عن الشيء الذي يخاف من وقوعه الشيخ رائد صلاح ويريد أن يتنبه له الجميع حتى لا يحدث ماذا تقول في ذلك؟ أنا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 20,
+   "start": 1148.26,
+   "end": 1268.69,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 19,
+   "segs": [
+    109,
+    122
+   ],
+   "raw_text": "خائف من شيء أنا الذي ألاحظه أن الاحتلال الإسرائيلي يحاول أن يفتعل من لا شيء صراع سيادات أكثر من طرف هكذا يحاول أن يفتعل بين طرف سيادة إسلامية مع سيادة عربية أو سيادة عربية مع سيادة عربية كأن هناك صراع بينهم في موضوع المسجد الأقصى المبارك الاحتلال يريد أن يعمك من افتعال هذا الصراع يقول فيما بعد أن الأجواء في المسجد الأقصى باتت محرجة وبات له عذر أن يفرض سيادته الوحيدة بعدم أخذ عين الاعتبار بأي سيادة أخرى أنا هذا الذي أخاف منه والذي يحاول الاحتلال الإسرائيلي أن يمهد له بشتى خطاباته وأساليبه في هذه الأيام والذي يشير إلى هذا الخطر مثلا قرار الاحتلال الإسرائيلي قبل أيام بإغلاق مصلى الرحمة هو يريد من وراء ذلك أن يدعي أنه بات صاحب القرار الوحيد بين كسين طبعا الباطل مما لا شك فيه ولكن هكذا يحاول أن يدعي أنه هو صاحب القرار الوحيد الذي يقرر لا يوجد إلى جانبه أو قبله أو بعده أي قرار آخر هذا خطير جدا لذلك نقول المطلوب من كل من يريد أن ينتصر للمسجد الأقصى المبارك على صعيد إسلامي عربي أن يكون رضيفا للدور الأردني الذي هو من المعروف لثقافي والداني أنه صاحب السيادة في بعدها السياسي الإداري القرار اليومي لرعاية المسجد الأقصى المبارك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 21,
+   "start": 1273.42,
+   "end": 1290.16,
+   "speaker": "host",
+   "speaker_evidence": "question-form (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": "",
+   "segs": [
+    123,
+    124
+   ],
+   "raw_text": "من سيكون لأنه وعد الله تعالى لو قدر لك شيخ رائد صلاح أن توقع رسالة لأهل الأردن خاصة والعالم العربي والإسلامي عامة لكن بلسان القدس والمسجد الأقصى المبارك ترى ماذا ستكون تلك الرسالة من أجل",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 22,
+   "start": 1295.08,
+   "end": 1455.6,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 21,
+   "segs": [
+    125,
+    140
+   ],
+   "raw_text": "رسالة وليست طويلة على فكرة للشيخ محمد فؤاد أبو زيد رحمة الله عليه علماء فلسطين يكون من ضمن كصيدة له أنا ثالث الحرمين لا أبغي سوى أن تستحي من نكبتي يا أمتي هذه الكلمات التي أقولها في البداية مع تأكيد أننا نحب أهلنا في الأردن رجالا ونساء وكبارا وصغارا ونرى فيهم الرديف القريب الملتحم مع قوية فلسطين والقدس والمسجد الأقصى المبارك نحب عالمنا العربي نحب أمتنا الإسلامية ونحن على يقين أنهم لا يكلون حبا في قلوبهم وصدورهم عنا للكدس والمسجد الأقصى المبارك نحن على يقيم أننا لا نملك أكثر منهم ارتباطا بالقدس والمسجد الأقصى المبارك نحن على يقيم أنهم قد يعانون بأسباب أخرى نحن نعاني بسبب المشروع الصهيوني والاحتلال الإسرائيلي هم يعانون بأسباب أخرى قد تكون للأسف من بني جلدتنا تمنعهم دون الضور الذي يطمعون به لنصرة الكدس والمسجد الأقصى المبارك ولكن أنا أبشر الجميع وأقول لهم دوام الحال من المحال التغيير قادم إرادة شعوبنا على صعيدها الإسلامي والعربي ستأخذ مكانتها ستأخذ هذه الإرادة حيز قرار لنصرة الكدس والمسجد الأقصى المباركين بإذن الله رب العالمين ولذلك بكلمة موجزة أقول ناصحا يا أيها المسلمون العرب في كل العالم نحمة واحدة جسد واحد تبقى حي إذا اشتكى منه عضو تداع له سائر الجسد بالصهر والحمة على حركة تغيير الواقع ناء على قول الله تعالى بقوم حتى حرصوا على خطاب التفاؤل الذي يقول فيه الرسول عليه الصلاة والسلام وعلم أن النصر مع السلام وأن الفرج مع الكرب وأن مع العسر يسرى لذلك نصر المسجد الأقصى المبارك قادم بإذن الله تعالى فلا تهنوا ولا تحزنوا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 23,
+   "start": 1455.6,
+   "end": 1498.5,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (closing, thanks guest) (ASR segments straddle speaker changes; boundary approximate)",
+   "question_ref": "",
+   "segs": [
+    141,
+    145
+   ],
+   "raw_text": "وإلى الأمام إن شاء الله تعالى من المؤكد بأن الشمس لا يغطيها الغربال أنتم قضية الحق وكلمة الحق ولا بد للحق أن ينتصر ختام محمل بالدعاء للشيخ رائد صلاح رئيس الحركة الإسلامية في الداخل الفلسطيني المحتل مع أجمل آيات الشكر وأيضا الصبر والنصر بإذن الله تعالى نقدمها لكم شكرا جزيلا لضيفنا الجليل الشيخ رائد صلاح رئيس الحركة الإسلامية في الداخل الفلسطيني المحتل بارك الله وأنتم مستمعين نشكر لكم طيبة وحسن المتابعة موعدنا القدس إن شاء الله",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 2,
+   "evidence": "تجريما لآيات من القرآن الكريم ولأحاديث نبوية شريفة وكانت تجريما للفلكلور",
+   "issue": "ban-persecution",
+   "position": "The 'constants file' conviction (28 months) criminalises Quranic verses, prophetic hadith and Palestinian folklore.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 2,
+   "evidence": "هو أبعد ما يكون عن الحكم على شخص هو حكم على أمة إسلامية وعالم عربي وشعب فلسطيني",
+   "issue": "ban-persecution",
+   "position": "The sentence is not a verdict on him personally but on the Muslim umma, the Arab world and the Palestinian people who share these constants.",
+   "stance": "unqualified",
+   "reason": "The convicted content consists of shared Islamic-Arab-Palestinian 'constants'.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 4,
+   "evidence": "هي حق ليس حق شخصي قابل للتجارة أو للتنازل",
+   "issue": "aqsa",
+   "position": "The worship of ribat (presence/vigil) at al-Aqsa, which the case criminalises, is a fixed right and duty, not a personal right that can be traded or conceded.",
+   "stance": "unqualified",
+   "reason": "Quran ('وصابروا ورابطوا') and the hadith 'فذلكم الرباط' make ribat a religious constant.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 4,
+   "evidence": "والاحتلال إن ظن يوما أنه سينجح بمحاربة القرآن أو السن النبوي فهذا تفكير صبياني هزلي",
+   "issue": "ban-persecution",
+   "position": "If the occupation thinks it can fight the Quran and Sunna through such cases, it is childish thinking that will end in failure.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "بإذن الله رب العالمين",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 4,
+   "evidence": "ستبقى كل جماهيرنا ترفع صوتها بلا تردد نحن مع ثوابتنا مهما كان الأذى مهما كانت التضحيات",
+   "issue": "ban-persecution",
+   "position": "Even if the constants are condemned 'millions of times', the public will keep upholding them whatever the harm or sacrifice (slogan 'بالروح بالدم نفديك يا أقصى').",
+   "stance": "unqualified",
+   "reason": "Al-Aqsa is dearer than their souls and blood.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 6,
+   "evidence": "طمع من وراء ذلك تفريغ المسجد الأقصى المبارك وتخويف الأهل وإبعادهم عن المسجد الأقصى المبارك",
+   "issue": "aqsa",
+   "position": "Israel criminalised ribat in order to empty al-Aqsa and frighten people away from it.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 6,
+   "evidence": "النتيجة زاد عدد الحافلات التي تشد الرحال يومياً في المسجد الأقصى المبارك",
+   "issue": "aqsa",
+   "position": "The criminalisation backfired: more buses travel to al-Aqsa daily and steadfastness rose.",
+   "stance": "unqualified",
+   "reason": "Palestinians feel they act on behalf of the whole umma and the Arab world, a trust they will not abandon.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 8,
+   "evidence": "هو يظن أنه قد يهيئ الأجواء للتمهيد لفرض صفقة القرن أو لفرض صفقة الضم والترحيل ولكن مرة أخرى أقول هو واهم",
+   "issue": "other",
+   "position": "Deal of the Century / annexation: Israel believes jailing him, arresting murabitun, demolitions and the Gaza siege can pave the way for the deal and annexation, but it is deluded.",
+   "stance": "unqualified",
+   "reason": "It can harm bodies, restrict freedom and impose hunger, but cannot kill the living conscience of the people.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 8,
+   "evidence": "لا يوجد في كل الدنيا احتلال ذو وجه جميل كل احتلال هو وجه قبيح وسلوك شرير",
+   "issue": "other",
+   "position": "There is no occupation with a beautiful face anywhere; escalating harmful practices are expected as long as occupation lasts.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no"
+  },
+  {
+   "turn": 10,
+   "evidence": "نحن نقول لا قيمة للثوابت إذا لم يكن هناك ثمن حتى نحافظ عليها",
+   "issue": "ban-persecution",
+   "position": "Asked whether decades of pursuit (since 1981, assassination attempt 2000, prison, house arrest) tired him: constants have no value unless one pays a price and endures sacrifices for them.",
+   "stance": "unqualified",
+   "reason": "Personal concerns were set aside long ago; his role is to stand up for the constants; millions of martyrs, prisoners, exiles and refugees suffer the same.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 12,
+   "evidence": "قالوا لي اعلم أن ما يسمى بينكسين الوضع القائم أو تكفوه يتغير",
+   "issue": "aqsa",
+   "position": "Israeli intelligence interrogators told him (in 2017, days before release) that the so-called status quo at al-Aqsa is changing.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Israeli intelligence officers (as recounted by the speaker)",
+   "prompted": "no",
+   "alt_reading": "ASR garbled ('بينكسين... أو تكفوه'), likely 'بين قوسين الوضع القائم قد تغيّر'."
+  },
+  {
+   "turn": 12,
+   "evidence": "بات يتجاهل وجود أي سيادة أخرى غير سيادته التي هي باطلة أصلا",
+   "issue": "aqsa",
+   "position": "Israel has moved to a new stage at al-Aqsa: whereas it once acknowledged the Waqf and Jordanian custodianship, it now ignores any sovereignty but its own.",
+   "stance": "unqualified",
+   "reason": "Its behaviour and the statements of interrogators.",
+   "condition_or_uncertainty": "وكأنه",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 12,
+   "evidence": "أن تنتصر للمسجد الأقصى المبارك وأن تدعم ديمومة وقوة تأثير السيادة الأردنية في المسجد الأقصى",
+   "issue": "aqsa",
+   "position": "The Muslim umma and Arab world must support the continuity and strength of Jordanian custodianship over al-Aqsa.",
+   "stance": "unqualified",
+   "reason": "Jordan has become the address speaking for the umma about its eternal right in al-Aqsa.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "Could also be coded arab-regimes (role of Jordan vs other Arab states)."
+  },
+  {
+   "turn": 16,
+   "evidence": "إذا كان دور رديف يعزز من هذه السيادة نقول أهلا وسهلا",
+   "issue": "arab-regimes",
+   "position": "Other Arab parties seeking a role at al-Aqsa are welcome only as a supporting role to Jordanian custodianship (via the Waqf), not as a rival; a rival role raises suspicion.",
+   "stance": "conditional",
+   "reason": "Religious sovereignty belongs equally to every Muslim, but political-administrative day-to-day authority rests with the Waqf through Jordan; 'now is not the time' for contestation.",
+   "condition_or_uncertainty": "إذا كان دور رديف ... وكان دور منازع هنا نضع الأمر موضع الشك",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 18,
+   "evidence": "كل الأمة المسلمة وكل العالم العربي ضد التطبيع يرفض أصلا",
+   "issue": "arab-regimes",
+   "position": "Normalisation: the umma and Arab peoples reject normalisation, which betrays Islamic-Arab-Palestinian constants.",
+   "stance": "unqualified",
+   "reason": "This rejection is alive in the conscience of the umma.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 18,
+   "evidence": "كم أتمنى على كل مطبع أن لا يتعب نفسه",
+   "issue": "arab-regimes",
+   "position": "Anyone who normalises, whatever his name or office, condemns himself to failure in this world and the next; he 'advises' normalisers not to bother.",
+   "stance": "unqualified",
+   "reason": "Normalisation collides with the conscience of the umma, which has the final word.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 20,
+   "evidence": "أن الاحتلال الإسرائيلي يحاول أن يفتعل من لا شيء صراع سيادات",
+   "issue": "aqsa",
+   "position": "His fear: Israel is manufacturing a 'conflict of sovereignties' among Islamic/Arab parties over al-Aqsa so as to claim sole authority.",
+   "stance": "unqualified",
+   "reason": "Example: the recent Israeli order closing the Bab al-Rahma prayer hall.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 22,
+   "evidence": "هم يعانون بأسباب أخرى قد تكون للأسف من بني جلدتنا",
+   "issue": "arab-regimes",
+   "position": "Arab and Muslim peoples are prevented from supporting Jerusalem by obstacles that may come 'from our own kin' (i.e. their own rulers), but change is coming.",
+   "stance": "uncertain",
+   "reason": "'دوام الحال من المحال'; the will of the peoples will take its place.",
+   "condition_or_uncertainty": "قد تكون",
+   "whose_view": "speaker",
+   "prompted": "no"
+  },
+  {
+   "turn": 22,
+   "evidence": "لذلك نصر المسجد الأقصى المبارك قادم بإذن الله تعالى فلا تهنوا ولا تحزنوا",
+   "issue": "eschatology",
+   "position": "Victory for al-Aqsa is coming; Muslims and Arabs should not despair.",
+   "stance": "unqualified",
+   "reason": "Hadith on victory coming with patience and relief with distress; Quran 'إن مع العسر يسرا'.",
+   "condition_or_uncertainty": "بإذن الله تعالى",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  }
+ ]
+}

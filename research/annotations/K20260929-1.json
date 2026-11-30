@@ -1,0 +1,423 @@
+{
+ "appearance_id": "K20260929-1",
+ "source_id": "YT:y6sk3nRZKZY",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Mawteni48 special interview with Sheikh Kamal Khatib (29 Sep 2026) on the 26th anniversary of the October 2000 events; only his voice is captured by the ASR, and the host's questions are inaudible or edited out, so turns are split at timestamp gaps where questions presumably came. Subjects: October 2000 as a turning point and the start of an alleged state policy of spreading crime, Oslo and the Al-Aqsa negotiations, the 1999 vote for Barak, Israeli left and right, the Southern Branch/Ra'am and Mansour Abbas, rights versus 'barter', the Follow-Up Committee, the self-reliant society, prisoners, and an extended case for boycotting the coming Knesset elections addressed to young people.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 0.0,
+   "end": 7.14,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (opening teaser excerpt of his own words, repeated at segs 16-17; the segment ends with the first word of the interview answer)",
+   "question_ref": "",
+   "segs": [
+    0,
+    0
+   ],
+   "raw_text": "لماذا نقتلهم فيكونوا شهداء؟ فليقتلوا بعضهم بعضاً وليكونوا مجرد أرقام رحم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 27.04,
+   "end": 226.66,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (title names him; host's first question on the October 2000 uprising is inaudible but confirmed by him at seg 148)",
+   "question_ref": "",
+   "segs": [
+    1,
+    19
+   ],
+   "raw_text": "الله الشهداء هبة القدس والأقصى عام 2000 ورحم الله شهداء شعبنا الفلسطيني وأمتنا العربية والإسلامية دائماً وأبداً نعم محمد خمايس هو شهيد بن كفركنة الذي ارتقى في أحداث هبة القدس والأقصى في العام 2000 معه ارتقى طبعا 12 جهيدا آخرين من أبناء شعبنا الفلسطيني من جنوبا وحتى سخنين وعراب شمالا لا شك أن الحدث إياه كان يمثل نقلة نوعية في علاقة المؤسسة مع أبناء الداخل الفلسطيني قيمة كبيرة لكن سبق وارتقى شهداء في يوم الأرض مثلا وارتقى ستة شهداء وعلى مدار السنوات كان يتم قتل أبناء من شعبنا تحديدا يوم 18 من العام 1990 كذلك قتل شاب فلسطيني في ساحات المسجد الأقصى المبارك الشهيد عدنان خلف لكن الذي حصل في العام 2000 كان يمثل نقلة نوعية بطبيعة ارتباط الفسائل الفلسطينية بمعنى أن الشهداء لم يرتقوا فقط من أبناء الداخل وإنما كانوا امتداد لشهداء سقطوا في القدس خلال الأحداث التي جرت يوم 28 أيلول وامتد لهيب الانتفاضة إلى كل الوطن الفلسطيني من غزة جنوبا إلى الضفة الغربية والقدس وأن يدخل الداخل الفلسطيني على خط الالتحام مع المسجد الأقصى المبارك هذا كان يمثل النقلة النوعية وهنا مهم جدا والتي بسببها بدأ مشروع نشر الجريمة في الداخل الفلسطيني يومها أنا قلت مرارا مؤسسة أضل وأكد على قناعتي بأن المؤسسة الإسرائيلية تبنت سياسة لم تعلن عنها لم تقل أننا اجتمعنا في يوم كذا وكذا وكان من قراراتنا إشاعة الجريم والعنف الداخل الفلسطيني لكن لسان الحال يؤكد على أن هذه سياسة بمعنى لماذا نقتلهم فيكونوا شهداء وبالتالي يصبحوا قدوات ونماذج للشباب فكان العكس فليقتلوا بعضهم بعضا وليكونوا مجرد أرقام والحاصل الآن أننا نعد أرقام في بداية العام كان كذا والآن كذا في السنة الماضية كان كذا وفي عام الثانية كان كذا وبالتالي هذا ما أرادت المؤسسة الإسرائيلية أن تعاقب شعبنا فيه ولذلك كونها محطة مفصلية أنها محطة شعبنا فيها عوقب على التحامه بباقي الفسيفساء الفلسطينية وتحديدا من أجل قضية المسجد الأقصى المبارك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 237.68,
+   "end": 574.44,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (host question not captured; boundary at gap 216-237 s)",
+   "question_ref": "",
+   "segs": [
+    20,
+    52
+   ],
+   "raw_text": "لا يمكن إلا أن نربط الأحداث بعضها ببعض أوسلو أولا لم يكن وليد نية حسنة من المؤسسة الإسرائيلية بانتهاج نهج السلام والحلول السلمية أبدا أوسلو جاء بعد مؤتمر مدريد في العام 1990 كان مؤتمر مدريد ولماذا كان مؤتمر مدريد؟ لأن مؤتمر مدريد كان نوع من المراضى للدول العربية التي دعمت أمريكا في تحالفها وحربها على العراق لإخراجها من الكويت فيومها سوريا أرسلت قوات إلى العراق ومصر أرسلت قوات إلى العراق والأردن أرسلت قوات إلى العراق طبعا هذا جعل هذه الأنظمة تعيش في حرج كبير الأمر الذي جعل الرئيس الأمريكي يومها بوش الأب بأن يقوم بعقد مؤتمر أسلو آسف مؤتمر مدريد وفي مدريد يومها كان رئيس الوزراء الإسرائيلي إسحاق شامير ويومها قال جملة مشهورة قال سأفاوضهم مئة عام ولن أعطيهم سنتمترا واحدا فإذا لم يذهب بحسنية إنما ذهب تحت الإملاءات الأمريكية من أسلو من مدريد آسف كان المولود الذي اسمه أسلو بعده في ثلاث سنوات والذي كان توقيعه في 13 تسعة من العام 1993 بالتالي كون هذا المولود مولود غير شرعي لصح التعبير أصبح له تداعيات غير إيجابية أبدا على الواقع الفلسطيني من البداية كل عاقل كان يقرأ أوسلو كان يدرك تماما أن هذه ليست إلا فقاعة هذه وعود وإلا ما معنى أن يتم تأخير الحديث عن القدس أن يتم الحديث عن الماء أن يتم الحديث عن الحدود أن يتم الحديث عن السيادة هذه كلها لم يتم البد فيها فبدأت تصطدم به الواقع الواقع تمثل به وهذا المهم جدا في العام 1996 بداياتها بدأنا نشتم بوجود حفريات تحت المسجد الأقصى المبارك بمعنى رغبة في استباق المفاوضات التي تجري في العام 1998 بدأت المفاوضات بشكل واضح في الكام ديفيد والواي بلانتيشن ما يسموها على أن يكون ما تحت الأقصى لليهود وما فوق الأرض أن يكون للمسلمين وهنا أسجل باعتزاز وفخر طبعا الحركة الإسلامية يومها أدركت ماذا يجري فقمنا ب البداية كانت بالكشف عن الأنفاق اللي قام فيها فضيلة الشغرائد في مطلع العام 96 وفي 18 أكتوبر 1996 قمنا بإقامة أول مهرجان تحت عنوان الأقصى في خطر المهرجان الذي حضر يومها نحن كنا نتوقع أن يحضر المئات لكن حضر 8 ألاف 10 ألاف تقريبا وبعدها طبعا أصبح النسخة العشرين من المهرجان الذي كان فيه العام 2015 قبيل حاضر الحركة الإسلامية الذي أريد أن أربط به حديث لأقول أننا أدركنا أن هناك نية خبيثة بمجرد وضع الأقصى على طاولة المفاوضات بغض النظر كما وهنا للتاريخ أقول أن ياسر عرفات رحمه الله رفض هذا العرض رفض أن يعطى ما تحت الأرض لليهود لكن بمجرد القبول بالمفاوضات على المسجد الأقصى هي بذاتها جريمة من هنا كان التوجه الذي حصل عند أبناء شعبنا بأن رفع منسوب التعاطف مع المسجد الأقصى تم تحويله من قضية محلية لقضية عالمية بدأ مشروع الانشداد من أبناء الداخل للمسجد الأقصى المبارك وبالتالي ما حصل في العام 2000 من كما قلت التحام أبناء الداخل مع الفلسطينيين لم يكن وليد الصلفي كان وليد سنوات كما قلت من التحشيد المتمثل برفع منسوب العلاقة بين أبناء شعبنا في الداخل ومع قضية المسجد الأقصى المبارك فما حصل في العام تسعة وتسعين حينما تم اختيار باراك مع الأسف رئيسا للوزراء بمباركة فقط إلى الآن يرن في أذن السيارات التي كانت تجوب الشوارع وعليهم كبرات الصوت وسماعات المساجد التي استخدمت لحجد الناس وإخراجهم من بيوتهم من أجل التصويت لإهود باراك بزعم أنه سيكون البديل للمرشح اليكودي يومها هذا ولا شك جعل ما حصل في العام 2000 يعني بعد سنة من الـ99 وقتل باراك برصاص شرطته ل13 من أبناء الداخل كان يمثل صفعة على وجوه الذين نادوا من أجل أن يتم التصويت لبراك وأن يكون كأنه هو البديل أو حمامة السلام",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 586.99,
+   "end": 659.86,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (host question not captured, apparently about Shlomo Ben-Ami; boundary at gap 572-586 s)",
+   "question_ref": "",
+   "segs": [
+    53,
+    59
+   ],
+   "raw_text": "شلوم بن عامي كان هو مستشرق بطبيعة الحال وهو متخصص في الدراسات الإسلامية والشرقية وبالتالي الوضع الطبيعي أن يكون الأكثر تفاهما لطبيعة الصراع وأن يكون هو مساهم في إطفاء الحرائق التي كانت يومها لكن أن يكون هو بالذات من يصدر الأوامر للشرطة بقتل أبنائنا نعم هذه كانت تمثل صفعة كانت تمثل حالة اندهاش أنه إذا كان هذا سلوك اليساري فماذا يترى سيكون حال اليميني فيما لو حكمنا طبعا ودارت الأيام وحكمنا اليميني بل لنجد عدم وجود فوارق يعني إسلام بن عامي اليساري بين هلالين قتل أبناء شعبنا ويقتلهم الآن اليمينيون بغض النظر إن كان هو ابن كفير أو حكومة تتنياهو بالتالي على شعبنا كل الفوارق تدوم على شعبنا كل المتناقضات تتلاشى تحية جانبا وبالتالي ينظر إلينا كلنا بمنظر واحد أننا أعداء للمؤسسة الإسرائيلية",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 673.2,
+   "end": 793.9,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (host question not captured; boundary at gap 657-673 s)",
+   "question_ref": "",
+   "segs": [
+    60,
+    70
+   ],
+   "raw_text": "يعني ليس لأننا لا نخطئ نخطئ طبعا وإجتهاداتنا دائما عرضة للخطأ مثلنا كمثل كل البشر ولكن في هتين القضية والحمد لله موقفنا من أوسلو المبكر كان يشير بشكل واضح إلى أنها خطوة في غير صالح شعبنا الفلسطيني وهذا ما يتحقق الآن أوسلو تم إعلان وفاته تم تشيع جثمانه من قبل نتنياهو ومن قبل الحكومة أنه لا أوسلو بعد اليوم والقضية الثانية هي قضية المشاركة بالانتخابات كذلك كان موقفنا فيها واضح ونعتز أن موقفنا فيها كان صوابا بمعنى القضية ليست فقط المشاركة بالانتخابات بما حصل في العام 96 المشاركة بالانتخابات من قبل الأبناء الداخل حصلت منذ العام 1949 الحزب الشيوعي الإسرائيلي شارك في انتخابات 1949 وكان له نواب في الكنيسة الإسرائيلية لكن أن يتم إلباس هذه المشاركة عباءة دينية إسلامية هنا كانت الكارثة هنا كانت الكارثة لا لشيء إلا لأن المشروع الإسلامي أصلا جاء ليكون بديل عن المشاريع القومية التي فشلت وكانت سبب انتكاسة شعبنا في 67 وقبله في 48 المشروع الإسلامي جاء ليكون بديل عن الطروحات العلمانية بكافة مركباتها يسارية أو غيرها وإذا بهذا المشروع الإسلامي نفسه ليس فقط يعود لنفس السلوك الذي كانت عليه الأحزاب وانتهت حديدا الحزب الشيوعي انما ليسبقه وليتقدم خطوات بما حصل ليس بالمشاركة في الانتخابات وانما بالمشاركة في اتلاف حكومي والان المشاركة في حكومة بشكل مباشر كما هي الدعوات التي نسمعها الان من قيادة القائمة العربية الموحدة ممثلة طبعا بمنصور عباس اولا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 806.31,
+   "end": 1040.05,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (host question not captured; boundary at gap 785-806 s)",
+   "question_ref": "",
+   "segs": [
+    71,
+    92
+   ],
+   "raw_text": "لو قال هذا الكلام كما قلت اي من الاحزاب العربية لكان موقفنا سيكون نفس الموقف لكن وهنا قد أسأل عن حدة موقفنا حدة موقفنا نابعة من غيرتنا على هذا المشروع الإسلامي على هذا الاسم هذا الاسم الحركة الإسلامية التي نعم حضرنا نحن في العام 2015 لكن هذا المشروع الإسلامي المبارك هذا بنيناه بأيدينا وهذا والحمد لله كنا جزء من لبناته الأولى فأن يتم تشويه هذا المشروع من هنا يكون حدة موقفنا بما لا يختلف كما قلت عنه لو قام بنفس العملية الحزب الشيوعي أو غيره من الأحزاب العربية لكن هنا الذي أريد أن أشير إليه إلى أن حقوقنا أو مطالبنا برفع ظلم عنا متمثل به الجريمة أو هدم البيوت أو غيره هذه يجب أن لا تكون منة من الحكومة الإسرائيلية هذه حقوق حقوق لكل من يسكن في هذه البلاد ويؤدي كل واجباته لكن أن تصبح حالة مقايضة بمعنى نحن نعترف بيهودية الدولة لكن أوكفوا الجريمة نحن ساهمنا بإقرار خمسين مليون شكل من أجل إحياء تراث كما شارك منصور في الحكومة السابقة حكومة ما سميت بالتغيير مقابلها أن يتم إنكار وجود النكبة في العام 1948 أن يقال الآن نريد أن يتم هدم البيوت ومقابلها كما هو الآن حاصل أن يتم الدعوة للخدمة المدنية مثلا المقايضة غير مقبولة نعم يجب أن تتوقف الجريم يجب أن يتوقف هدم البيوت يجب يجب يجب لكن هذه ممنوعة أن تكون بمقابل ممنوعة أن تكون بثمن ممنوعة أن تكون مقايضة وإلا عند ذلك نحن سيصبح حالنا عبر تدرج هذا إلى حالة مسخ هوية غير مسبوك وهذا يذكرنا بقصة التراثية للديك الذي كان يزعج صاحبه كل يوم حينما يسمع الأذان فكان الديك يصيح في الصباح في الفجر يعني انزعج صاحب الديك من الديك كل يوم مبكرا يصيح فهدده قائلا له إذا أسمعك بعد اليوم تصيح سأقوم بنتفريشك خافل الديك طبعا وبطل يصيح بعد أسبوع أراد أن يزيد التهديد عليه قال له إذا تصيح مرة ثانية بالعميم يقول إيقاقي يعني الديك سأقوم بلبحك خاف الديك وهكذا بدأ يتدرج إلى أن أصبح الديك يطالب بمطالب ما هي مرة أن يقال له عليك أن تبيض كما تبيض الدجاجة عندها قال الديك ليتني مت وأنا أؤذن يعني ما دامني بدي أموت وأموت ياريت نظليت على الأذان وأنا هنا أقول لمن يريدون لشعبنا مزيد من التنازل مزيد من التنازل مزيد من التنازل مزيد من مسخ الهوية ليتنا متنا ونحن نؤذن وأنا أقول لا إن شاء الله لن نموت ليس بمعنى الموت الفعلي وإنما سنظل على ثوابتنا سنظل على مواقفنا سنظل على قناعاتنا هذه أرضنا هذا شعبنا هذا تاريخنا وهنا مستقبلنا إن شاء الله لن يكون لنا مستقبل إلا في هذه الأرض",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 1050.95,
+   "end": 1133.28,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (first person 'I am a member of the Follow-Up Committee and head of its freedoms committee'; refers to issues the host raised, 'التي تفضلت بها'; boundary at gap 1034-1050 s)",
+   "question_ref": "",
+   "segs": [
+    93,
+    100
+   ],
+   "raw_text": "أنا عوض في لجنة المتابعة وأنا مسؤول لجنة الحريات فيها لكن لنا زملاء منهم من أعطي ملف المسكن ومنهم من أعطي ملف الجريمة ومنهم من أعطي تم توزيع الملفات على كل مركبات لجنة المتابعة وأنا هنا أقول واثقا ليس متحديا بقدر ما أني أقول واثقا أن هؤلاء الإخوة مندوبي الأحزاب الذين يرأسون لجان من لجان المتابعة لمعالجة هذه القضايا التي تفضلت بها لعل البعض منهم عقد جلسة واحدة وفقط يتيمة ولعل البعض لم يعقد جلسة واحدة للجنته إذن أي اهتمام لهذه الأحزاب بقضايا شعبنا فرفع الشعار الآن المسكان والجريمة والوالوال هذه شعارات انتخابية هذه ليس من أجل وليس لأنهم يريدون فعلا أن يحقوا لشعبنا حقوقه أو أن يخلصوه من المظالم التي تقع عليه لا هذه الآن شعارات براقة لها بريق لها ما يشد الناخب وبالتالي الكل يتحدث عنها لكن على أرض الواقع لا اللجان هذه ولا في الكنيسة فعلوا شيء",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 1143.87,
+   "end": 1314.83,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (answers an inaudible question about an alternative; boundary at gap 1126-1143 s)",
+   "question_ref": "",
+   "segs": [
+    101,
+    116
+   ],
+   "raw_text": "أولا أقول بعالي الصوت ليس دائما مطلوب منا بديل ما المقصود بهديثي نحن هنا أقلية ولا شك أقلية وهذه الأقلية يشري عليها ويسري عليها القانون الذي بين هلالين يسري على كل مركبات سكان هذه الدولة أن يتم التعامل معنا بعنصرية وبتمييز وبظروف غير الظروف التي يتم التعامل معها مع الآخرين هذا ليس معناه أن نضطر لأن نقول يجب أن يكون عندنا بديل ولكن هذا البديل مع الأسف يصبح على مقاس من؟ على مقاس الذي ظلمنا على مقاس الذي سلب حقنا على مقاس الذي انتقص من حقوقنا هو يريد مننا أن نصنع بديلا يرضيه وهنا يكون الخطر الكبير نحن ولا شك طرحنا مشاريع لتعزيز صمود شعبنا طرحنا مشروع المجتمع العصامي نحن أقمنا ما لا يقل عن ثلاثين مؤسسة وجمعية تعنى في كل جوانب الحياة في الصحة وفي الرياضة وفي الطب وفي التعليم وفي الإعلام وفي الإغاثة وفي وفي وفي ولو أن أبناء شعبنا سلكوا هذا السلوك وتم يعني التعاطي مع هذه القضية بالمفهوم الوطني الجامع أكيد أننا سنحول دون أن نصبح لقمة سائغة بيد المؤسسة الإسرائيلية أو أن نصبح نبحث عن بديل كما قلت وفق مقاسات المؤسسة الإسرائيلية يعني هم حشرون في الزاوية وبالتالي بمعنى يعني كمن يلقى في البحر يراد إغراقه ثم يتم إلقاء مرة عودة مرة قشة مرة خشبة هو سيتشبث حتى بالقشة لأنه لا مجال لأنه سيغرق ونحن هنا الآن نحن الآن مجتمعنا يتشبث وأعود للحديث عن قضية الانتخابات يعني الآن يصور لأبناء شعبنا أن هذه الانتخابات مصيرية هذه الانتخابات إذا لم ندخل فيها لم نشارك فيها لم نصوت فيها فيعني أنها الكارثة لا لن تكون هي الكارثة شعبنا أقوى من أي ظرف ضاغط عليه لأن شعبنا عصي ولأن شعبنا أولا هو شعب يدافع عن حقه ويتشبث في أرضه بالتالي لماذا يريد أن يلتقط هذا الشراك الذي يلقى له لا نحن أوعى من أن نقع في شراك المؤسسة الإسرائيلية من",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 1324.72,
+   "end": 1383.94,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (answers an inaudible question about prisoners; boundary at gap 1305-1324 s)",
+   "question_ref": "",
+   "segs": [
+    117,
+    122
+   ],
+   "raw_text": "الذي ينتبه للأسرة أصلا يعني الذي قال عن الأسرة الفلسطينيين أنهم محابلين مخربين كما قالها منصور عباس هذا يعني فعلا سيشغله حال الأسرة ليش كم مرة سمعنا عن عنه أو عن غيره أنهم قاموا بزيارات للأسرى الفلسطينيين إن كان في الماضي في الماضي كان البعض يقوم بزيارات لكن بعد 7 أكتوبر ما جرى عليهم جرى على الجميع بمعنى لم يستطع أحد منهم أن يدخل ويزور أسير فلسطيني واحد بالتالي كما قلت قضية الأسرى هي قضية حارقة ولا شك وموجعة ولا شك ومؤلمة ولا شك رفع شعارها الآن هو استغلال رفع شعار مساندة الأسرة أو تخفيف عن الأسرة أو إلغاء قانون إعدام الأسرة كما أرادوا بن كفير هذه محاولة ركوب موجي هذه ليست قناعة بأنهم فعلاً يريدون أن يقفوا إلى جانب الأسرة أنا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 1395.2,
+   "end": 1504.34,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (host question not captured; boundary at gap 1379-1395 s)",
+   "question_ref": "",
+   "segs": [
+    123,
+    132
+   ],
+   "raw_text": "لا أنكر أن بالإمكان وحصل في الماضي بعض القضايا التي فيها أنجزوا إنجازات أضاء الكنيسة عبر وجودهم إن كان في المعارضة أو وجودهم في لا أنكر ذلك بالمطلق ولكن هذه الإنجازات لو أردنا أن نراكمها مقابل الفائدة الكبيرة التي حققتها إسرائيل عبر وجود أعضاء كنيسة عرب فلسطينيين في مؤسساتها البرلمانية والآن كما يمكن أن يكون في تلافاتها الحكومية هو أعظم بكثير من أن تذكر هذه الإنجازات التي كما قلت لو راكمناها مع ذلك لظلت جد متواضعة من هنا أنا أقول أن داخلنا الفلسطيني يتعاطى مع ما يجري في قضية الانتخابات البرلمانية في قضية أنه نحن أبناء الداخل الفلسطيني نحن لنا امتداد نحن لنا عمق نحن لنا ماضي نحن لنا مستقبل لا يمكن بحال من الأحوال أن ما يجري في الداخل الفلسطيني لا ننظر إلى ما يجري حولنا إلى ما يجري حولنا وبالتالي مقابل أن أكون في الكنيسة الإسرائيلي أن أصرح كما صرح منصور عباس أن أصرح بأنني لم أسمع بوجود مجازر حصلت في غزة سبحان الله ابن الهنولولو وابن جزيرة الواقواق وابن الاكوادور وابن قري في اسكتلندا وابن يعلمون ويتضامنون مع شعبنا لوجود مجازر ونكبة تقع عليه وانت مش سامع لا انت اريد لك ان لا تسمع او انك سامع ولكن لا تريد ان تقول هذه الكلمة اولا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 11,
+   "start": 1512.54,
+   "end": 1649.66,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content ('أنا ككمال'; 'هنا أعود للسؤال'; boundary at gap 1502-1512 s)",
+   "question_ref": "",
+   "segs": [
+    133,
+    145
+   ],
+   "raw_text": "عدم المشاركة في الانتخابات هي موقف هي بحد ذاتها موقف وموقف يحترم ويقدر انا لا اريد ان اقارن نفسنا بوجود قطاعات ليست قليلة من الشارع الإسرائيلي تقاطع الانتخابات لا مجال للمقارنة هناك يمكن أن يكون كسلف وتور أو يوجد البعض وفق منظور أيديولوجي كما هي جماعة ناطوري كارت أو غيرها لكن نحن في عدم المشاركة في الانتخابات هذا موقف موقف اتهام لهذه المؤسسة التي لم تنصفني منذ العام 1949 هذا موقف تشكيك بشعاراتها وأنها تزعم أنها تريد أن تتعامل مع مواطنيها بكامل المساواة هذا فضح لديمقراطيتها وإلا لماذا؟ أنا أذكر إلى الآن حينما تحدث شمعون بيرس لما كان رئيس لإسرائيل تحدث بافتخار عن وجود أعضاء كنيسة عرب فلسطينيين يصعدون إلى منبر الكنيسة ويسبون الحكومة وينتقدونها إذن هناك راح يروج لفوائد هذه الديمقراطية المزعومة عبر تحسين الوجه القبيح للمؤسسة الإسرائيلية هنا أعود للسؤال نحن أولا لا نعتبر أن الدعوة لعدم المشاركة في الانتخابات وكأننا نحن أجرينا تكتيل لمركبات كثيرة تعارض هذا الفكر لا نحن حتى قبل حضر الحركة الإسلامية كنا نقول نحن نعطي لأبناء الحركة الإسلامية الحق في التصرف بما يرونه يتلاءم مع فهمهم العقائدي والوطني هذا بحد ذاته ميزان كافي ليجعل كل عاقل يدرك أنه وفق الميزان العقائدي والوطني أنا ليس لي مكان في هذه الانتخابات بالتالي اليوم إذا ظن البعض أننا لأننا لا نريد المشاركة في الانتخابات أنا ككمال لا أريد أن أصوت هذا معنى أنا مطلوب مني فرضا أن يكون لي بديل لهؤلاء الذين يلهثون خلف صراب الكنيسة طبعا لا من قال ذلك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 12,
+   "start": 1649.66,
+   "end": 1853.42,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (addresses the host: 'أنت بدأت السؤال الأول حول هبة القدس والأقصى'; boundary at gap 1637-1649 s; recording ends mid-answer)",
+   "question_ref": "",
+   "segs": [
+    146,
+    166
+   ],
+   "raw_text": "أنا أعلم أن أبناء مجتمعنا عموما وجيل الشباب تحديدا يعني أنت بدأت السؤال الأول حول هبة القدس والأقصى التي سيكون ذكراها الأولى يوم الخميس القادم الأول من أكتوبر 11 واليوم هناك من ولدوا في ذلك العام اليوم عمرهم 26 سنة لكن لما ولد في هذا العام إذن هو نسي أصلا لو سألنا اليوم كم عدد الشهداء في العام 2000 أغلبهم قد لا يستطيع الإجابة لو سألنا بعض أبناء كفركنة ونحن في كفركنة عن شهيد كفركنة قد لا يجيدوا القول أنه محمد خمايسي أو لو سألنا ابن إم الفحم عن الشهيد محمد جبارين أو عن الشهيد ابن أحمد إبراهيم لن يجيب لعدم معرفته بالتالي هؤلاء الشباب اليوم لما ينادى فيهم بأن في الانتخابات وقد عاشوا على جو الجريمة طبعا أنا قلت أن أن مخطط الجريمة بدأ من العام 2000 فلما عاشوا على جو الجريمة أصبحوا يبحثوا عن الخلاص ولا شك لكن هذا السراب الذي يمنوا به بأننا بوجودنا في الكنيسة سنحول دون الجريمة هذا سيتبدد على أرض الواقع فأنا أقول لهؤلاء الشباب يا أبنائنا يا شبابنا أنتم أعز وأغلى ما نملك وأنتم على درجة من الوعي لتدركوا لتدركوا أن ما توعدون به بعد الانتخابات مباشرة سيصبح في خبر كان أنت أيها الشاب لا تقبل من المقايضة على هويتك الوطني والديني لا تقبل المقايضة على انتمائك الفلسطيني والعروبي والإسلامي لا تقبل المقايضة ولا تصدق كل ما يقال ولا تصدق عن دعايات انتخابية هي الأصل ممولة من صناديق أمريكية يهودية هناك عشرات الملايين تصب في صناديق الأحزاب ممولة من أحزاب من صناديق يهودية في أمريكا هذول يعني دمهم محروق علينا من أجل أن يخرجونا إلى الصناديق لا لا أبدا لو لأنهم هم المستفيدون من هذا ما كانوا صبوا هذه الأموال صبا فيا أيها الشاب إذا وقفت اسأل نفسك ماذا سيكون جوابك لنفسك بعد إذ تضع هذه الورقة وإن كنت آمل أن يكون القرار جازما قبل إذ تضع ورقة التصويت أن تدرك أنك أنت تلعب في ملعب غيرك ملعب ولعبة كل قوانينها لم تضعها أنت أيها الشاب وضعت لك فإياك أن تقع فيما قد أريد لك الوقوع فيه",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 2,
+   "evidence": "المؤسسة الإسرائيلية تبنت سياسة لم تعلن عنها لم تقل أننا اجتمعنا في يوم كذا وكذا وكان من قراراتنا إشاعة الجريم والعنف الداخل الفلسطيني",
+   "issue": "violence-crime",
+   "position": "After October 2000 the Israeli establishment adopted an undeclared policy of spreading crime and violence in the Palestinian interior, as punishment.",
+   "stance": "unqualified",
+   "reason": "'The state of affairs' confirms it: the logic was 'why kill them and make them martyrs and role models; let them kill each other and be mere numbers', and now victims are counted year by year.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "",
+   "alt_reading": "He concedes there was no declared decision and infers the policy from outcomes. The host's first question was about October 2000 (seg 148); whether it mentioned crime is unknown."
+  },
+  {
+   "turn": 2,
+   "evidence": "أنها محطة شعبنا فيها عوقب على التحامه بباقي الفسيفساء الفلسطينية وتحديدا من أجل قضية المسجد الأقصى المبارك",
+   "issue": "identity",
+   "position": "October 2000 was a turning point because the interior joined the rest of the Palestinian 'mosaic' in the uprising over Al-Aqsa, and it was punished for that.",
+   "stance": "unqualified",
+   "reason": "Earlier killings (Land Day, Adnan Khalaf at Al-Aqsa in 1990) happened, but in 2000 the interior's martyrs were an extension of those in Jerusalem, Gaza and the West Bank.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 3,
+   "evidence": "لكن بمجرد القبول بالمفاوضات على المسجد الأقصى هي بذاتها جريمة",
+   "issue": "aqsa",
+   "position": "Merely accepting negotiations over Al-Aqsa is itself a crime, although Arafat (to his credit) refused the offer to give what lies beneath Al-Aqsa to the Jews.",
+   "stance": "unqualified",
+   "reason": "Camp David/Wye talks discussed giving the underground to Jews and the surface to Muslims; the 1996 excavations sought to pre-empt the negotiations.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "ما حصل في العام 2000 من كما قلت التحام أبناء الداخل مع الفلسطينيين لم يكن وليد الصلفي كان وليد سنوات كما قلت من التحشيد",
+   "issue": "aqsa",
+   "position": "The interior's joining the uprising in 2000 was not chance but the product of years of mobilisation raising the interior's attachment to Al-Aqsa.",
+   "stance": "unqualified",
+   "reason": "The Islamic Movement exposed the tunnels in 1996 and launched the 'Al-Aqsa in danger' festival (8-10,000 at the first, twentieth edition in 2015 before the ban), turning Al-Aqsa from a local into a global cause.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "",
+   "alt_reading": "ASR 'الصلفي' is probably 'الصدفة' (chance)."
+  },
+  {
+   "turn": 4,
+   "evidence": "وبالتالي ينظر إلينا كلنا بمنظر واحد أننا أعداء للمؤسسة الإسرائيلية",
+   "issue": "other",
+   "position": "Israeli politics: there is no difference between the Israeli 'left' and right; all of them see Arab citizens as enemies of the state.",
+   "stance": "unqualified",
+   "reason": "Shlomo Ben-Ami, a 'leftist' orientalist expected to calm things, ordered the police killings in 2000; today the right (Ben Gvir, Netanyahu's government) kills 'our people' too.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "",
+   "alt_reading": "Also an implicit argument against voting for the Israeli left (knesset)."
+  },
+  {
+   "turn": 5,
+   "evidence": "موقفنا من أوسلو المبكر كان يشير بشكل واضح إلى أنها خطوة في غير صالح شعبنا الفلسطيني وهذا ما يتحقق الآن",
+   "issue": "other",
+   "position": "Oslo: the Movement's early position that Oslo was against the Palestinian people's interest has been vindicated; Netanyahu's government has declared Oslo dead.",
+   "stance": "unqualified",
+   "reason": "Oslo was born of US dictation after Madrid, not Israeli goodwill; Jerusalem, water, borders and sovereignty were deferred.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "",
+   "alt_reading": "Prefaced by a general concession, «ليس لأننا لا نخطئ نخطئ طبعا وإجتهاداتنا دائما عرضة للخطأ», which does not hedge this claim."
+  },
+  {
+   "turn": 5,
+   "evidence": "لكن أن يتم إلباس هذه المشاركة عباءة دينية إسلامية هنا كانت الكارثة",
+   "issue": "arab-parties",
+   "position": "Arab participation in Knesset elections is old (the Communists since 1949), but dressing it in an Islamic religious cloak, as the Southern Branch did from 1996, was the catastrophe; it has since gone further, to coalition membership and calls to join the government (Mansour Abbas).",
+   "stance": "unqualified",
+   "reason": "The Islamic project came as an alternative to the nationalist and secular projects that failed in 1948 and 1967; it now outdoes the old parties in the same conduct.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "",
+   "alt_reading": "Could also be coded knesset."
+  },
+  {
+   "turn": 6,
+   "evidence": "هذه حقوق حقوق لكل من يسكن في هذه البلاد ويؤدي كل واجباته لكن أن تصبح حالة مقايضة",
+   "issue": "arab-parties",
+   "position": "Ending crime and house demolitions are rights owed to every resident who fulfils his duties, not favours from the government; trading them for concessions, as in Ra'am's approach, is unacceptable.",
+   "stance": "unqualified",
+   "reason": "Examples of 'barter': recognising the Jewish state in return for action on crime, a 50-million-shekel heritage budget for Mansour Abbas in the 'change government' in return for Nakba denial, and calls for civil service.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "",
+   "alt_reading": "His sharpness toward Ra'am, he says, stems from jealousy for the name 'Islamic Movement', and he would take the same position toward any Arab party."
+  },
+  {
+   "turn": 6,
+   "evidence": "ممنوعة أن تكون مقايضة وإلا عند ذلك نحن سيصبح حالنا عبر تدرج هذا إلى حالة مسخ هوية",
+   "issue": "identity",
+   "position": "If rights are bartered, Arab society will gradually slide into an unprecedented distortion of its identity.",
+   "stance": "conditional",
+   "reason": "Illustrated by the parable of the rooster threatened step by step until asked to lay eggs, who wished he had died calling the adhan.",
+   "condition_or_uncertainty": "«وإلا»",
+   "whose_view": "speaker",
+   "prompted": ""
+  },
+  {
+   "turn": 6,
+   "evidence": "إن شاء الله لن نموت ليس بمعنى الموت الفعلي وإنما سنظل على ثوابتنا سنظل على مواقفنا",
+   "issue": "identity",
+   "position": "'We' will not die (figuratively) but will remain on our principles and positions: this is our land, people and history, and our only future is in this land.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "«إن شاء الله» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": ""
+  },
+  {
+   "turn": 7,
+   "evidence": "لعل البعض منهم عقد جلسة واحدة وفقط يتيمة ولعل البعض لم يعقد جلسة واحدة للجنته",
+   "issue": "self-reliance",
+   "position": "The party representatives who chair Follow-Up Committee committees (housing, crime) have perhaps held a single meeting or none; their slogans on these issues are election slogans with no action in the committees or the Knesset.",
+   "stance": "uncertain",
+   "reason": "He sits on the Follow-Up Committee as head of its freedoms committee and sees its files.",
+   "condition_or_uncertainty": "«لعل»",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "He prefaces this with «أقول واثقا» (I say it with confidence), so «لعل» may be rhetorical understatement rather than real uncertainty."
+  },
+  {
+   "turn": 8,
+   "evidence": "أولا أقول بعالي الصوت ليس دائما مطلوب منا بديل",
+   "issue": "knesset",
+   "position": "Those who reject Knesset participation are not always obliged to offer an alternative.",
+   "stance": "unqualified",
+   "reason": "As a minority facing racist and discriminatory treatment, an 'alternative' demanded of them ends up tailored to the measure of those who wronged them, which is the great danger.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "",
+   "alt_reading": "The answer apparently responds to an inaudible question about an alternative to voting."
+  },
+  {
+   "turn": 8,
+   "evidence": "ولو أن أبناء شعبنا سلكوا هذا السلوك وتم يعني التعاطي مع هذه القضية بالمفهوم الوطني الجامع أكيد أننا سنحول دون أن نصبح لقمة سائغة بيد المؤسسة الإسرائيلية",
+   "issue": "self-reliance",
+   "position": "If Arab society followed the 'self-reliant society' path (the Movement set up at least thirty institutions in health, sport, education, media and relief) with a unifying national approach, it would not become easy prey for the Israeli establishment.",
+   "stance": "conditional",
+   "reason": "Without such institutions, a society that is 'drowning' clutches at any straw offered to it.",
+   "condition_or_uncertainty": "«ولو أن أبناء شعبنا سلكوا هذا السلوك»",
+   "whose_view": "speaker",
+   "prompted": ""
+  },
+  {
+   "turn": 8,
+   "evidence": "هذه الانتخابات إذا لم ندخل فيها لم نشارك فيها لم نصوت فيها فيعني أنها الكارثة لا لن تكون هي الكارثة",
+   "issue": "knesset",
+   "position": "Rejects the claim, presented to the public, that these elections are fateful and that not voting would be a catastrophe.",
+   "stance": "rejects",
+   "reason": "The people is stronger than any pressure, defends its rights and holds to its land, and is too aware to fall into the Israeli establishment's trap.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": ""
+  },
+  {
+   "turn": 9,
+   "evidence": "رفع شعار مساندة الأسرة أو تخفيف عن الأسرة أو إلغاء قانون إعدام الأسرة كما أرادوا بن كفير هذه محاولة ركوب موجي",
+   "issue": "arab-parties",
+   "position": "Arab parties' election slogans about supporting prisoners or cancelling Ben Gvir's prisoner death-penalty law are exploitation and wave-riding, not conviction.",
+   "stance": "unqualified",
+   "reason": "Mansour Abbas called Palestinian prisoners 'saboteurs/terrorists'; since 7 October no MK has been able to visit a single prisoner.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": ""
+  },
+  {
+   "turn": 10,
+   "evidence": "هذه الإنجازات لو أردنا أن نراكمها مقابل الفائدة الكبيرة التي حققتها إسرائيل عبر وجود أعضاء كنيسة عرب فلسطينيين",
+   "issue": "knesset",
+   "position": "He does not deny that Arab MKs achieved some things in the past, in opposition or otherwise, but these are very modest compared with the great benefit Israel gains from Arab MKs in its parliament and possibly its coalitions.",
+   "stance": "unqualified",
+   "reason": "The interior has depth and a future tied to the wider Palestinian people and cannot ignore what happens around it.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "",
+   "alt_reading": "«لو أردنا أن نراكمها» is a hypothetical framing of the comparison, not a hedge."
+  },
+  {
+   "turn": 10,
+   "evidence": "مقابل أن أكون في الكنيسة الإسرائيلي أن أصرح كما صرح منصور عباس أن أصرح بأنني لم أسمع بوجود مجازر حصلت في غزة",
+   "issue": "arab-parties",
+   "position": "Mansour Abbas stated that he had not heard of massacres in Gaza.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Mansour Abbas (as characterised by speaker)",
+   "prompted": "",
+   "alt_reading": "Speaker's paraphrase of Abbas, used to argue that Knesset membership costs such statements; the attribution is not verified here."
+  },
+  {
+   "turn": 11,
+   "evidence": "عدم المشاركة في الانتخابات هي موقف هي بحد ذاتها موقف وموقف يحترم ويقدر",
+   "issue": "knesset",
+   "position": "Not participating in elections is itself a respectable position: an indictment of a state that has not treated him fairly since 1949, a challenge to its equality slogans and an exposure of its democracy.",
+   "stance": "unqualified",
+   "reason": "Unlike Israeli abstainers (laziness, or ideology like Neturei Karta), Arab abstention is political; Shimon Peres boasted of Arab MKs cursing the government to polish Israel's democratic image.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 11,
+   "evidence": "نحن حتى قبل حضر الحركة الإسلامية كنا نقول نحن نعطي لأبناء الحركة الإسلامية الحق في التصرف بما يرونه يتلاءم مع فهمهم العقائدي والوطني",
+   "issue": "knesset",
+   "position": "Even before the ban, the Movement did not organise a boycott bloc but left its members free to act on voting according to their doctrinal and national understanding; by that measure he sees no place for himself in these elections.",
+   "stance": "unqualified",
+   "reason": "The doctrinal and national 'scale' alone is enough for any sensible person to see there is no place in the elections.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "Mentions the ban only as a time marker."
+  },
+  {
+   "turn": 12,
+   "evidence": "تصدق عن دعايات انتخابية هي الأصل ممولة من صناديق أمريكية يهودية هناك عشرات الملايين تصب في صناديق",
+   "issue": "knesset",
+   "position": "Telling young people not to believe election propaganda, he says it is funded by Jewish American funds pouring tens of millions into the parties.",
+   "stance": "unqualified",
+   "reason": "If the funders were not the beneficiaries they would not pour in such sums; promises against crime will vanish right after the elections.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "",
+   "alt_reading": "The funding claim is asserted without source."
+  }
+ ]
+}

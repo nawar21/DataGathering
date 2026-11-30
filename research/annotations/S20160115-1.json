@@ -1,0 +1,401 @@
+{
+ "appearance_id": "S20160115-1",
+ "source_id": "YT:E_OeC-luI4g",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Friday sermon by Sheikh Raed Salah delivered outdoors in a square in Jaffa two months after the November 2015 ban, in the week of an attack on Jaffa's Taso cemetery. He argues that Islam's message is mercy for all and that Palestinians are victims, not perpetrators, of terrorism, citing rabbinic rulings (Dov Lior, Torat HaMelech, Manis Friedman), the Israeli court's tolerance of them, attacks on mosques, churches and cemeteries, excavations under Al-Aqsa, field executions in the intifada and Negev home demolitions. He calls for unity of all Palestinians inside Israel across religions and parties, reaffirms 'we live on our land or are buried in it' and 'with spirit and blood we redeem you, O Aqsa' without regret, and backs the Jaffa Islamic Council's volunteer camp to restore the cemetery; the ban itself is not named.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 3.57,
+   "end": 201.36,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    0,
+    39
+   ],
+   "raw_text": "الحمد لله رب العالمين والصلاة والسلام على سيد المرسلين سيدنا محمد بن عبد الله صلى الله عليه وسلم أشهد أن لا إله إلا الله وأشهد أن محمد عبده ورسوله أما بعد فمن هنا من مدينة يافا من هذه الساحة التي لا تزال تحمل تاريخا وحاضر آفا بكل ذرة طراب منها من هذه الساحة سأجتهد أن أقدم نصيحة لنفسي ولكم وسأجتهد بإذن الله رب العالمين أن أبدأ نصيحتي من التأكيد أننا نحمل رسالة الكرآن الكريم ورسالة السنة النبوية وعندما نحمل هذه الرسالة فإنما نحمل رسالة الرحمة وذلك مؤكد في قول الله تعالى وما أرسلناك إلا رحمة للعالمين هذا عنوان رسالة الكرآن وهذا عنوان دور رسول الله صلى الله عليه وسلم الرحمة للعالمين الرحمة للمسلم ولغيره والرحمة للعربي ولغيره والرحمة للفلسطيني ولغيره هكذا رسالة القرآن وهكذا رسالة رسول الله عليه الصلاة والسلام هكذا رسالتنا رسالة الرحمة فقد قال لنا رسول الله عليه الصلاة والسلام بالحرف الواحد من آذى ذميا فقد آذاني ومعنى الحديث من آذى غير مسلم من أهل الكتاب فقد آذاني لأنها رسالة الرحمة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 202.16,
+   "end": 464.54,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    40,
+    77
+   ],
+   "raw_text": "نجد أن رسول الله عليه الصلاة والسلام قد حافظ على مكدسات الآخرين على بيوت عبادتهم وعلى كتبهم التي يعتمدونها مصدراً دينياً لهم وهذا مؤكد ففي السيرة النبوية في موقف مشهور الرسول عليه الصلاة والسلام وضع نسخ الطورة في حزبة واحدة وأعادها إلى يهود جزيرة العرب في تلك الأيام لأنه كان يعلم أنهم يتعلقون بها هكذا رحمتنا لأن رحمتنا كذلك نجد أن رسول الله عليه الصلاة والسلام كان معتادا في جزء من حياته كان معتادا أن يعود ابنه المريض أي يعود أي يزول المريض كان معتادا أن يدخل بيت ذاك اليهودي وأن يعود ابنه المريض لأنها هكذا الرحمة التي جاء بها الكرآن وجاء بها رسول الله عليه الصلاة والسلام هكذا أداها رسول الله عليه الصلاة والسلام وهكذا ترجمها الخلفاء الراشدون من بعده فهذا عمر بن الخطاب رضي الله عنه يوم أن مر على عجوز يهودي يتسول الناس أخذه مباشرة إلى بيت مال المسلمين راتبا شهريا بسبب عجزه كتأمين له ومنذ تلك اللحظات دخل في التاريخ شيء اسمه تأمين الشيخوخة بدأ برج اليهودي في خلافة أمير المؤمنين عمر وهكذا استمرت الحضارة الإسلامية العربية تتألق برسالة الرحمة رحمة عالمية للأسود والأبيض وللمسلم ولغيره وللعربي ولغيره وللفلسطيني ولغيره حتى ضمت كل شعوب الأرض ما كنا في يوم من الأيام إرهابيين كنا ولازلنا نحن ضحايا الإرهاب نحن ضحايا الإرهاب باسم الدين الذي يمارسه غيرنا نحن ضحايا الإرهاب باسم العنصرية التي يمارسها غيرنا نحن ضحايا الإرهاب باسم الإرهاب الأسود الذي يمارسه غيرنا نعم هذا حالنا اليوم نحن ضحايا بيوتنا تهدم لأنها ضحية الإرهاب أرضنا تصادر لأنها ضحية الإرهاب مقدساتنا تنتهك وتهدم أجزاء منها لأنها ضحية الإرهاب وإلا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 465.4,
+   "end": 780.29,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    78,
+    127
+   ],
+   "raw_text": "دعوني أسأل سؤال صريح واسمعوني جيدا دعوني أسأل سؤال صريح ما هي الحياة التي ستنتج وستحيط بنا عندما تقام على فتوى باسم الدين يقول صاحبها وهو الحخام دوفلي أور حخام كريات أربع يقول بالحرف الواحد في الفتوى ويسمح لوزير الأمن بأن يأمر حتى بتدمير كل غزة هذه فتوى من الذي أصدر هذه الفتوى لسنا نحن نحن ضحايا هذه الفتوى حقام يهودي باسم الدين يصدر هذه الفتوى كيف ستكون الحياة عندما يسمح بإصدار كتب تحمل فتاوي واسم أحد هذه الكتب طورات الملك الذي ألفه حخام يسمى إسحاق شبيرة وحخام آخر اسمه يوسي إيل تسور من مستوطني تسهار في الضفة الغربية يقولون بالحرف الواحد بفتواهم باسم الدين يقولون حتى الأطفال يجوز قتلهم هكذا بالنص أنا أكتبس ولا أزيد يقولون بالحرف الواحد فيجب قتل الرضع إذا ثبت أنهم عندما يكبرون سيشكلون تهديداً لليهود يقولون بالحرف الواحد في هذا الكتاب لا نحتاج إلى قرار دولة من أجل قتل غير اليهود ما جئت بشيء من عندي هذا الآن في كتب تنشر وهذا فتاوي تعلن الآن وتصنع حياة حياة بكل إرهاب هذه الفتاوي تصنع حياة إرهابية ممارسات إرهابية تنكيل وقمع إرهابي بروح هذه الفتاوي أنا لم آتي بشيء من عندي على العكس تماماً عندما نظرت المحكم الإسرائيلي في هذا الكتاب تحديدا الذي وردت فيه هذه الفتاو التي ذكرت كسبا منها لم تعترض المحكم على هذا الكتاب لم تعترض على من كتبه ممن ذكرت أسماؤهم لم تعترض على فحواء بل قالت هذه وجهة نظر أصبح قتل وجهة نظر أصبح تنفيذ حكم الإعدام الميداني في حقي وجهة نظر أصبحت استباحة دمي وجهة نظر أنا لا آتي بشيء من عندي أنا لا آتي بشيء من عندي هذا مكتوب ويمكن لكل واحد منكم أن يراجع الكتاب ماذا ننتظر كيف ستكون الحياة كيف ستكون الحياة أمام هذا الطابور من هذه الفتاوي باسم الدين كيف ستكون الحياة عندما نسمع على سبيل المثال فتوى للحخام منسف ريدمان في عام 2009 بالضبط يقول في جزء من فتوى دمروا مقدساتهم واقتلوا رجالهم ونساءهم وأطفالهم ومواشيهم بالحرف الواحد نحن ضحايا الإرهاب نحن ضحايا فتاوي إرهابي نحن ضحايا حياة أقيمت على الفتاوي الإرهابي كل مكونات حياتنا أصبحت في خطر بسبب هذه الفتاوي الإرهابي وإلا هل",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 781.37,
+   "end": 1071.71,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    128,
+    165
+   ],
+   "raw_text": "هناك من ينكر هل هناك عاقل ينكر أنه منذ بدايات نكبة فلسطين حتى الآن لا تزال مقدساتنا تنتهك أكثر من 1200 مسجد هدمت أيام نكبة فلسطين واستمر الهدم ألاف المقابر مسحت واستمر مسح المقابر مئات الكنائس هدمت واستمر انتهاك حرمة الكنائس من ينكر ذلك؟ من ينكر ذلك؟ هذا يعني أن الانتهاك ليس فردي هذا انتهاك منظم يقوم على إرهاب منظم يقوم على عنصري منظمي يقوم على إرادة منظمي أنا الضحية أنا الضحية حتى الآن أنا الذي أعاني حتى الآن أنا الذي يراك دمي بإسم هذه الفتاوي بكل وضوح أقول الآن لن أدخل في بعد تحليلي بل سأكتبس فقط سأكتبس مما قال الآخر في عام 2015 الماضي القريب علينا قبل أيام انتهى عام 2015 نجد أن سلطة الآثار الإسرائيلية في ذاك العام اعترفت أنها قامت بحفريات في أساسات المسجد الأقصى بالتحديد في الزاوية الجنوبية الغربية في عمق ستة أمطار ووصلت إلى الأساسات التي يقوم عليها المسجد الأقصى وبعد ذلك يقال لنا إذا قلنا الأقصى في خطر أننا إرهابيون من الإرهابي؟ من الإرهابي؟ الله مصلى على سيدنا محمد من الإرهابي؟ هم اعترفوا بالحفريات إذا أنا قلت بعد ذلك الأقصى في خطر أصبح أنا الإرهابي من الإرهابي الذي يحفر في أساسات المسجد الأقصى أم الذي ينبه على الخطر الذي وقع المسجد الأقصى أي معادل متناقضة أي معادل بائس تافهة تحول الضحي إلى متهم وتعطي الشرعية للمجرم أن يواصل جريمته لازلت أكد وأقول نحن ضحايا الإرهاب يا إخواننا يا أخواتنا من ينكر في كل الفضائيات الدنيا باللغة العربية والعبرية وكل لغات الدنيا من ينكر أنه في عام 2015 بالبث المباشر بثت فضائيات الدنيا كيف كانت اكتحامات الاحتلال الإسرائيلي للمسجد الأقصى تتسبب بحرائق في المسجد الأقصى أحرق سجاد المسجد الأقصى كسرت أبواب من المسجد الأقصى كسرت نوافذ تاريخية من المسجد الأقصى خلال عام 2015 بعد ذلك إذا كنا الأقصى في خطر نصبح نحن محرضون أي كول صفيق منحط هذا الكول نحن ضحايا الإرهاب أقصانا ضحية للمسجد الأقصى المبارك والإرهاب أقصانا ضحية للاحتلال الإسرائيلي ضحية لإرهاب الاحتلال الإسرائيلي خلال",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 1072.7,
+   "end": 1286.18,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    166,
+    198
+   ],
+   "raw_text": "هذا الأسبوع وقع الاعتداء على مكبر الطاسو ما جريمة أموات مكبر الطاسو ما جريمة المقابر فيها ألا تدعوهم يعيشون في سكون كبورهم وهدوء آخرتهم لماذا يجب أن يقتل الإنسان مرتين يقتل في الدنيا ويقتل وهو في قبره ما الذي ارتكبوا هذا الميت حتى يقع عليه هذا الضمار لماذا باسم ماذا باسم ماذا ما الذي يحدث ماذا يجري الآن نحن ضحايا كأحياء نحن ضحايا كأموات بيوتنا ضحايا مقابرنا ضحايا المساجد ضحايا الكنائس ضحايا في كل هذا الإرهاب الذي لا يزال يقع علينا حتى الآن في هذا الأسبوع بالضبط وكلنا الحمد لله نهتم بأمور الواقع الذي يحيط بنا لا شك في هذا الأسبوع تماما تم الاعتداء على مصلى مصلى مسجد صغير في كلية هداسة في الكدس تم ضرب بعض المصلين وتم تمزيك المصاحف فما الذي يحدث؟ ماذا يحدث الآن؟ ماذا يجري؟ ثم ماذا خلال عام 2015؟ ولازلت أذكر الحدث جيدا خلال عام 2015 أول يوم من رمضان الكريم تم الاعتداء على كنيسة الطابغة في طبرية ووقفنا على مأساة ذاك الاعتداء وكنا صائمين قبيل أذان المغرب ما قبل الإفطار بدقائق ما الدافع؟ الآن سلسلة الاعتداءات التي تتم على كثير من المقدسات المسيحية تحديدا في الكرسي المباركي لماذا؟ لماذا؟ من يعطينا تفسير في تصوره؟ ما تحدثت عنه من هذه الفتاوي باسم الدين وهي فتاوي إرهابي بامتياز هي التي بدأت تعكس وجودها وتأثيرها على تفكير وسلوك كطاع واسع من المؤسس الإسرائيلي وكطاع واسع من الاحتلال الإسرائيلي وكطاع واسع من الأذرع الأمني الإسرائيلي الواقع يقول ذلك الواقع يقول ذلك يا إخواننا نحن",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 1287.33,
+   "end": 1506.86,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    199,
+    236
+   ],
+   "raw_text": "الآن نشهد من حولنا انتفاضة الكدس حتى الآن 159 شهيد من ضمنهم 27 شهيد من الأطفال معظمهم كتلوا على قاعدة تنفيذ الحكم الإعدام الميداني وهم في الشوارع او على اعتاب بيوتهم امتد حكم الاعدام الميدان امتد الى قتل الشهيد خير الدين في كفري كنة وامتد حكم الاعدام الميدان الى قتل الشهيد سام الجعار وسام الزيادن في راهر اجواء كلها حولتنا الى ضحايا مطاردين من لكم الطعامنا إلى وسادة النوم التي ننام عليها في آخر الليل صبحنا مطاردين في عام 2015 تم هدم 1200 بيت في النقب بالحجة التقليدية التي تبرر جريمة الهدم أنها بيوت غير مرخصة وكل الاستيطان في الضفة الغربية غير مرخص وكل الاستيطان في الكدس المبارك غير مرخص لا نرى له حدا بل نرى له زيادة لا نرى له هدما بل نرى له دعما إلا نحن الضحايا تهدم بيوتنا هكذا بجرة قلم اللهم صل على سيدنا محمد تهدم تهدم بيوتنا هكذا بجرة قلم إخواننا هذا هو الواقع الذي يحيط بنا هذا هو الواقع الذي للأسف يزداد الإرهاب فيه إرهابا وينكل بالضحية الذين هم نحن أكثر وأكثر يوم بعد يوم المشاهد كثيرة إن الله مع الصابرين إن شاء الله إن شاء الله الضحايا كثيرة والشواهد كثيرة ولكن دعوني أقول أيها الإخوة والأخوات",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 1507.89,
+   "end": 1762.67,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    237,
+    266
+   ],
+   "raw_text": "دعوني أقول في هذا الظرف أدعو أهلنا في يافا وأدعو أهلنا في كل الداخل الفلسطيني في النقب وفي المثلث وفي الجليل فعلا كما قال الأخ الكريم على قلب رجل واحد أن نكون جسدا واحدا إذا اشتكى منه عضو تداعى له سائر الجسد بالصهر والحمى أدعو جميع أهلنا أدعو كل مجتمعنا الفلسطيني بكل مكوناته الدينية من المسلمين والمسيحيين والدروز بكل مكوناته السياسية على اختلاف كل أحزابه وحركاته السياسية أن نكون في وحدة حاضر ووحدة مصير لأننا بتنا في دائرة هذا الخطر الذي أعطيت نماذج عنه نحن بأمس الحاجة أن نشيع فيما بيننا وحدة الموقف والمصير نحن في أمس الحاجة أن نشيع فيما بيننا وحدة التكاتف والتعاون نحن في أمس الحاجة أن نشيع فيما بيننا وحدة الطراحم والتسامح نحن في أمس الحاجة أن نشيع فيما بيننا أن نحفظ بيوتنا وأن نحرص على حفظها وعلى حفظ دمائنا وعلى حفظ أرواحنا وأن نقول نعم لكل القيم التي تحدثت عنها ولا وألف لا لكل وساوي الشياطين الإنس والجن التي تحاول أن تشيع بيننا فتنة هنا وفتنة هناك نحن بأمس الحاجة إلى كل هذه الأصول يجب أن نتشبث بها وأن نعض عليها بأسناننا وأن نحيا وأن نموت عليها لأننا لازلنا في دائرة هذا الخطر يجب نؤكد على أثر كل ما قلت أن معادلتنا مع يافا ومع حيفا ومع عكا ومع اللد الرملي ومع النقب والمثلث والجليل معادلتنا مع كل أرضنا معادلتنا مع كل بيوتنا أعلناها لسنا نادمين عليها لن نتراجع عن هذه المعادلة قلنا ولا زلنا نقول قلنا ولا زلنا نقول نحن مع أرضنا في الدائرة التي تحدثت عنها نحن مع أرضنا إما أن نعيش عليها سعداء أو أن ندفن فيها شهداء إما أن نعيش عليها كرماء أو أن ندفن فيها أوفياء لا يمكن لأي إرهاب لأي عنصري لأي ظلم أن ينجح في يوم من الأيام أن يدفعني أن أرحل عن يافا أو أن أرحل عن أم الفهم أو أن أرحل عن أي بيت من مجتمعنا الفلسطيني في الداخل الفلسطيني قضية محسومة وعلى هذا سنبقى حتى نلقى الله سبحانه وتعالى",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 1763.35,
+   "end": 2068.47,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    267,
+    299
+   ],
+   "raw_text": "بالمناسبة معادلتنا مع المسجد الأقصى كذلك واضحة قلناها لسنا نديمين عليها بل نصر عليها ويوم بعد يوم تقوى في ضمائرنا وتتعزز في قلوبنا وتدفعنا أن نكون منسجمين معها انسجام مصيري قلناها ولازلنا نقولها معادلتنا مع المسجد الأقصى أكدناها في جمل واضحة وقلنا بالروح بالدم نفديك يا أقصى أخيرا معادلتنا مع الاحتلال الإسرائيلي ومع الإرهاب الإسرائيلي ومع الظلم الإسرائيلي أيضا واضحة من طبيعة أرضنا التي نعيش عليها والتي نصلي عليها الآن من طبيعة هذه الأرض هناك قاعدة تمتد مع كل التاريخ لا تخطئ لا تتغير لا تتأخر لها موعد محدد أجل معلوم عند الله هذه المعادلة تقول بشكل واضح بسيط جدا هذه المعادلة تقول عن الأرض التي ولدنا فيها وسنموت فيها وسنلقى الله منها هذه الكاعدة تقول بكل بساطة بيت المقدس لا يعمر فيه ظالم لذلك أيها الإخوة نحن انتأذين اليوم من الاحتلال الإسرائيلي فالاحتلال الإسرائيلي إلى زوال إن تأذينا اليوم من الإرهاب الإسرائيلي فالإرهاب الإسرائيلي إلى زوال إن تأذينا اليوم من العنصرية الإسرائيلية فالعنصرية الإسرائيلية إلى زوال وسنبقى هنا إن شاء الله نواصل دوراً قام به آباؤنا وقام به أجدادنا وقام به سلفنا الصالح وقام به خلفنا الصالح سنواصل هذا الدور وسننكله أمانة إلى أولادنا وسننكله أمانة إلى أحفادنا وإلى من بعدهم هكذا موقفنا لا تفاوض عليه لا نقاش عليه لا نقيل لن نستقيل عن هذا الدور حتى نلقى الله سبحانه وتعالى لذلك بإذن الله رب العالمين نحن أيها الإخوة نؤكد الموقف المسؤول الذي تحلت به الهيئة الإسلامية في مدينة يافا عندما دعت إلى معسكر صيانة لمكبر الطاصو بتاريخ 62 نحن ندعم هذا الموقف المسؤول ونحن إن شاء الله سنكون بما نملك من إمكانيات عمل من أدوات عمل من تطوع أيدي كثير بالمئات وقد يكون أكثر قد نقول بالآلاف نحن مع هذا الموقف للهيئة الإسلامية في يافا إن شاء الله جملة أخيرة أقوله يا أهلنا في يافا أنتم بيتنا بكل من فيه من الأهل على اختلاف انتماءاتهم الدينية والسياسية بيوتكم أسرتكم حاضركم مستقبلكم هو عنوان كبير لنا سنحرص عليه إن شاء الله حتى نلقى الله سبحانه وتعالى أسأل الله لي ولكم أن يكرمنا الله العظيم لنكون جزءا ممن تحدث عنهم رسول الله صلى الله عليه وسلم عندما قال لنا في الحديث الشريف لا تزال طائفة من أمتي على الحق ظاهرين لعدوهم قاهرين لا يضرهم من خالفهم أو خذلهم حتى يأتي أمر الله قالوا أين هم يا رسول الله قال في بيت المقدس وأكناف بيت المقدس غفر الله لي ولكم صلوا على رسول الله عليه الصلاة والسلام ادعوا الله وأنتم موكنون بالإجابة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 2081.97,
+   "end": 2217.89,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    300,
+    313
+   ],
+   "raw_text": "الحمد لله رب العالمين والصلاة والسلام على سيد المرسلين سيدنا محمد صلى الله عليه وسلم أشهد أن لا إله إلا الله وأشهد أن محمداً عبده ورسوله أما بعد فهي جملة أخيرة سأختم بها حديثي اعلموا وليعلم غيرنا أننا نحرص على كرامة الأحياء وعلى كرامة الأموات المس بكرامة أمواتنا كالمس بكرامة أحيائنا المس بكبور أمواتنا كالمس ببيوت أحيائنا المس بأجساد الأموات كالمس بأجساد الأحياء المس بعرض الأموات كالمس بعرض الأحياء وفي ذلك يقول لنا الرسول عليه الصلاة والسلام إذاء الميت كإذاء الحي إذاء الميت كإذاء الحي الاعتداء الذي وقع على مكبر الطاصو هو اعتداء علينا جميعا بدون استثناء من هذه الرؤية ندرك ما حدث ونستنكر ما حدث ويجب أن نقوم بإزالة كل الأذى الذي حدث نعم باختصار ولا أضيف على هذه الكلمات لذلك هلموا بجماهيركم إخوة واخوات من يافا ومن كل الداخل الفلسطيني هلموا بجماهيركم منذ الصباح بتاريخ 6-2 إلى معسكر الهيئة الإسلامية لصيانة مكبر الطاسو وما علمته أنهم كرروا أيضا صيانة مكبر الكزخانة وما علمته أنهم قرروا صيانة المكبرة المسيحية المجاورة لمكبرة الكزخانة فكلنا جنود منذ الآن لهذا المعسكر القادم إن شاء الله تعالى",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 2219.04,
+   "end": 2345.42,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    314,
+    324
+   ],
+   "raw_text": "اللهم صلي على سيدنا محمد وعلى آل سيدنا محمد كما صليت على سيدنا إبراهيم وعلى آل سيدنا إبراهيم وبارك على سيدنا محمد وعلى آل سيدنا محمد كما باركت على سيدنا إبراهيم وعلى أهل سيدنا إبراهيم في العالمين إنك حميد مجيد اللهم اغفر لنا ذنوبنا اللهم كفر عنا سيئاتنا اللهم توفنا مع الأبرار اللهم يسر عصرنا اللهم فرج كربنا اللهم انصلنا على من ظلمنا اللهم ارحم أحياءنا وارحم أمواتنا اللهم ارحم أيتامنا اللهم ارحم أراملنا اللهم ارحم جرحانا اللهم ارحم غرباءنا اللهم احفظ بيوتنا علينا واحفظ أرضنا علينا واحفظ مكدساتنا علينا يا رب العالمين يا الله اللهم اجعلنا في مدينة يافا بيتا واحدا وأسرة واحدة وهم واحدا وألم واحدا وأمل واحدا يا رب العالمين يا الله اللهم اجعلنا في كل الداخل الفلسطيني جسدا واحدا على على قلب رجل واحد يا رب العالمين يا الله اللهم فرج كربة كل مقدساتنا في يافة وفي سائر بلادنا يا رب العالمين يا الله اللهم ارفع عنها يد الهدم ويد انتهاكها ويد هدمها يا رب العالمين يا الله اللهم احفظ لنا المسجد الأقصى واحفظ لنا الكدسة المباركة واحفظ لشعبنا الفلسطيني حقه ومطلبه يا رب العالمين وكلله بإقامة دولة فلسطين يا رب العالمين يا الله وعاصمتها الكدس المباركة اللهم يا رب العالمين اجعل من رسالتنا رحمة للعالمين واجعل من دورنا رحمة للعالمين لكل الدنيا يا رب العالمين يا الله اللهم استجب دعاءنا اللهم آمين وصل اللهم على سيدنا محمد وعلى آله وصحبه وسلم وكم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 1,
+   "evidence": "الرحمة للمسلم ولغيره والرحمة للعربي ولغيره والرحمة للفلسطيني ولغيره",
+   "issue": "religion-dawa",
+   "position": "The message of the Quran, of the Prophet and 'our message' is mercy for Muslims and non-Muslims, Arabs and non-Arabs, Palestinians and others alike.",
+   "stance": "unqualified",
+   "reason": "Quran 21:107 ('We sent you only as a mercy to the worlds'); later: the Prophet protected non-Muslims' places of worship and scriptures, Umar granted a pension to an old Jewish beggar.",
+   "condition_or_uncertainty": "«سأجتهد أن أقدم نصيحة» (framed as advice)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 2,
+   "evidence": "ما كنا في يوم من الأيام إرهابيين كنا ولازلنا نحن ضحايا الإرهاب",
+   "issue": "other",
+   "position": "Rejects the 'terrorist' label: Muslims/Palestinians were never terrorists and are victims of terrorism practised by others in the name of religion and racism; homes demolished, land confiscated, holy places violated.",
+   "stance": "rejects",
+   "reason": "Islamic civilisation's record of universal mercy; present demolitions and confiscations.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Possibly an implicit answer to the terrorism grounds of the November 2015 ban, but the ban is not mentioned."
+  },
+  {
+   "turn": 3,
+   "evidence": "يقول بالحرف الواحد في الفتوى ويسمح لوزير الأمن بأن يأمر حتى بتدمير كل غزة",
+   "issue": "gaza-resistance",
+   "position": "Reports a ruling by Rabbi Dov Lior of Kiryat Arba permitting the defence minister to order the destruction of all of Gaza.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Rabbi Dov Lior",
+   "prompted": "no",
+   "alt_reading": "Could be coded other (Jewish religious rulings)."
+  },
+  {
+   "turn": 3,
+   "evidence": "يقولون بالحرف الواحد فيجب قتل الرضع إذا ثبت أنهم عندما يكبرون سيشكلون تهديداً لليهود",
+   "issue": "other",
+   "position": "Reports that the book 'Torat HaMelech' (Yitzhak Shapira, Yosef Elitzur of Yitzhar) permits killing infants who would grow up to threaten Jews, and says no state decision is needed to kill non-Jews.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "«أنا أكتبس ولا أزيد» (I quote, adding nothing)",
+   "whose_view": "authors of Torat HaMelech (Rabbis Shapira and Elitzur)",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "لم تعترض المحكم على هذا الكتاب لم تعترض على من كتبه ممن ذكرت أسماؤهم لم تعترض على فحواء بل قالت هذه وجهة نظر",
+   "issue": "other",
+   "position": "The Israeli court did not object to the book, its authors or its content, calling it 'a point of view'; thus killing and the permissibility of 'my blood' became a point of view.",
+   "stance": "unqualified",
+   "reason": "It is written; anyone can check the book.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "'استباحة دمي' may be personal (himself) or collective (Palestinians)."
+  },
+  {
+   "turn": 4,
+   "evidence": "هذا يعني أن الانتهاك ليس فردي هذا انتهاك منظم يقوم على إرهاب منظم",
+   "issue": "aqsa",
+   "position": "Since the Nakba more than 1,200 mosques and hundreds of churches were destroyed and thousands of graves erased, and this continues; the violation is organised, not individual.",
+   "stance": "unqualified",
+   "reason": "The scale and continuity of destruction of holy sites since 1948.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Concerns holy sites inside Israel generally rather than Al-Aqsa."
+  },
+  {
+   "turn": 4,
+   "evidence": "سلطة الآثار الإسرائيلية في ذاك العام اعترفت أنها قامت بحفريات في أساسات المسجد الأقصى",
+   "issue": "aqsa",
+   "position": "In 2015 the Israel Antiquities Authority admitted excavating six metres deep at the south-west corner down to Al-Aqsa's foundations; so 'Al-Aqsa is in danger' is a statement of fact.",
+   "stance": "unqualified",
+   "reason": "The Authority's own admission («لن أدخل في بعد تحليلي بل سأكتبس فقط»).",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 4,
+   "evidence": "وبعد ذلك يقال لنا إذا قلنا الأقصى في خطر أننا إرهابيون",
+   "issue": "aqsa",
+   "position": "Reports the charge that saying 'Al-Aqsa is in danger' makes one a terrorist/inciter, and rejects it as an equation that turns the victim into the accused.",
+   "stance": "reported",
+   "reason": "Those who dig under Al-Aqsa, not those who warn, are the terrorists.",
+   "condition_or_uncertainty": "",
+   "whose_view": "unnamed accusers («يقال لنا»)",
+   "prompted": "no",
+   "alt_reading": "Could be coded ban-persecution: 'Al-Aqsa is in danger' was the banned movement's slogan, but the ban is not named."
+  },
+  {
+   "turn": 5,
+   "evidence": "هذا الأسبوع وقع الاعتداء على مكبر الطاسو ما جريمة أموات مكبر الطاسو",
+   "issue": "aqsa",
+   "position": "Condemns this week's attack on Jaffa's Taso cemetery and the attack on a prayer room at Hadassah in Jerusalem: Palestinians are victims living and dead.",
+   "stance": "unqualified",
+   "reason": "The dead have committed no crime; a person should not be 'killed twice'.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Holy sites/cemeteries inside Israel; not Al-Aqsa itself."
+  },
+  {
+   "turn": 5,
+   "evidence": "الآن سلسلة الاعتداءات التي تتم على كثير من المقدسات المسيحية",
+   "issue": "aqsa",
+   "position": "Christian holy sites are also under a series of attacks (e.g. the Tabgha church arson on the first day of Ramadan 2015).",
+   "stance": "unqualified",
+   "reason": "Attributed to the same rabbinic 'terrorist fatwas'.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 5,
+   "evidence": "التي بدأت تعكس وجودها وتأثيرها على تفكير وسلوك كطاع واسع من المؤسس الإسرائيلي وكطاع واسع من الاحتلال الإسرائيلي",
+   "issue": "other",
+   "position": "These rabbinic rulings now shape the thinking and behaviour of broad sectors of the Israeli establishment, the occupation and the security services.",
+   "stance": "unqualified",
+   "reason": "«الواقع يقول ذلك» (reality shows it): the pattern of attacks on holy sites.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 6,
+   "evidence": "معظمهم كتلوا على قاعدة تنفيذ الحكم الإعدام الميداني وهم في الشوارع",
+   "issue": "gaza-resistance",
+   "position": "Most of the 159 Palestinians (27 children) killed in the Jerusalem intifada were killed by 'field executions' in the streets or at their doorsteps.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 6,
+   "evidence": "امتد حكم الاعدام الميدان امتد الى قتل الشهيد خير الدين في كفري كنة",
+   "issue": "violence-crime",
+   "position": "The same 'field execution' practice extended to police killings of Arab citizens inside Israel (Kheir al-Din Hamdan in Kafr Kanna, Sami al-Jaar and Sami al-Ziadna in Rahat).",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 6,
+   "evidence": "عام 2015 تم هدم 1200 بيت في النقب",
+   "issue": "other",
+   "position": "1,200 homes were demolished in the Negev in 2015 as 'unlicensed', while all settlement in the West Bank and Jerusalem is unlicensed yet supported (double standard).",
+   "stance": "unqualified",
+   "reason": "Comparison with unlicensed but state-supported settlements.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 7,
+   "evidence": "أدعو كل مجتمعنا الفلسطيني بكل مكوناته الدينية من المسلمين والمسيحيين والدروز بكل مكوناته السياسية",
+   "issue": "identity",
+   "position": "Calls on all of Palestinian society inside Israel — Muslims, Christians, Druze, and all parties and movements — to be one body with a shared present and destiny.",
+   "stance": "unqualified",
+   "reason": "«لأننا بتنا في دائرة هذا الخطر» (we are all now within this danger).",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded self-reliance (collective internal unity)."
+  },
+  {
+   "turn": 7,
+   "evidence": "ولا وألف لا لكل وساوي الشياطين الإنس والجن التي تحاول أن تشيع بيننا فتنة هنا وفتنة هناك",
+   "issue": "violence-crime",
+   "position": "Urges protecting homes, blood and lives within the community and rejecting those who sow strife (fitna) among us.",
+   "stance": "unqualified",
+   "reason": "The external danger described.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "'Fitna' may mean political/sectarian division rather than crime; the instigators are not named."
+  },
+  {
+   "turn": 7,
+   "evidence": "أعلناها لسنا نادمين عليها لن نتراجع عن هذه المعادلة",
+   "issue": "identity",
+   "position": "Reaffirms, without regret, the 'equation' with the land: live on it with dignity or be buried in it; no terror, racism or injustice will make him leave Jaffa, Umm al-Fahm or any home.",
+   "stance": "unqualified",
+   "reason": "none stated («قضية محسومة» — a settled matter)",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 8,
+   "evidence": "قلناها ولازلنا نقولها معادلتنا مع المسجد الأقصى أكدناها في جمل واضحة وقلنا بالروح بالدم نفديك يا أقصى",
+   "issue": "aqsa",
+   "position": "Reaffirms the movement's Al-Aqsa position and slogan 'with spirit and blood we redeem you, O Aqsa', saying 'we do not regret it, we insist on it'.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Implicit post-ban reaffirmation ('we said it and still say it'); the ban is not named."
+  },
+  {
+   "turn": 8,
+   "evidence": "لذلك أيها الإخوة نحن انتأذين اليوم من الاحتلال الإسرائيلي فالاحتلال الإسرائيلي إلى زوال",
+   "issue": "eschatology",
+   "position": "Israeli occupation, terrorism and racism are destined to vanish; 'we will remain here', continuing the forefathers' role, which is non-negotiable and will not be resigned.",
+   "stance": "unqualified",
+   "reason": "A fixed historical/divine rule: «بيت المقدس لا يعمر فيه ظالم» (no oppressor endures in Bayt al-Maqdis).",
+   "condition_or_uncertainty": "«إن شاء الله» (formulaic, next sentence)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 8,
+   "evidence": "عندما دعت إلى معسكر صيانة لمكبر الطاصو بتاريخ 62 نحن ندعم هذا الموقف",
+   "issue": "self-reliance",
+   "position": "Backs the Jaffa Islamic Council's volunteer camp (6 Feb) to restore the Taso cemetery and pledges hundreds or thousands of volunteers; repeated in the second sermon as a call to come en masse.",
+   "stance": "unqualified",
+   "reason": "Harming the dead is like harming the living (hadith); the attack is an attack on all.",
+   "condition_or_uncertainty": "«قد يكون أكثر قد نقول بالآلاف» (perhaps thousands)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  }
+ ]
+}

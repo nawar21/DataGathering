@@ -1,0 +1,168 @@
+person,year,format,outlet,candidates,distinct_appearances,with_playable_audio,minutes_machine_transcribed,minutes_human_verified,status
+raed-salah,2014,interview,MİRASIMIZ KUDÜS DERNEĞİ,4,4,4,0,0,found
+raed-salah,2014,interview,RadioMsaken RM,1,1,1,0,0,found
+raed-salah,2014,interview,التلفزيون الأردني Jordan TV,1,1,1,0,0,found
+raed-salah,2014,interview,Abdulhadi Yaseen,1,1,1,0,0,found
+raed-salah,2014,interview,iaqsa.com,1,1,0,0,0,found but unavailable
+raed-salah,2014,interview,فلسطينيو48 | Pls48.net,1,1,1,0,0,found
+raed-salah,2014,interview,yaser abu ajaj,1,1,1,0,0,found
+raed-salah,2014,interview,Al Jazeera Mubasher قناة الجزيرة مباشر,2,2,2,0,0,found
+raed-salah,2014,interview,arabTV تلفزيون العرب نت,1,1,1,0,0,found
+raed-salah,2014,interview,pls48.net,2,2,0,0,0,found but unavailable
+raed-salah,2014,interview,mjdna الاعلامي محاسن ناصر,1,1,1,0,0,found
+raed-salah,2014,interview,Aljazeera Mubasher,1,1,1,0,0,found
+raed-salah,2014,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2014,speech / lecture,bmt Taha,1,1,1,0,0,found
+raed-salah,2015,interview,pls48.net,4,4,0,0,0,found but unavailable
+raed-salah,2015,interview,iaqsa.com,3,3,0,0,0,found but unavailable
+raed-salah,2015,interview,Aljazeera Mubasher,1,1,1,52,0,found
+raed-salah,2015,interview,أم الفحم الإسم الحركي لفلسطين,1,1,1,0,0,found
+raed-salah,2015,interview,Elwatandz.tv,1,1,1,0,0,found
+raed-salah,2015,interview,eqraa.com,1,1,0,0,0,found but unavailable
+raed-salah,2015,interview,Al Jazeera,2,1,1,0,0,found
+raed-salah,2015,interview,أورينت نيوز - Orient ,1,1,1,0,0,found
+raed-salah,2015,sermon,Q PRESS,1,1,1,56,0,found
+raed-salah,2015,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2016,interview,التلفزيون الأردني Jordan TV,2,1,1,12,0,found
+raed-salah,2016,interview,iaqsa.com,1,1,0,0,0,found but unavailable
+raed-salah,2016,interview,Al Jazeera Net,1,1,0,0,0,found but unavailable
+raed-salah,2016,interview,فلسطينيو48 | Pls48.net,1,1,1,0,0,found
+raed-salah,2016,interview,pls48.net,1,1,0,0,0,found but unavailable
+raed-salah,2016,interview,Abderrazek Larbi,1,1,1,63,0,found
+raed-salah,2016,sermon,Q PRESS,1,1,1,39,0,found
+raed-salah,2016,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2017,interview,AlJazeera Arabic  قناة الجزيرة,2,2,2,99,0,found
+raed-salah,2017,interview,Aljazeera Mubasher,1,1,1,24,0,found
+raed-salah,2017,interview,Radio Ashams,1,1,0,0,0,found but unavailable
+raed-salah,2017,interview,Al Jazeera,1,1,0,0,0,found but unavailable
+raed-salah,2017,interview,,1,1,1,0,0,found
+raed-salah,2017,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2017,speech / lecture,Aljazeera Mubasher,4,4,4,0,0,found
+raed-salah,2018,interview,,0,0,0,0,0,"searched, no hit"
+raed-salah,2018,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2018,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2019,interview,محطة ميس الريم ابو شقرة Tv,1,1,1,0,0,found
+raed-salah,2019,interview,القناة التاسعة,1,1,1,14,0,found
+raed-salah,2019,interview,Al Hiwar TV قناة الحوار,1,1,1,0,0,found
+raed-salah,2019,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2019,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2020,interview,alsahel TV,1,1,1,55,0,found
+raed-salah,2020,interview,موقع موطني 48,2,1,1,35,0,found
+raed-salah,2020,interview,وكالة أنباء تركيا,1,1,1,22,0,found
+raed-salah,2020,interview,Husna FM إذاعة حسنى,1,1,1,25,0,found
+raed-salah,2020,interview,عرب 48 | Arab48,1,1,1,40,0,found
+raed-salah,2020,interview,yaffa48,4,4,4,0,0,found
+raed-salah,2020,interview,Mawteni48 (aired also on Watan; TRT Arabi; Yarmouk; Al-Haqiqa per article),1,1,0,0,0,found but unavailable
+raed-salah,2020,interview,Islamicjerusalem,1,1,1,88,0,found
+raed-salah,2020,interview,Ahmed Mansour - أحمد منصور,2,1,1,49,0,found
+raed-salah,2020,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2020,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2021,interview,kidam center,1,1,1,0,0,found
+raed-salah,2021,interview,Juman Abu Arafeh,1,1,1,0,0,found
+raed-salah,2021,interview,Anadolu Agency,1,1,0,0,0,found but unavailable
+raed-salah,2021,interview,Arab TV (تلفزيون العرب),1,1,0,0,0,found but unavailable
+raed-salah,2021,interview,Dorar TV - قناة درر الفضائية,4,2,2,0,0,found
+raed-salah,2021,interview,Telal News,1,1,1,54,0,found
+raed-salah,2021,interview,Syria TV تلفزيون سوريا,2,2,2,27,0,found
+raed-salah,2021,interview,yaffa48,1,1,1,13,0,found
+raed-salah,2021,interview,Al Jazeera,2,1,1,49,0,found
+raed-salah,2021,interview,موقع موطني 48,1,1,1,0,0,found
+raed-salah,2021,interview,شبكة قدس الاخبارية,1,1,1,42,0,found
+raed-salah,2021,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2021,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2022,interview,Yarmouk TV,1,1,0,0,0,found but unavailable
+raed-salah,2022,interview,Al Jazeera Mubasher,1,1,0,0,0,found but unavailable
+raed-salah,2022,interview,Mekameleen TV — قناة مكملين الفضائية,1,1,1,0,0,found
+raed-salah,2022,interview,موقع موطني 48,5,3,3,89,0,found
+raed-salah,2022,interview,الجرمق الإخباري ,1,1,1,0,0,found
+raed-salah,2022,interview,wazcam news24,2,2,2,0,0,found
+raed-salah,2022,interview,‫كل العرب (‪alarab.com‬‏)‬‎,1,1,1,0,0,found
+raed-salah,2022,interview,Hala TV,1,1,1,0,0,found
+raed-salah,2022,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2022,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2023,interview,موقع موطني 48,57,49,49,2628,0,found
+raed-salah,2023,interview,Al Jazeera,2,1,1,52,0,found
+raed-salah,2023,interview,Hala TV,1,1,1,0,0,found
+raed-salah,2023,sermon,موقع موطني 48,1,1,1,14,0,found
+raed-salah,2023,speech / lecture,موقع موطني 48,1,1,1,90,0,found
+raed-salah,2024,interview,موقع موطني 48,31,26,26,1502,0,found
+raed-salah,2024,interview,Ahmed Mansour - أحمد منصور,1,1,1,0,0,found
+raed-salah,2024,interview,سهاد كبها_ مديرة مؤسسة تنوير,1,1,1,0,0,found
+raed-salah,2024,interview,Atheer - أثير,1,1,1,0,0,found
+raed-salah,2024,interview,بودكاست اللًّبِيب,1,1,1,0,0,found
+raed-salah,2024,interview,عربي TRT,1,1,1,0,0,found
+raed-salah,2024,interview,منير الوحيدي اللد  mino wahidi,1,1,1,0,0,found
+raed-salah,2024,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2024,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2025,interview,موقع موطني 48,19,14,14,657,0,found
+raed-salah,2025,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2025,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2026,interview,موقع موطني 48,4,4,4,52,0,found
+raed-salah,2026,interview,أمة الأحرار,1,1,1,16,0,found
+raed-salah,2026,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+raed-salah,2026,speech / lecture,موقع موطني 48,9,7,7,0,0,found
+kamal-khatib,2014,interview,Sliman Khader,1,1,1,0,0,found
+kamal-khatib,2014,interview,raddarsite,1,1,1,0,0,found
+kamal-khatib,2014,interview,pls48.net,3,3,0,0,0,found but unavailable
+kamal-khatib,2014,interview,PA TV,1,1,0,0,0,found but unavailable
+kamal-khatib,2014,interview,فلسطينيو48 | Pls48.net,1,1,1,0,0,found
+kamal-khatib,2014,interview,Ashams - الشمس,1,1,1,0,0,found
+kamal-khatib,2014,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2014,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2015,interview,i24NEWS Arabic,1,1,1,0,0,found
+kamal-khatib,2015,interview,i24NEWS English,1,1,1,0,0,found
+kamal-khatib,2015,interview,pls48.net,5,5,0,0,0,found but unavailable
+kamal-khatib,2015,interview,iaqsa.com,1,1,0,0,0,found but unavailable
+kamal-khatib,2015,interview,eqraa.com,1,1,0,0,0,found but unavailable
+kamal-khatib,2015,interview,Gbkfyk Vjffnfd,1,1,1,0,0,found
+kamal-khatib,2015,sermon,Kamal Khateb,1,1,1,34,0,found
+kamal-khatib,2015,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2016,interview,Anadolu Agency,1,1,0,0,0,found but unavailable
+kamal-khatib,2016,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2016,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2017,interview,Al Hiwar TV قناة الحوار,1,1,1,8,0,found
+kamal-khatib,2017,interview,Channel 9 (Israeli Russian-language TV per Mawteni48),1,1,0,0,0,found but unavailable
+kamal-khatib,2017,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2017,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2018,interview,Al Jazeera Mubasher,1,1,1,0,0,found
+kamal-khatib,2018,interview,Al Jazeera Midan,1,1,0,0,0,found but unavailable
+kamal-khatib,2018,sermon,Kamal Khateb,1,1,1,32,0,found
+kamal-khatib,2018,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2019,interview,Aljazeera Mubasher,1,1,1,14,0,found
+kamal-khatib,2019,interview,Al Jazeera,4,1,1,49,0,found
+kamal-khatib,2019,interview,القناة التاسعة,1,1,1,14,0,found
+kamal-khatib,2019,interview,Kamal Khateb,1,1,1,42,0,found
+kamal-khatib,2019,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2019,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2020,interview,Arabi21,2,2,0,0,0,found but unavailable
+kamal-khatib,2020,interview,Kamal Khateb,1,1,1,64,0,found
+kamal-khatib,2020,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2020,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2021,interview,نبض الإخوان,1,1,1,0,0,found
+kamal-khatib,2021,interview,Al Jazeera Net,1,1,0,0,0,found but unavailable
+kamal-khatib,2021,interview,Fuad Mousa,1,1,1,0,0,found
+kamal-khatib,2021,interview,Al Jazeera,2,1,1,49,0,found
+kamal-khatib,2021,interview,طريق الاسلام,2,1,1,0,0,found
+kamal-khatib,2021,interview,Kamal Khateb,3,2,2,50,0,found
+kamal-khatib,2021,sermon,اقتباسـاتْ Quotes,1,1,1,0,0,found
+kamal-khatib,2021,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2022,interview,موقع موطني 48,31,15,15,119,0,found
+kamal-khatib,2022,interview,Kamal Khateb,15,9,9,187,0,found
+kamal-khatib,2022,interview,قناة حلب اليوم Halab Today TV,1,1,1,0,0,found
+kamal-khatib,2022,interview,فوازيات . فواز مهنى حسين . حرفيش ،,1,1,1,0,0,found
+kamal-khatib,2022,interview,wazcam news24,1,1,1,0,0,found
+kamal-khatib,2022,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2022,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2023,interview,موقع موطني 48,1,1,1,3,0,found
+kamal-khatib,2023,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2023,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2024,interview,موقع موطني 48,1,1,1,3,0,found
+kamal-khatib,2024,sermon,Kamal Khateb,1,1,1,35,0,found
+kamal-khatib,2024,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2025,interview,,0,0,0,0,0,"searched, no hit"
+kamal-khatib,2025,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2025,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2026,interview,الجرمق الإخباري ,1,1,1,0,0,found
+kamal-khatib,2026,interview,موقع موطني 48,1,1,1,31,0,found
+kamal-khatib,2026,sermon,,0,0,0,0,0,not searched in this pass (see corpus own-words)
+kamal-khatib,2026,speech / lecture,,0,0,0,0,0,not searched in this pass (see corpus own-words)

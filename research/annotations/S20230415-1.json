@@ -1,0 +1,1345 @@
+{
+ "appearance_id": "S20230415-1",
+ "source_id": "YT:PQJXVAR2xuk",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Al Jazeera 'Al-Janib al-Akhar' life-story programme: a female presenter visits Sheikh Raed Salah at home in Umm al-Fahm, with voice-over narration, archive clips and a cameo by a grandchild. It covers his upbringing, religious turn and Hebron studies, founding of the Islamic Movement, the Knesset split, arrests and solitary confinement, assassination attempts, the money-laundering and incitement cases, normalisation and an unnamed Arab official, and his painting and poetry from prison.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 3.06,
+   "end": 80.37,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (presenter voice-over, travel to Palestine)",
+   "question_ref": "",
+   "segs": [
+    0,
+    4
+   ],
+   "raw_text": "على قلق أطوي المسافات خلفي والبوصلة تشير إلى فلسطين الوقت يمر بطيئاً كأن الساعة تتوقفت فالرحلة هنا تبدأ بالحواجز والممرات الأمنية وغرف التحقيق والتوقيف بيد أن كل هذا التعب يتناشى مع أول لحظة عناق لسيدة المدن القدس",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 108.4,
+   "end": 122.44,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (teaser clip of the guest)",
+   "question_ref": "",
+   "segs": [
+    5,
+    6
+   ],
+   "raw_text": "في ضمير كل فلسطيني وفي ضمير كل عربي وفي ضمير كل مسلم استطاع أن ينكلها بأبعادها الثلاث البعد الفلسطيني والبعد العربي والبعد الإسلامي من",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 125.48,
+   "end": 239.85,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (voice-over introduction, arrival at his home, first question); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    7,
+    13
+   ],
+   "raw_text": "أريج الأرض وعبقها من زيتونها العتيق وبرتقالها الحزين ولد ضيفي في أم الفحم بفلسطين حاملا مشاعلا نوري في ليل الاحتلال بين رصاصتين شق الرجل الباسم طريقه الطويل متسلحاً بإيمانه وأمله الكبير في عودة الأقصى حراً وحراً ولو بعد حين تحكي لنا جدران مدينة المدائن أزقة القدس وعتبات الأقصى حكاية هذا الشيخ الذي رفض التسليم بالأمر الواقع معلناً أن فلسطين من بحرها إلى نهرها تقبل قسمة على اثنين أخيراً بعد العذاب، عذاب الحواجز وأيام عديدة ونحن نحاول الدخول إلى الداخل الفلسطيني ظبطت معنا نحن الآن في بيت الشيخ رائد صلاح يسعد صباحك شرفت هذا البيت حياكم الله ولدت ونشأت في أم الفحم حدثني عن هذه النشأة كيف كانت أم الفحم؟ أنا ولدت في عام 1958 كانت",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 240.14,
+   "end": 301.89,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (contains short host question on family size)",
+   "question_ref": 3,
+   "segs": [
+    14,
+    19
+   ],
+   "raw_text": "أم الفحم عبارة عن جنة من جنان الأرض بما كانت تحوي من أشجار الزيتون واللوزيات بما كانت تحوي من كل أصناف الطيور بالعشرات التي لم تكن تنقطع عن بساتين مدينة أم الفحم وأصبح عندي هناك تلاحم كالروح مع الجسد مع أرض مدينة من الفحم مع كل أهل مدينة من الفحم الطيبين الذين صبروا في أرضهم رغم مرارة المسير التي عاشوها على مدار عقود من الزمان كم عدد أفراد أسرتك؟ أنا ولدت في أسرة من سبعة إخوة وثلاث أخوات أنا كنت رقم خمسة بين الإخوة والأخوات والحمد لله عشنا كأي أسرة من مدينة من الفحم في بيت متواضع لو",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 315.84,
+   "end": 327.2,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    20,
+    20
+   ],
+   "raw_text": "تحدثنا عن علاقتك بأخواتك وإخوانك يعني عرفت معلومة أنه كانت ناهدة هي الأقرب إلى قلبك يعني كنت أنت بيأتي تشاركوا بموضوع الخبز",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 327.2,
+   "end": 359.23,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 5,
+   "segs": [
+    21,
+    23
+   ],
+   "raw_text": "والفرن وزي ما عم نشوف اليوم طبعاً الزعتر الفلسطيني اللي ريحته ما شاء الله يعني اللي كان يميز العلاقة اللي بيني وبين ناهدة أنه كانت تمر في لحظات توطر سريعة بسبب طفولتي كنت أنزعج بشكل سريع من بعض حركات ناهدة فكان يقع شجار سريع ثم ينقطع الشجار وينتهي الحمد لله رب العالمين في البرحلة الثانوية بدأت",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 359.23,
+   "end": 370.57,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    24,
+    24
+   ],
+   "raw_text": "باعتناق فكر الإخوان المسلمين ما سبب هذا التأثر؟ أولاً أنا بدأت باعتناق الفكر الإسلامي في",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 370.57,
+   "end": 405.41,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 7,
+   "segs": [
+    25,
+    27
+   ],
+   "raw_text": "دائرة العامة دون أن أحدد مدرسة معينة وفي أحد المرات قرأت كتاب نظرية داروين بين مؤيديها ومعارضيها فحقيقة لما قرأت هذا الكتاب بدأت أتساءل طيب أنا أنا مخلوك لي ما هدفي في الحياة ما هي رسالتي اللي يجب أن أتبناها في مسيرة حياتي تجاه نفسي وتجاه الآخرين هذه الأسئلة كانت طول الوقت راودني يعني أقول أنك كنت تستقي معلوماتك الدينية من",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 405.41,
+   "end": 417.03,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    28,
+    28
+   ],
+   "raw_text": "المطالعة والكتب وهنا سأطرح هذا السؤال في تلك الحقبة الزمنية نتحدث عن ستينيات وسبعينيات القرن الماضي يعني كان من المعروف قلة الكتب الدينية",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 417.03,
+   "end": 464.04,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 9,
+   "segs": [
+    29,
+    32
+   ],
+   "raw_text": "داخل الخط الأخضر كيف كنت تحصل عليها؟ كانت الكتب الدينية نادرة جداً مع ذلك كنا نجتهد أن نحصل على ما تيسر من كتب ونقرأها بديت في تلك الأيام بقراءة سلسلة كتب مصطفى محمود حوار مع صديق الملحد القرآن الكريم محاولة لفهم عصري لغز الحياة لغز الموت حتى قرأت كتبه اللي كانت في بداية حياته اللي كان يحمل فيها فكر آخر غير الفكر الإسلامي اللي هو في مرحلة وحدة الوجود ثم انتقل إلى تبني عقيدة التوحيد بالحديث عن الكاتب مصطفى محمود الله يرحمه لفت انتباهي",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 11,
+   "start": 464.04,
+   "end": 475.88,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    33,
+    33
+   ],
+   "raw_text": "الحديث عن كتاب محاولة لفهم عصري لماذا كان له الأثر الأكبر في أبناء جيلك الذين كانوا يتوجهون إلى التدين كانت الثانوية التي كنت أدرس",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 12,
+   "start": 475.88,
+   "end": 670.24,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (contains short host prompts in segs 39, 41-42); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 11,
+   "segs": [
+    34,
+    50
+   ],
+   "raw_text": "فيها نسخة واحدة من كتاب الكرآن محاولة لفهم عصري وكانت تدور بين الطلاب الذي يقرأها ينقلها لغيره وهكذا في تلك الأيام كان هناك امتداد لفكر مصادم لفكرنا الإسلامي كان الفكر الشيوعي وبطبيعة الحال كانت تبذل من بعض الطلاب بعض التساؤلات التي كانت تزعجنا وتثيرنا قلنا نرفض هذه الشبهات الآن عندما وقع بين يدينا كتاب الكرآن محاول لفهم عصري وبدأ مصطفى محمود يؤكد أن هذا القرآن عظيم هذا القرآن فيه إعجاز علمي هذا القرآن يتحدث عن علوم التي اكتشفت قبل سنوات من عمر البشرية وفعلاً بدأت مرحلة تبني هذه المفاهيم وبدأنا نواجه الطلاب الذين كانوا يستثيرون في هذه الأسئلة كان هناك عدد كبير من الملحدين في ذلك الوقت أستطيع أن أقول هو كان إلحاد قائم على جهد بدليل إنه كثير منهم اللي هم الحمد لله تراجعوا الآن هم أبناء المساجد أما كظاهرة نعم الذي تقولينه صواب 100 % كان فيه هناك انتشار لكن في عام 1974 تمت عملية التأثير المباشرة من قبلكم في مجموعات أكبر مجموعات طلابية حتى أصبحنا أمام ظاهرة تسمى التائبون إلى الله أدوات التأثير حينها كيف كانت؟ في تلك المرحلة من حياتنا نحن فعلاً تأثرنا مع كتب الدكتور مصطفى محمود وبدأنا نقرأ كتب أخرى لغير الدكتور مصطفى محمود ولكن ما كان عندنا الثقافة المتمكنين منها اللي ممكن إحنا نتحدث هكذا ارتجالاً كنا نكتب المعلومات على ورقة ونجلس مع الطالب اللي هو زمينا في المدرسة ونقول له سمحت من أن نقرأ هذه الورقة أمامك فأكلوا قال رسول الله عليه الصلاة والسلام نصرت بالشباب قال رسول الله عليه الصلاة والسلام صدقني الشباب معلوماتنا كنا نقرأها كراءة من جهة ثانية اجتمعت جهودنا مع جهود دعاء كرام أفاضل كان في مقدمتهم أول من ترك مدينته من الفحم كان المرحوم الشيخ عبد السميع كان من علماء الأظهر في مصر ثم بدأ يدرس في مدينة ملفحم في المساجد بعد ذلك كان الدور البارز المتألق للمرحوم الشيخ عبدالله نمر درويش ثم جاء مجموعة من العلماء من غزة إلى الضفة الغربية كانوا كلهم الحمد لله يتناوبون على مواعد دروس في مساجد أم الفحم أنهيت الدراسة وقررت",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 13,
+   "start": 670.24,
+   "end": 681.72,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    51,
+    51
+   ],
+   "raw_text": "الالتحاق بالجامعة كنت محتار بين دراسة اللغة العربية أو كان البعض يشور عليك بالشريعة وهي التي اخترتها كيف",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 14,
+   "start": 681.72,
+   "end": 795.54,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 13,
+   "segs": [
+    52,
+    62
+   ],
+   "raw_text": "حدث ذلك؟ كانت البداية أنه أنا أحببت اللغة العربية لدرجة التعصب ما كنت أطيك أن أسمع واحد من طلاب مدرستي يتكلم ولو كلم عبري اللي حبب إلي اللغة العربية الله يرحمه الأستاذ أحمد حسين علمنا كيف نحب اللغة العربية حقيقة حبي للغة العربية نقلني إلى حب التعلق بالفكر الإسلامي لما وصلت إلى المرحلة الثانوية وبطبيعة الحال بدي أكرر بعد المرحلة الثانوية إلى أين كان أمامي عدة مسارات أولاً أريد أن أتعلم رصد وكانت موهبة الرسم تنمو في حياتي بشكل ممتاز أو كنت بدي أتعلم لغة عربية في قضية الشريعة في الأساس الأساس ما كانت مطروحة أحد خياراتي أحد المرات مديري المدرسة اسمه الأستاذ جميل سالم رحمة الله عليه دعاني مع مجموعة طلاب قال أنا اكتشفت أنه في مدينة الخليل في كلية شريعة تعلم اللغة العربية وتعلم الشريعة الإسلامية ويرحبون بأي طالب يأتي من فلسطينية 48 ما رأيكم أن تتعلموا في كلية الشريعة إذن أنا أتعلم الشريعة وفي نفس الوقت أتعلم لغة عربية أجمع بين الخيارين وهذا اللي خلاني أحسم أني أتعلم في كلية الشريعة في مدينة الخليل الحمد لله رب العالمين لما كررت رحمة الله عليه والدي كان عنده تردد كانت تردد بسبب الخوف على وضعي في أجواء حكم عسكري ولكن الحمد لله تم ترجيح الأمر واستقر الأمر وبدأت أتعلم في جامعة الخليج.",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 15,
+   "start": 845.5,
+   "end": 881.89,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (voice-over narration then question); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    63,
+    65
+   ],
+   "raw_text": "جسد شيخ رائد صلاح في شبابه وحدة فلسطين المنقسمة واقعاً بفعل الاحتلال فسار في درب العلم قاصداً مدينة الخليل لتبدأ مسيرته بعد أن قطع الشك باليقين فأصبح أكثر صلابة في رؤيته وتجذر في مواقفه ودراية بالمسار الذي تحتاجه البلاد وجودك في الخليل لدراسة الشريعة أتاح لك الفرصة للتعرف أكثر على مشايخ الدين في الضفة الغربية ككل من هم أكثر",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 16,
+   "start": 881.89,
+   "end": 951.54,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (contains host question on Hebron in seg 68); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 15,
+   "segs": [
+    66,
+    71
+   ],
+   "raw_text": "أشيوخ الذين تأثرت بهم؟ هم كثير الحمد لله وجزاهم الله خير عنا حتى قيام الساعة أستطيع أن أقول كالتالي على مستوى نفس مدينة الخليل كان الأستاذ المقرئ محمد رشاد الشريف كان هناك كثير من خطباء المساجد من يلقون دروس في الأيام العادية في المسجد الإبراهيمي في مسجد القززين كيف تعامل أهل الخليل مع طلبة أم الفحم وفلسطيني الداخل كما يوصفون أهل الخليل بدون استثناء حرصوا علينا كما لو كنا أبناء لكل أسرة في مدينة الخليل تنافسوا أن يرعون ونحن في سيرنا إلى المساجد لأداء صلاة الجمعة أو بقية الصلوات هم الذين أرشدونا إلى المكاتب الكبيرة التي منها بدأنا نشتري الكتب الإسلامي الكثير التي كنا محرومين منها قبل ذلك ودائما كانوا يعطونا لغة التشجيع حتى نكون من",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 17,
+   "start": 951.54,
+   "end": 963.36,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    72,
+    72
+   ],
+   "raw_text": "المتألقين بين الطلاب في كلية الشريعة رغم هذا التشجيع إلا أنك بعد فترة من الدراسة الجامعية قررت الانسحاب من ثم عدت للدراسة لماذا؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 18,
+   "start": 963.36,
+   "end": 1039.72,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 17,
+   "segs": [
+    73,
+    79
+   ],
+   "raw_text": "عندما بدأت بالدراسة في الأشهر الأولى واكتشفت أن معظم التدريس كان يركز على موضوع الشريعة وبعض الدروس كانت للغة العربية وجدت نفسي أنني أريد أن أعيد النظر في كرار الاتحاك بكلية الشريعة بدأت أبحث عن إمكانية أن أنتقل إلى كلية لغة عربية في بيرزيت أو في كلية الدعوة وأصول الدين في الكدس يعني ظلت متردد بدك اللغة العربية تمام ظلت متعلق باللغة العربية ولكن في نهاية الأمر بعض الإخوة قال لي لا يوجد إمكانية أن نفصل بين التفسير وبين اللغة العربية أنت عندما تتعلم تفسير أنت تتعلم اللغة العربية وهذا حقيقة أنت عندما تتعلم أصول الفقه مبني على فهم اللغة العربية أنت عندما تتعلم الفقه الإسلامي مبني أيضا على اللغة العربية فقررت أن أبقى توكلت على الله سبحانه وتعالى الحمد لله أنني اخترت اختيار الصواب إن شاء الله تعالى بعد",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 19,
+   "start": 1039.72,
+   "end": 1051.46,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    80,
+    80
+   ],
+   "raw_text": "شهر من بدأ الدراسة في الخليل عدت لأول مرة إلى أم الفحم وحينها ألقيت أول خطبة جمعة تمام والمعلومات اللي عندي أنه تم انتقادك بشكل كبير",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 20,
+   "start": 1051.46,
+   "end": 1110.68,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 19,
+   "segs": [
+    81,
+    85
+   ],
+   "raw_text": "صحيح؟ ليش؟ شو اللي صار؟ يعني بعد دراستي شهر واحد فقط في كلية الشريعة عدت إلى مدينة أم الفحم فقالوا لي هناك مسجد اسمه مسجد قباء لا يوجد إمام لصلاة الجمعة أنت مطالب أن تخطب الجمعة فوقفت على قول الله تعالى ألهاكم التكاثر وبنيت خطبتي على هذه الآية صعدت على المنبر لما بديت أخطب الجمعة قرأت الخطبة بسرعة فائقة جدا لدرجة أن الناس ما كانت تدرك الكلمات التي كنت أقولها فقيلة لي لم نفهم شيء سمعنا ضجيج طبعاً كانت هاي أول خطبة ومنها بدأنا نجتهد أن نتعلم أصول الخطابة أتقنت فن الخطابة وكنت تتردد على",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 21,
+   "start": 1110.68,
+   "end": 1122.11,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    86,
+    86
+   ],
+   "raw_text": "المنابر بشكل دائم وفي إحنا المرات التقيت بالشيخ أحمد ياسي تفاصيل هذا اللقاء ما هي؟ هو اللقاء كالتالي دخلت مرة من المرات إلى",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 22,
+   "start": 1122.11,
+   "end": 1173.5,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 21,
+   "segs": [
+    87,
+    91
+   ],
+   "raw_text": "مسجد يعرف باسم مسجد الجبارين وهو المسجد القديم الأول في كل حارة الجبارين فوجدت هناك مجموعة من الدعاء يجلسون على هيئة حلقة في المسجد طبيعة الحال اقتربت منهم وأخذت أصافحهم واحد واحد فجيت على أحدهم ومديت إيدي حتى أصافحه هو ما مد إيده فاستغربت فبعد أن هيت مصافحة الجميع طبعا سألنا عن هذا الحال الذي كان فيه فقالوا لي هو يعاني من شلل لذلك لا يستطيع أن يمد يده هذه كانت بداية التقائي مع الشيخ أحمد يسين رحمة الله عليه عام",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 23,
+   "start": 1177.76,
+   "end": 1188.14,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    92,
+    92
+   ],
+   "raw_text": "1978 لماذا قمت بتأسيس المهرجانات الإسلامية؟ في هذا العام فصاعدا بدأنا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 24,
+   "start": 1189.0,
+   "end": 1224.55,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 23,
+   "segs": [
+    93,
+    95
+   ],
+   "raw_text": "نجتهد لنبحث عن كل وسيلة من خلالها ننقل الدعوة الإسلامية إلى الناس كان هناك معروف الأعراس الطراثية الفلسطينية فكنا لماذا لا نفكر أن نقيم عرس إسلامي نريد أن يكون هناك كلمات موعظة للناس مع أناشيد ذات رسالة أيضا دعوية استمرت على هذا النهج حتى أبواب التخرج عام 1980 وتم اعتقالك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 25,
+   "start": 1224.55,
+   "end": 1236.55,
+   "speaker": "host",
+   "speaker_evidence": "question-form (segment ends with the start of the guest's answer); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    96,
+    96
+   ],
+   "raw_text": "لأول مرة وحينها كنت تسعى أنت ورفاقك لتأسيس أسرة الجهاد دعينا الآن نقول حقائق تاريخية أنا الحقيقة ما كنت",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 26,
+   "start": 1236.55,
+   "end": 1257.09,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 25,
+   "segs": [
+    97,
+    99
+   ],
+   "raw_text": "في أسرة الجهاد كنت أعرف أن هناك شيء اسمه أسرة الجهاد ولكن الأحداث توافقت أنه كان في هناك عمل ما كان له ارتباط في أسرة الجهاد الذي",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 27,
+   "start": 1257.82,
+   "end": 1269.58,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    100,
+    100
+   ],
+   "raw_text": "كان السبب في اعتقالي ما هو ذلك السبب؟ كان في صعود للتيار الإسلامي في ذلك الوقت كان صعود كبير وهذا ما أثار المخاوف وخلى العيون عليكم لا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 28,
+   "start": 1269.58,
+   "end": 1314.95,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (opens with host question on the charge); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 27,
+   "segs": [
+    101,
+    104
+   ],
+   "raw_text": "شك هنا لحظة الاعتقال هذه ما التهمة التي وجهت إليك؟ كانت عبارة عن حدث من أحداث متعلقة بأسرة الجهاد ذاك الحدث اعتبر في نظر المؤسسة الإسرائيلية عمل أمني ضد مصلحة الدولة وبناء عليه تم اعتقال كل من ظنوا أنه له دور في هذا الحدث هذا الاعتقال أحدث امتحان صعب لمسيرة الدعوة الإسلامية الناس خافت لا شك هذا أحدث مرحلة جمود في الدعوة الإسلامية وشكل مرحلة جديدة في حياتك فأنت ملاحق منذ ذلك الحين ودائماً",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 29,
+   "start": 1314.95,
+   "end": 1326.59,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    105,
+    105
+   ],
+   "raw_text": "ما يتم اعتقالك والتحقيق معك في تجربة السجن الأولى والاعتقال الأولى بكيت أكثر من مرة شو كنت تتفكر لما كنت تبكي؟ في كل مراحل سجني",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 30,
+   "start": 1326.59,
+   "end": 1369.58,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 29,
+   "segs": [
+    106,
+    109
+   ],
+   "raw_text": "اللي تعددت كانت تمر لحظات حنين إلى البيت إلى الأم إلى الزوجة إلى الأبناء إلى البنات مشهد الإفطار في رمضان إلى مشهد صباح يوم العيد إلى مشهد صناعة كعك العيد في البيت لا شك كانت تمر وهي تمر في مخيلة كل أسير سياسي ما في شك في ذلك في هذه اللحظات هل كانت دموعنا تنزل؟ أعترف نعم أنا شخصياً أعترف كانت دموعي تنزل عندما كنت أتذكر هذه الأجواء بعد",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 31,
+   "start": 1373.99,
+   "end": 1420.42,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (voice-over with archive crowd chant in seg 112, then question); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    110,
+    114
+   ],
+   "raw_text": "مخاض عسير أثمرت خطى رائد صلاح ورفاقه في تأسيس النواة الأولى لولادة الحركة الإسلامية متكئاً في ذلك على العمل الجماهري الذي تمدد حتى تجاوز حدود الخط الأخطر أنا جندي خلفك يا شيخ أنا سهم في جعبتك لم تكن أطول تجربة احتقال تم الإفراج عنك وفي عام 1984 أنت وبعض أفراد أسرة الجهاد قمتم بإعادة ترتيب البيت الداخلي كيف عملتم على إعادة تنظيم صفوفكم بعد الخروج من سجون الاعتقال؟ بعد تجربة أسرة الجهاد",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 32,
+   "start": 1421.51,
+   "end": 1468.73,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 31,
+   "segs": [
+    115,
+    118
+   ],
+   "raw_text": "بدأنا في مرحلة المشروع التربوي تربية جيل تربية إسلامية شاملة بدأنا بمرحلة إقامة المؤسسات ذات الاختصاصات المختلفة حتى تبني أرضية صلبة للدعوة الإسلامية ولما بدأنا في هذه المشاريع أذكر تماماً بدأنا نتساءل طب إحنا في مرحلة جديدة إيش اسمنا الآن؟ في الماضي قبل أسرة الجهاد كان يقال عننا مرة بإسم الشباب المسلم أو كانوا يقولون عننا اسم التائبون أو المشايخ أسماء كثيرة طب الآن شو من نسمي حاننا؟ كل",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 33,
+   "start": 1468.73,
+   "end": 1486.85,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    119,
+    120
+   ],
+   "raw_text": "ما سبق مهد الطريق لولادة الحركة الإسلامية آيوة بالضبط هنا اتفقنا أن نطلق على أنفسنا اسم الحركة الإسلامية لطالما سعى الاحتلال إلى تقطيع أوصال الفلسطينيين جغرافياً وفصل الفلسطيني الداخل عن غزة والضفة وبالعكس",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 34,
+   "start": 1487.5,
+   "end": 1590.59,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 33,
+   "segs": [
+    121,
+    130
+   ],
+   "raw_text": "أنتم سعيتم إلى إفشال هذا المخطط كانت طبيعة أعمالنا هي عبارة عن أعمال اللي تصنع لحمة الحال ما بين كل قطاعات شعبنا الفلسطيني يعني لما بدينا في مرحلة الدعوة الأولى وجدنا أنفسنا مضطرين أن نستعين بدعاء أكفاء من الضفة الغربية والحمد لله رب العالمين جاءونا بمدد بارك الله فيهم من كل أنحاء الضفة الغربية ووصل الأمر أن جاء دعاء أيضا من غزة فكان هذا عبارة عن صناعة التواصل بين أبناء الشعب الفلسطيني الآن تقدمنا خطوة إلى الأمام بدأنا بمهرجان الفن الإسلامي مهرجان الفن الإسلامي كان يستكتب فرق نشيد شعراء فرق مسرح من الضفة الغربية من غزة من فلسطينية 48 جماهير غفيري كانت تأتي من كل هذه المناطق إما لتشارك في مصابكات مهرجان الفن الإسلامي أو كحضور فأيضا هذا أوجد نوع من التواصل بين أبناء الشعب الفلسطيني الواحد بعد ذلك جاءت مرحلة أخرى كوة امتداد عددي للحركة الإسلامية ومرة واحدة وجدنا أنفسنا مما لا شك فيه الطيار الشعبي رقم واحد في كل الثماني وأربعين بدون منازل لم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 35,
+   "start": 1597.53,
+   "end": 1617.09,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (voice-over on the movement's split over Knesset elections)",
+   "question_ref": "",
+   "segs": [
+    131,
+    132
+   ],
+   "raw_text": "يدم الوفاق بين مكونات الحركة الإسلامية بذور الشقاق لثيرت على أرض الحركة والتباينات أصبحت من أوضح الواضحات بين فريق يرفض الانخراط في انتخابات الكنيسة وآخر يدعو إلى فن الممكن والعمل ضمن قواعد الواقعية السياسية",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 36,
+   "start": 1647.7,
+   "end": 1741.39,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (contains host questions on Kamal Khatib and Knesset offers); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 35,
+   "segs": [
+    133,
+    140
+   ],
+   "raw_text": "تصادم هوية الحركة الإسلامية التي عرفناها تصادم ناهيتها فهمها التربوي فهمها الدعوي فهمها الفكري شيخ كمال الخصيب كانوا دور في انشقاقك عن الحركة؟ ما كان هناك تأثير شخصي لأي شخص كان هناك مفاهيم يجب أن نحافظ عليها وقيم وأصول للحركة الإسلامية يجب أن نحافظ عليها حتى تبقى حركة إسلامية عرض عليك المشاركة في الكنيسة الإسرائيلية؟ أكثر من مرة أكثر من مرة عرض علي في عام 2003 لما تم اعتقالي مع الإخوة رهائن الأقصى كنا لازمنا في الاعتقال نحاكم وفجأة جاءنا وسيط قال أنا وسيط من كبل المخابرات أنتم مطالبون أن تقوموا بثلاث أعمال العمل الأول أن تعلنوا عن استعدادكم لخوض انتخابات الكنيسة العمل الثاني أنه أنت أنا المطلوب مني أن أكتب عن التعايش الشيء الثالث أنه أنت تبتعدوا عن النشاط المربوط بالمسجد الأقصى إذا وافقتوا على هذه الشروط الثلاث سيكون هناك مفاوضات تؤدي إلى خروجكم من السجن أنا طبعاً سمعت حتى النهاية كنت له رجاء حار كلهم عرضت هذه المطالب على المعتقلين وقالوا لي وضعنا هذه المطالب",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 37,
+   "start": 1741.39,
+   "end": 1764.28,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    141,
+    142
+   ],
+   "raw_text": "تحت أقدامنا كلهم هذه الجواب وفعلاً هو نكل هذا الجواب هذا لم يعجب الاحتلال وأنت من بيتة يعرف بشيخ الأقصى وهنا لدي سؤال هل فعلاً عرض عليك أهود برك 50 مليون شيكل أي ما يعادل 15 مليون دولار؟ للتخلي عن أسرة القدس؟ نعم هذا كان عندما كنت رئيس فلدية",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 38,
+   "start": 1764.28,
+   "end": 1856.72,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (contains short host prompts); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 37,
+   "segs": [
+    143,
+    151
+   ],
+   "raw_text": "أم الفحم لما بدأنا في أوج نشاطنا في المسجد الأقصى المبارك بالذات لما بدأنا في مسيرة إعمار المصلى المرواني برعاية هيئة الأوقاف الإسلامية كيف وصل لك هذه الرشوة؟ جاءنا موظف وبشكل واضح صريح بيقول إحنا بنعرض عليكم باسم مكتب رئيس الحكومي هبة هبة لبلدية إم الفحم خمسين مليون شكل طبعاً بس طلب واحد اللي هو أنه أنتوا تتوقفوا عن الأعمال في المسجد الأقصى بالضبط هاي كانت روح الحديث تبعه فطبعاً أخذ الجواب المناسب بإذن الله رب العالمين نحن أكملنا أعمالنا الحمد لله والجواب كان بالأعمال لم تتوقف عن دعم الأقصى وكنت تنظف المساجد بنفسك وتقوم بإصلاح الإنارة وتجديدها طبعا حاشا لله أن نركع لإغراءات دنيوية ونقطع أنفسنا عن المسجد الأقصى المبارك يعني لو قطعنا أنفسنا عن المسجد الأقصى المبارك نحن قطعنا أنفسنا معنا ذلك عن القرآن الكريم ومعنى ذلك قطعنا أنفسنا عن الكعبي وقطعنا أنفسنا عن المسجد النبوي ومعنى ذلك قطعنا أنفسنا عن كل الأمة الإسلامية من يضل نفسه ذلك؟ مستحيل عرضت",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 39,
+   "start": 1869.49,
+   "end": 1881.27,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    152,
+    152
+   ],
+   "raw_text": "لأكثر من محاولة اغتيال لعل أول محاولة كانت عام 1998 ضعنا في كواليس هذه المحاولة في عام 1995 قامت",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 40,
+   "start": 1881.56,
+   "end": 1990.46,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 39,
+   "segs": [
+    153,
+    163
+   ],
+   "raw_text": "قوات إسرائيلية بمهاجمة خيمة الاعتصام في أراضي الروحة وخلال الاكتحام تعرضت لضرب شديد جدا حتى سقطت على الأرض شبه مغمى علي وأحدهم حاول أن يلقي حجر كبير علي بهدف إيذائي ونتيجة الإذاء كانت قد تصل إلى حد الموت ثم كان عام 2000 عندما كانت هناك بدايات بدأت باكتحام شارون للمسجد الأقصى المبارك على أثرها كانت مسيرات في كل الداخل الفلسطيني 48 كنت في مسيري في مدينة الملفحم وتم إطلاق رصاصة نططية علي من كبل قناص وفعلاً أصبت بالجانب الأيصر من جبيني نكلت على أثرها إلى مشفى في مدينة أم الفحم كان اسمه مشفى الحياة والحمد لله ربنا حفظ وسلم كل هذه الاعتداءات كياسياً كانت بسيطة بالنسبة لما وقع علي في سجن الأخير عندما كنت معزول لوحدي في أكثر من سجن كان آخرها في سجن هاشكمة في عسكلان في هاي الفترة اللي قضيت فيها سبعة عشر شهر متواصلة في العزل كان الاعتداء عليه يستهدف أبشع شيء ممكن أن يفكر به الإنسان",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 41,
+   "start": 1991.13,
+   "end": 1993.11,
+   "speaker": "host",
+   "speaker_evidence": "question-form (short prompt)",
+   "question_ref": "",
+   "segs": [
+    164,
+    164
+   ],
+   "raw_text": "وهو؟ في",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 42,
+   "start": 2000.34,
+   "end": 2011.92,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 41,
+   "segs": [
+    165,
+    165
+   ],
+   "raw_text": "هذه الأحداث كان الهدف هو عملية اغتيال نفسيتي اغتيال مطلق اغتيال معنوي أبعد من ذلك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 43,
+   "start": 2011.92,
+   "end": 2017.61,
+   "speaker": "host",
+   "speaker_evidence": "question-form (short prompt)",
+   "question_ref": "",
+   "segs": [
+    166,
+    166
+   ],
+   "raw_text": "كان الهدف هو عملية قتل بطيء؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 44,
+   "start": 2018.65,
+   "end": 2036.77,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 43,
+   "segs": [
+    167,
+    168
+   ],
+   "raw_text": "قتل جذري قتل جذري لنفسيتي أبعد من ذلك دعيني أقولها بصراحة كان الهدف هو عملية ضرب عقلي حتى أخرج إنسان غير طبيعي غير سوي في عام",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 45,
+   "start": 2047.72,
+   "end": 2064.56,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    169,
+    170
+   ],
+   "raw_text": "2003 تم اعتقالك لكن الحكاية ليست هنا بعد يوم واحد من الاعتقال توفى الوالد وحاولت وحرزت أنت تواجد في الجنازة ما الذي حدث؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 46,
+   "start": 2065.39,
+   "end": 2148.71,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 45,
+   "segs": [
+    171,
+    179
+   ],
+   "raw_text": "الذي حدث أنني كنت قرب سرير والدي رحمة الله عليه فجأة تقدم مني رجل ما عرفت أنه من رجال المخابرات وقال لي أريد أن أكلمك دقائق معدودات خرجنا من مبنى المستشفى فوجدت أنه على باب المستشفى الرئيس هناك سيرات واضح جداً أنها سيرات الشرطة من هناك تم اعتقالي ثم جاء خبر وفاة الوالد في هذه الحالة طبعاً كان هناك طلب تقدم به المحامي الذي كان يمثلني أيضاً بدعم من رئيس فلدية ملفحن في حينه كان دكتور سليمان أحمد وتم كفالتي من كبر رئيس البلدية أن أخرج لأشارك في الجنازة فقط التهمة كانت غسيل الأموال التهمة هي أصبحت لائحة اتهام تعود على نفسها طوال الوقت تقريبا في كل الملفات التي حكمت بها",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 47,
+   "start": 2149.58,
+   "end": 2161.04,
+   "speaker": "host",
+   "speaker_evidence": "question-form (segment opens with end of guest's answer); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    180,
+    180
+   ],
+   "raw_text": "مع بعض تعديلات جملة هون تحذف جملة هون تضاف أما الإطار العام هو الإطار العام ما الأدلة التي استخدمها الاحتلال اتهامك بغسل الأموال",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 48,
+   "start": 2161.04,
+   "end": 2232.87,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 47,
+   "segs": [
+    181,
+    188
+   ],
+   "raw_text": "أنا شخصيا أجزم وأقول لم يكن هناك أي دليل يعني يشير إلى أننا دخلنا في دائرة غسيل أموال بالمفهوم الجنائي إطلاقا لا نحن كلناها بشكل صريح فيه جلسات التحقيق معنا وقالها المحامون في جلسات محاكمتنا نعم هؤلاء المعتقلون لا ينكرون أنهم قدموا إغاثة مادية إغاثة أدوية للناس للمستشفيات للمؤسسات التعليمية في الضفة الغربية وفي قطاع غزة ولكن هنا المهم جدا أن العقلية التي حاولت أن تدخلنا السجن بكل ثمن ماذا ادعى؟ قالت هذا في ظاهره عمل إنساني ولكن ما وراء السطور هو يكوي البني التحتي للإرهاب الفلسطيني وعلى هذا الأساس تمت إدانتنا وتم دخولنا إلى السجن",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 49,
+   "start": 2239.28,
+   "end": 2246.82,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (archive sermon clip, likely Wadi al-Joz 2007)",
+   "question_ref": "",
+   "segs": [
+    189,
+    189
+   ],
+   "raw_text": "التي بدأت منذ أربعة أسابيع بجريمة هدم جزء من المسجد الأكثر مبارك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 50,
+   "start": 2251.62,
+   "end": 2274.99,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    190,
+    191
+   ],
+   "raw_text": "في خطبة وادي الجوز أيضاً تم اتهامك بأنك تحرض على خطاب الكراهية يعني الاحتلال ذهب وبحث في أغلب خطب الجمعة التي كنت تقوم بها ليجد لك التهم ويلسقها ما الذي",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 51,
+   "start": 2274.99,
+   "end": 2310.23,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 50,
+   "segs": [
+    192,
+    194
+   ],
+   "raw_text": "يخشاه الاحتلال من كلمات وخطب رائد صلاح؟ هم لم يدينوا أقوالي كما هي في يوم من الأيام هم أول أقوالي كما يريدون وأدانوني بناء على تأويلهم لأقوالي هم لا يريدون خطاب يعبر عن ثوابتنا الإسلامية العربية الفلسطينية التي تؤكد حقنا في أرضنا حقنا في الكدس المبارك حقنا في المسجد الأقصى المبارك الحق الأبدي",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 52,
+   "start": 2310.23,
+   "end": 2322.13,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    195,
+    195
+   ],
+   "raw_text": "الوحيد في المسجد الأقصى المبارك كان هناك طروحات إسرائيلية أنت قمت برفضها وهي تشكيل لجنة إسلامية يهودية لمناقشة وضع الأقصى",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 53,
+   "start": 2322.13,
+   "end": 2357.75,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 52,
+   "segs": [
+    196,
+    199
+   ],
+   "raw_text": "من يقف خلف هذا الطرح وإلى ماذا يرمي؟ قبل اعتقالي في عام 2003 أنا مع الإخوة رهائن الأقصى جاء أنا شخصي هو يعرف نفسه أنه مستشرك لأحنا جئنا ندعوكم للقاء مع رئيس الحكومة شارون كنت أقول له شو لهذا؟ قال أنا ما بعرف بدي أستفسر فبعد فترة اتصل مرة أخرى وقل لي احنا ما بنقدر نقول لك شو لهذا كنت أقول له اعتبر الجواب سن",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 54,
+   "start": 2366.38,
+   "end": 2381.26,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    200,
+    201
+   ],
+   "raw_text": "في عام 2008 اقتحمت المخابرات الإسرائيلية مؤسسة الأقصى ونهبوا وثائقها ما أهمية هذه المؤسسة كي تستهدف وهذه الوثائق؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 55,
+   "start": 2389.4,
+   "end": 2401.9,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 54,
+   "segs": [
+    202,
+    203
+   ],
+   "raw_text": "تمثل جذور تاريخنا وحضارتنا كانت ضربي يعني موجعة ولكن ليست في مستوى حضر الحركة الإسلامية ولكن كانت ضربي موجعة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 56,
+   "start": 2406.94,
+   "end": 2427.42,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    204,
+    205
+   ],
+   "raw_text": "رفضك لهذه الانتهاكات وتصريحاتك الدائمة دفعت أيضاً بعض الصحف العبرية إلى المطالبة بقتلك ألا تخشى أن يتم تنفيذ تلك التهديدات التي تعنون أحياناً بعض الصحف العبرية؟ الكمية من",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 57,
+   "start": 2428.25,
+   "end": 2447.75,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 56,
+   "segs": [
+    206,
+    207
+   ],
+   "raw_text": "المقالات التي كتبت بأسلوب تحريدي تطالب باغتيالي في مواقع التواصل العبري لا تصدق كم عددها منهم من يقول بصراحة يجب تصفيته لماذا لا يزال حياً حتى الآن أنا أدعو إلى قتله هذه",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 58,
+   "start": 2473.55,
+   "end": 2484.81,
+   "speaker": "host",
+   "speaker_evidence": "question-form (~35 s gap in ASR before this segment); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    208,
+    208
+   ],
+   "raw_text": "التهديدات كادت أن تتحقق عندما تعرضت أيضاً لمحاولة اغتيال في أسطول الحرية عام 2010 محاولة اغتيالي في أسطول الحرية كشفت الأيام",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 59,
+   "start": 2484.81,
+   "end": 2588.0,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 58,
+   "segs": [
+    209,
+    219
+   ],
+   "raw_text": "معلومات تؤكد أن المحاولة كانت جادة مئة بالمئة أحدهم من الذين كانوا يعملون في الأجهزة الأمنية الرسمية الإسرائيلية اعترف بشكل صريح وقال بالحرف الواحد لصاحب مطعم عربي عندنا في الداخل الفلسطيني أنا كنت موكل بمهمة واحدة عندما اقتحمنا أسطول الحرية أن أغتال الشيخ رائد صلاة لما أعلنوا عن خبر اغتيالي ظنوا أنهم فعلا نفذوا جريمتهم بعد أن قتلوا شبيه الشهيد التركي رحمة الله عليه أول ما صار فيه هناك اكتحام من قبل قوات البحرية الإسرائيلية أولا صوروني ثم كنت مكيد طبعا بإيدي جاء أحدهم وهمس في أذني قال فيه هناك رجل يريد أن يكلمك أخذوني إلى غرفة من غرف السفينة فعلا دخلت كان رجل واضح أنه ليس من القوات البحرية لباسه لباس رسمي عادي فنظر إليه قال لي من أنت؟ قلت له أنا رائد صلاة قال لي في معك شيء الآن يثبت شخصيتك بطاقة شخصية جواز صفر قلت له صادر كل شيء فيش معي شيء وأنا على قناع جاء فقت له هدف واحد ليتأكد هل قتلت أم لا زلت حي كانت القضية مضبرة مع",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 60,
+   "start": 2591.17,
+   "end": 2620.32,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (voice-over on normalisation, then question)",
+   "question_ref": "",
+   "segs": [
+    220,
+    222
+   ],
+   "raw_text": "انطلاق موجة التطبيع بعد اتفاقيات أبرهام وجد الشيخ رائد صلاح نفسه محاصراً ليس من الاحتلال الذي يتربص به الدوائر وإنما من الشقيق الذي يقاسمه العروبة والدين في عام 2015 كان لك تصريح نعم قلت بأن مسؤول عربي حرض الاحتلال على حضر الحركة الإسلامية هل لك أن تقول لي من هو هام المسؤول",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 61,
+   "start": 2620.32,
+   "end": 2682.16,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (contains host follow-ups in segs 226-228); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 60,
+   "segs": [
+    223,
+    229
+   ],
+   "raw_text": "العربي؟ طبعاً يعني مضطر أني أعتذر أنا مضطر أني أعتذر في وثائق ليس وان الكشف عنها اللي تؤكد أن البعض يحاول يقول لنا بشكل واضح كأنه كأنه بثوب نصيحة أنه ما لكم وما للمسجد الأقسى بإمكانكم أن تصنوا وتروحوا خلاص هاي المسجد الأقصى طب ليش ما تعطينا نسخة من هذه الوثائق البعض قد يقول بأن رائد صلاح يرمي التهم جزافا له حق أن يقول ذلك وأعذره ولكن كما نقول في مثلنا العامي كل شيء في وقته حلو طب ما الذي يدفع مسؤول عربي إلى التحريض ضد نشاط يدعو إلى تحفيز الفلسطينيين على استعادة عرضه هناك الآن من جعل مصلحته مربوطة مع",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 62,
+   "start": 2683.15,
+   "end": 2694.61,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    230,
+    230
+   ],
+   "raw_text": "المؤسسة الإسرائيلية وليس مع القضية الفلسطينية طيب في ظل رفضكم للتطبيع قد ينتقد البعض ويقول كيف تنتقدون",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 63,
+   "start": 2694.61,
+   "end": 2731.87,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (answer cut off; ~60 s gap in ASR after seg 234)",
+   "question_ref": 62,
+   "segs": [
+    231,
+    234
+   ],
+   "raw_text": "التطبيع وأنتم تحملون هويات إسرائيلية نحن لا ننتقد التطبيع بمنطق مزاجي كل شيء يصطدم مع ثوابتنا الإسلامية العروبية الفلسطينية مرفوض هذه أولاً ثانياً عندما فرض علي أن أحمل بطاقة شخصية رسمية هذا لا يعني أنني أتبرأ من امتداد الإسلام العروب الفلسطيني من آثار نكبة فلسطين",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 64,
+   "start": 2788.87,
+   "end": 2803.77,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (voice-over)",
+   "question_ref": "",
+   "segs": [
+    235,
+    236
+   ],
+   "raw_text": "بعيداً عن الاشتباك المستمر مع الاحتلال يعيش الشيخ رائد صلاح ببساطة وتواضع في بيته ولا ينسى بطبيعة الحال أن يعبر عن وجدانه بيديه عبر الرسم أو بلسانه عبر الشعر",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 65,
+   "start": 2807.96,
+   "end": 2819.78,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (preceding question not transcribed)",
+   "question_ref": "",
+   "segs": [
+    237,
+    237
+   ],
+   "raw_text": "لأن هذا الموقع يملك زوج ابنتك إلى جانب ذلك هناك عنا متحف الرسام العالمي المرحوم عاصمة بشقرة اللي هو",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 66,
+   "start": 2819.78,
+   "end": 2843.29,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    238,
+    239
+   ],
+   "raw_text": "أخوي أيضا هو بحد ذاته متحف رسم ثابت دائم وأنت لو لم تكن شيخا كنت اخترت أن تكون رسام تمام وهنا لدينا عدد من الرسومات التي قمت برسمها أثناء فترة الاعتقال التي كانت على فترات تمام من أين كنت تستوحي الأفكار؟ الرسوم الموجودة الآن إما",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 67,
+   "start": 2843.29,
+   "end": 2866.31,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 66,
+   "segs": [
+    240,
+    241
+   ],
+   "raw_text": "تعبير عن مناسبات مرت علي وأنا في السجن أو محاولة العودة إلى ذكريات اللي عشتها حتى في أيام الطفولة فهذه الرسوم كلها أنا رسمتها في داخل السجن في مرحلة العزل اللي تنقلت فيها بين ثلاث سجون",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 68,
+   "start": 2866.63,
+   "end": 2878.61,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    242,
+    242
+   ],
+   "raw_text": "جمعت الصورة بالكلمة أنت شائر أيضا وأطلقت مؤخرا ديوان جديد ديواني الأخير باسم الربيع النبوي وهذا الديوان",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 69,
+   "start": 2878.61,
+   "end": 2936.1,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (contains host question about his mother); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 68,
+   "segs": [
+    243,
+    247
+   ],
+   "raw_text": "كله نظمته في داخل السجن هل لنا نسمع جزء بسيط؟ الكصيدة اللي ممكن أقول مقدمتها هي نظمتها لوالدتي اللي بقول فيها ما أعظب كولي يا أمي هو لحن الرحمة والسلم يا نور عيوني يا قلبي أفديك بروحي وبدمي ما الذي تعنيه ولدتك لك لا أبالغ إذا قلت هي مدرسي في الصمود في الصبر مدرسي سياسي من الطراز الأول يعني هي مدد روحاني مدد نفسي مدد عاطفي وهذا ما تحاول نقله لي أولادك وأحفادك؟ لا يمكن أن أصل لمستوى نجاحها وأن أعطي أولادي وأحفادي كما أعطتني أما أريد أن أجتهد نور أشطر واحدة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 70,
+   "start": 2937.79,
+   "end": 2958.08,
+   "speaker": "other:grandchild",
+   "speaker_evidence": "inferred from content (grandchild Nour prompted to ask questions; seg 251 also holds the start of the answer)",
+   "question_ref": "",
+   "segs": [
+    248,
+    251
+   ],
+   "raw_text": "أريدك أن تخرج حطة يلا بسأل بسأل بسأل يلا شد حالك كم عدد أبنائك وأحفادك؟ الله رزقني بخمس بنات وثلاث أولاد والأحفاد",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 71,
+   "start": 2958.08,
+   "end": 2981.58,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content",
+   "question_ref": 70,
+   "segs": [
+    252,
+    253
+   ],
+   "raw_text": "الحمد لله بالعالمين الآن هناك 13 حفيد نعم ما بين ذكور وإناث لماذا تحدث أحفادك وأبنائك؟ أنا دائما أطمع أن يتبنوا رؤية الإنسان المتفائل الطريق قد يكون طويل ولكن من صار عليه سيصل أول تجربة اعتقال كانت",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 72,
+   "start": 2981.58,
+   "end": 2992.97,
+   "speaker": "host",
+   "speaker_evidence": "question-form; ASR segments straddle question and answer, boundary approximate",
+   "question_ref": "",
+   "segs": [
+    254,
+    254
+   ],
+   "raw_text": "وأنت في الرامعة منذ ذلك الحين إلى يومنا هذا وأنت ملاحق وأنت الممنوع من السفر أيضا اليوم ماذا يقول رائد صلاح",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 73,
+   "start": 2992.97,
+   "end": 3071.85,
+   "speaker": "raed-salah",
+   "speaker_evidence": "inferred from content (contains host question on the greatest danger to al-Aqsa after a ~40 s ASR gap); ASR segments straddle question and answer, boundary approximate",
+   "question_ref": 72,
+   "segs": [
+    255,
+    259
+   ],
+   "raw_text": "لسجانه؟ من يبقى في السجن هو السجان أما الأسير فسيخرج من السجن وفي نهاية الأمر السجن سيبقى يحمل دلالتين دلالة كرامة للأسير السياسي ودلالة هزيمة لقطبان السجون وأنت شيخ الأقصى ما هو الخطر الأكبر؟ الذي يهدد الأقصى الآن لابد أن نكون على تواصل دائم كالتحام الروح مع الجسد هكذا يجب أن نبقى مع المسجد الأقصى ونورث هذه العلاقة لأجيالنا جيل بعد جيل وبقون ما بقي الزعتر والزيت",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 74,
+   "start": 3076.08,
+   "end": 3115.4,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (closing voice-over)",
+   "question_ref": "",
+   "segs": [
+    260,
+    262
+   ],
+   "raw_text": "أحياناً تمضي بنا الحياة إلى مسارات لم نخطط لها لكننا نحتاج لاختيار الزاوية المضيئة والسير نحوها طريقي مع الشيخ رائد صلاح انتهى لكنني سأكمل الطريقة مترقبة لقاء شخص آخر مع جانب آخر جديد",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 2,
+   "evidence": "في ضمير كل فلسطيني وفي ضمير كل عربي وفي ضمير كل مسلم",
+   "issue": "aqsa",
+   "position": "Jerusalem lives in the conscience of every Palestinian, Arab and Muslim, in three dimensions: Palestinian, Arab and Islamic.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Teaser clip; the question that prompted it is not in the recording."
+  },
+  {
+   "turn": 12,
+   "evidence": "أستطيع أن أقول هو كان إلحاد قائم على جهد بدليل إنه كثير منهم اللي هم الحمد لله تراجعوا الآن هم أبناء المساجد",
+   "issue": "religion-dawa",
+   "position": "The atheism common among students then was based on ignorance, since many later returned and are now mosque-goers.",
+   "stance": "unqualified",
+   "reason": "Many of those atheists later became observant.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "ASR 'جهد' most likely 'جهل' (ignorance)."
+  },
+  {
+   "turn": 14,
+   "evidence": "أحببت اللغة العربية لدرجة التعصب ما كنت أطيك أن أسمع واحد من طلاب مدرستي يتكلم ولو كلم عبري",
+   "issue": "identity",
+   "position": "He loved Arabic 'to the point of fanaticism' and could not bear fellow students using even one Hebrew word; love of Arabic led him to Islamic thought.",
+   "stance": "unqualified",
+   "reason": "Influence of his teacher Ahmad Hussein.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 24,
+   "evidence": "لماذا لا نفكر أن نقيم عرس إسلامي نريد أن يكون هناك كلمات موعظة للناس",
+   "issue": "religion-dawa",
+   "position": "From 1978 they founded 'Islamic weddings'/festivals as a da'wa vehicle, adapting traditional Palestinian weddings with sermons and message-bearing nashid.",
+   "stance": "unqualified",
+   "reason": "To find every means of bringing the da'wa to people.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 26,
+   "evidence": "كنت أعرف أن هناك شيء اسمه أسرة الجهاد ولكن الأحداث توافقت",
+   "issue": "ban-persecution",
+   "position": "On his 1980 arrest: he was not a member of Usrat al-Jihad; he knew of it, but events coincided around an action linked to it that led to his arrest.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "ASR 'عمل ما كان له ارتباط' is ambiguous: an act that had a link (or had no link) to Usrat al-Jihad. The explicit denial 'أنا الحقيقة ما كنت' falls in the host-assigned seg 96."
+  },
+  {
+   "turn": 34,
+   "evidence": "كانت طبيعة أعمالنا هي عبارة عن أعمال اللي تصنع لحمة الحال ما بين كل قطاعات شعبنا الفلسطيني",
+   "issue": "identity",
+   "position": "Against Israel's fragmentation of Palestinians, the movement's work (preachers from the West Bank and Gaza, the Islamic art festival) built bonds among all sectors of the Palestinian people.",
+   "stance": "unqualified",
+   "reason": "Preachers came from the West Bank and Gaza; festival troupes and audiences came from 48, the West Bank and Gaza.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 36,
+   "evidence": "تصادم هوية الحركة الإسلامية التي عرفناها تصادم ناهيتها فهمها التربوي فهمها الدعوي فهمها الفكري",
+   "issue": "knesset",
+   "position": "Knesset participation (the issue behind the movement's split) clashes with the identity of the Islamic Movement and its educational, da'wa and intellectual understanding.",
+   "stance": "unqualified",
+   "reason": "Concepts, values and principles must be preserved for it to remain an Islamic movement.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "The opening of this answer may be missing (~38 s ASR gap before seg 133), so the subject of 'تصادم' is inferred from the narration."
+  },
+  {
+   "turn": 36,
+   "evidence": "ما كان هناك تأثير شخصي لأي شخص كان هناك مفاهيم يجب أن نحافظ عليها",
+   "issue": "knesset",
+   "position": "Asked whether Sheikh Kamal Khatib had a role in the split: no personal influence by anyone; it was about principles.",
+   "stance": "rejects",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 36,
+   "evidence": "العمل الأول أن تعلنوا عن استعدادكم لخوض انتخابات الكنيسة",
+   "issue": "knesset",
+   "position": "In 2003 an intelligence mediator offered negotiations for release if the detainees declared readiness to run for the Knesset, he wrote about coexistence, and they kept away from al-Aqsa activity; he says all detainees rejected the conditions ('وضعنا هذه المطالب تحت أقدامنا').",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "mediator acting for Israeli intelligence (as recounted)",
+   "prompted": "yes"
+  },
+  {
+   "turn": 38,
+   "evidence": "حاشا لله أن نركع لإغراءات دنيوية ونقطع أنفسنا عن المسجد الأقصى المبارك",
+   "issue": "aqsa",
+   "position": "He rejected a 50-million-shekel offer from the Prime Minister's office (Barak era) to Umm al-Fahm municipality conditional on stopping work at al-Aqsa (Marwani prayer hall).",
+   "stance": "rejects",
+   "reason": "Cutting oneself off from al-Aqsa means cutting oneself off from the Quran, the Kaaba, the Prophet's mosque and the whole umma.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 44,
+   "evidence": "كان الهدف هو عملية ضرب عقلي حتى أخرج إنسان غير طبيعي غير سوي",
+   "issue": "ban-persecution",
+   "position": "The aim of the isolation was psychological 'assassination' — to break his mind so he would come out abnormal.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 48,
+   "evidence": "أنا شخصيا أجزم وأقول لم يكن هناك أي دليل",
+   "issue": "ban-persecution",
+   "position": "In the 2003 money-laundering case there was no evidence of money laundering in the criminal sense.",
+   "stance": "unqualified",
+   "reason": "Defendants openly admitted giving material, medical and educational relief in the West Bank and Gaza.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 48,
+   "evidence": "قالت هذا في ظاهره عمل إنساني ولكن ما وراء السطور هو يكوي البني التحتي للإرهاب الفلسطيني",
+   "issue": "gaza-resistance",
+   "position": "The Israeli authorities claimed the humanitarian aid was outwardly charity but in reality strengthened the infrastructure of Palestinian 'terror'.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Israeli prosecution / security establishment",
+   "prompted": "yes"
+  },
+  {
+   "turn": 51,
+   "evidence": "وأدانوني بناء على تأويلهم لأقوالي هم لا يريدون خطاب يعبر عن ثوابتنا الإسلامية",
+   "issue": "ban-persecution",
+   "position": "He was convicted (Wadi al-Joz sermon and others) not on his words as said but on Israel's interpretation of them; Israel does not want discourse expressing the constants and the right to al-Aqsa.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 55,
+   "evidence": "كانت ضربي يعني موجعة ولكن ليست في مستوى حضر الحركة الإسلامية",
+   "issue": "ban-persecution",
+   "position": "The 2008 raid on al-Aqsa Foundation and seizure of its documents was a painful blow, though not on the level of the ban of the Islamic Movement.",
+   "stance": "unqualified",
+   "reason": "The documents represent the roots of 'our history and civilisation'.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 59,
+   "evidence": "أنا كنت موكل بمهمة واحدة عندما اقتحمنا أسطول الحرية أن أغتال الشيخ رائد صلاة",
+   "issue": "ban-persecution",
+   "position": "A former Israeli security employee told an Arab restaurant owner his sole mission in the 2010 Freedom Flotilla raid was to assassinate Raed Salah; Salah says the attempt was '100%' serious.",
+   "stance": "reported",
+   "reason": "A lookalike Turkish activist was killed and an official then checked whether Salah was dead.",
+   "condition_or_uncertainty": "",
+   "whose_view": "unnamed Israeli security employee (second-hand, as recounted)",
+   "prompted": "yes"
+  },
+  {
+   "turn": 61,
+   "evidence": "البعض يحاول يقول لنا بشكل واضح كأنه كأنه بثوب نصيحة أنه ما لكم وما للمسجد الأقسى",
+   "issue": "arab-regimes",
+   "position": "Declines to name the Arab official he said in 2015 incited Israel to ban the movement; some Arab parties tell them, as 'advice', to stay out of al-Aqsa affairs.",
+   "stance": "reported",
+   "reason": "Documents exist but it is not yet time to disclose them ('كل شيء في وقته حلو').",
+   "condition_or_uncertainty": "",
+   "whose_view": "unnamed Arab officials",
+   "prompted": "yes"
+  },
+  {
+   "turn": 63,
+   "evidence": "نحن لا ننتقد التطبيع بمنطق مزاجي كل شيء يصطدم مع ثوابتنا الإسلامية العروبية الفلسطينية مرفوض",
+   "issue": "arab-regimes",
+   "position": "Rejection of normalisation is principled, not a matter of mood: anything that collides with Islamic-Arab-Palestinian constants is rejected.",
+   "stance": "rejects",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 63,
+   "evidence": "عندما فرض علي أن أحمل بطاقة شخصية رسمية هذا لا يعني أنني أتبرأ",
+   "issue": "identity",
+   "position": "Carrying an Israeli ID card was imposed on him and does not mean disowning his Islamic-Arab-Palestinian belonging.",
+   "stance": "unqualified",
+   "reason": "The ID is a consequence of the Nakba.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 73,
+   "evidence": "من يبقى في السجن هو السجان أما الأسير فسيخرج من السجن",
+   "issue": "ban-persecution",
+   "position": "To his jailer: the jailer stays in prison while the prisoner will leave; prison means dignity for the political prisoner and defeat for the jailers.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  }
+ ]
+}

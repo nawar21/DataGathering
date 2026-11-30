@@ -19,6 +19,20 @@ The pipeline is **text-only**. Collectors turn each page, post or video into tex
 
 To rebuild after new collection, run `python scripts/build_corpus.py`.
 
+## Public speech: interviews, radio and broadcasts ([research/](research/README.md))
+
+Follows the *Public Speech Research Guide*. It holds:
+
+- a search log (hits and misses);
+- an appearance register in which reposts of one broadcast count once;
+- a person × year coverage sheet;
+- Whisper transcripts of uncaptioned interviews, run on a rented GPU with no media kept;
+- a 12-appearance annotation pilot with its [codebook](research/CODEBOOK.md).
+
+Results so far are in [research/FINDINGS.md](research/FINDINGS.md).
+
+**Website:** [docs/index.html](docs/index.html) is the full browsable site: people with photos, own words, sources, timeline, appearances, coverage and pilot annotations. Rebuild it with `python scripts/build_research.py && python scripts/build_site.py`.
+
 ## Phase 1 source map (approved; collection running)
 
 | File | Content |

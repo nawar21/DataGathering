@@ -27,3 +27,7 @@ videos/*/.work/verify/
 videos/*/.thumbnails/
 videos/*/.waveform-cache/
 videos/*/.work/asr/*.err
+
+# research scratch logs
+research/.*.log
+!research/transcripts/

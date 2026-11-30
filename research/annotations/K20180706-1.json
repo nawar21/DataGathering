@@ -1,0 +1,792 @@
+{
+ "appearance_id": "K20180706-1",
+ "source_id": "YT:-_Pff7EFfrM",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Al Jazeera Mubasher evening programme ('مباشر مع', 6 Jul 2018): the host interviews Sheikh Kamal Khatib, introduced as head of the Freedoms Committee of the Follow-Up Committee, by satellite from Nazareth, with phone-in callers from Egypt, Kuwait, Doha, Tunis and Sudan, a Facebook question, and a news report on Khan al-Ahmar. Subjects: the 100th day of Gaza's Return Marches, the 'Deal of the Century', Arab regimes ('failures and oppressors'), Raed Salah's release that day to house arrest, an Israeli-sponsored Muslim fatwa council, and the planned eviction of Khan al-Ahmar. The upload ends as the channel moves to World Cup news.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 0.0,
+   "end": 100.65,
+   "speaker": "host",
+   "speaker_evidence": "introduction (introduces Sheikh Kamal Khatib, Nazareth, by satellite; seg 6 opens with the guest's brief greeting 'بكم حياكم الله'; first question on the Return Marches)",
+   "question_ref": "",
+   "segs": [
+    0,
+    8
+   ],
+   "raw_text": "أهلا بكم تطورات متسارعة تشهدها السحة الفلسطينية خلال الفترة الأخيرة في ظل الخطوات المتلاحقة والترتيبات الأمريكية لما يسمى بصفقة القرن والتي تهدف حسب الكثير من المراقبين إلى تصفية القضية الفلسطينية بالكامل لصالح دولة الإحتلال الإسرائيلية التي تسرع خطواتها لإزالة تجمعات فلسطينية شرق القدس وإجلاء سكانها بهدف توسيع أنشاطها الإسرطانية وعزل القدس تماما عن الضفة الغربية. أما في قطاع غزة فيواصل الفلسطينيون فعليات مسيرات العودة الكبرى لشهر الرابع على التوالي. بهدف تثبيت الحق المشروع للشعب الفلسطيني وحماية ثوابته وكسر الحصار عن قطاع غزة. حول هذه التطورات المتلاحقة نلتقي مع الشيخ كمال خطيب. رئيس لجنة الحريات في لجنة المتابعة العليا للجماهير العربية. والذي ينضم إلينا عبر الأقمار الصناعية من مدينة الناصرة. أهلا بك شيخ كمال معنا في هذا الحلقة من مباشر معه في المسائية أهلا بكم حياكم الله لو بدأنا من حدث اليوم هناك أكثر من حدث حدث اليوم نبدأه من قطاع غزة ومسيرات العودة واليوم هو اليوم 100 من هذه المسيرات التي بدأت في الثلاثين من مارس الماضي والأرقام الأخيرة تقول أن هناك عدد من الشهداء والجرحة عشرات من الجرحة في رأيك ما هي الرسالة التي يراد لها أن تنتشر عن هذه المسيرات التي تدخل يومها المئة بسم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 104.3,
+   "end": 255.43,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "introduction (answers turn 1)",
+   "question_ref": 1,
+   "segs": [
+    9,
+    22
+   ],
+   "raw_text": "الله الرحمن الرحيم الحقيقة أن هذه المسيرات ومن خلالها طبعا ونتج منها الشهداء بمئاتهم والجرحى بآلافهم وأصحاب الإعاقات بنفس العدد هذه لم تكن يوما من الأيام غاية عند أبناء شعبنا الفلسطيني بقدر ما أنها وسيلة من أجل إعادة وضع القضية الفلسطينية ليس فقط على الطاولة وإنما تصويب وجهتها بعد إذ حاول البعض أن يحرف بوصلة النضال الفلسطيني عبر وهم اسمه أوسلو طوال 25 عاما ثم بات هؤلاء يتلقون ما يمليه عليهم سواء كان المغتصب الإسرائيلي أو من يمالئه أقصد بذلك الإدارة الأمريكية شعبنا الفلسطيني إذن من يوم أن وقف ترامب في 6 ديسمبر من العام 2017 وأعلن عن قراره بنقل السفارة الأمريكية من تل أبيب إلى القدس هذا يعني أن شعبنا أدرك أن إدارة ترامب إدارة فعلا تسير وفق أجندات وإدارة فعلا تريد أن تنفذ سياسات طالما لم يتجرأ من سبقوه عليها لماذا لم يتجرأ ولماذا هو الآن يتجرأ لأن هناك لوبي ديني برئاسة نائب الرئيس مايك بينيس الذي يؤمن بعودة المسيح والذي يؤمن بأن عودة المسيح تتطلب وجود دولة للشعب اليهودي وبالتالي هذا الدعم اللامحدود وهذا الإصرار على ما يسمى صفقة القرن فعلا لطي صفحة القضية الفلسطينية هذا يعني أن شعبنا بات كما يقال ظهره إلى الحائط القيادة الفلسطينية قد انحرفت بوصلتها وإذا كانت أنظمة عربية قد تمالأت وتواطأت وتآمرت عبر معرفتها بتفاصيل صفقة القرن عبر وجود مجتمع دولي منافق متلون إذن بات شعبنا يدرك الآن أن ليس أمامه إلا خيار أن يبحث عما يجعل قضيته تعود إلى الواجهة مسيرات العودة إذن أقول مسيرات العودة لم تكن يوما من الأيام غاية بقدر ما أنها وسيلة ووضح أنها وسيلة مجدية ونافعة وأعادت شعبنا إلى الواجهة وأعادت قضيته لتصبح قضية كل الدنيا بل وعاد شعبنا الفلسطيني نفسه ليدرك أنه لن يحك جلده مثل ظفره حتى لو كان ثمن ذلك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 255.43,
+   "end": 287.0,
+   "speaker": "host",
+   "speaker_evidence": "handoff ('الشيخ كمال'; question why he wrote the Deal of the Century will fail; seg 23 opens with the end of the previous answer)",
+   "question_ref": "",
+   "segs": [
+    23,
+    25
+   ],
+   "raw_text": "مئات الشهداء وألاف الجرحى الشيخ كمال معلوم أن هناك كانت جولة لكوشنر في منطقة الشرق الأوسط ذهب فيها إلى مصر والأردن ودول أخرى وبعد ذلك حدثت بعض التحركات ميركل تذهب إلى الأردن كل هذه التحركات هناك من يرى أن هذه التحركات هي السعداد للإعلان عن صفقة القرن لكنك أنت كتبت عن صفقة القرن أنها ستفشل لماذا؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 290.41,
+   "end": 406.62,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 35 ends with the host's interjection 'قبل هذه الأولويات دعنا ننوه')",
+   "question_ref": 3,
+   "segs": [
+    26,
+    35
+   ],
+   "raw_text": "لأني على يقين من أن قضية شعبنا الفلسطيني هي قضية شعب عادل أولا ثم هي قضية لها بعدها الحضاري الديني باعتبار أن صلب قضية فلسطين هي القدس وهو المسجد الأقصى المبارك وبالتالي الصراع لا يمكن أن يبقى صراعا فلسطينيا بقدر ما أنه صراع بين المشروع الصهيوني وبين الأمة الإسلامية التي لكل أبناء أهل 1700 مليون مسلم لهم علاقة بفلسطين قضية فلسطين وقضية القدس والمسجد الأقصى المبارك وبالتالي أن يجتمع الآن أمريكا وعكاكيزها من الأنظمة العربية وإسرائيل لما يسمى صفقة القرن أنا أجزم أنها ستكون عليهم لعنة القرن هؤلاء نعم الاجتماعات السرية والعلنية ووجود وفود عربية وعالمية تتحرك منهم من يذهب إلى أمريكا ومنهم من يذهب إلى موسكو ومنهم من يجلس سرا في تل أبيب ومنهم من يجتمع في العقبة أجهزة المخابرات لإسرائيل وأنظمة عربية تجتمع في الأردن في العقبة هذا يشير إلى أنهم متخوفون ومتخوفون جدا من أن تخطيطهم ومكرهم لا يمكن أبدا أن يرحب به شعبنا ولا أمتنا لذلك إسرائيل الآن وهي تظن الدنيا تبتسم لها وهي تظن أن عبر إدارة ترامب وعبر وجود تواطئ عربي وعبر وجود آمر فلسطيني مع الأسف من خلال التضيق على غزة وحصار غزة ومحاولة تحييد غزة هذا يعني شيء واحد ووحيد أن المشروع الصهيوني يدرك أن هناك مرحلة لابد أن يضع فيها نقاط على الحروف وإلا فسيفوته القطار. وأنا أدرك أن القطار سيفوتهم. وأن الظروف لا يمكن أبدا إلا أن تجعل شعوبنا تمسك الأمر بأيديها. لكن هناك أولويات. قبل هذه الأولويات دعنا ننوه",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 406.62,
+   "end": 437.08,
+   "speaker": "host",
+   "speaker_evidence": "handoff (invites viewer calls; asks whom he meant by 'failures and oppressors who will depart')",
+   "question_ref": "",
+   "segs": [
+    36,
+    38
+   ],
+   "raw_text": "لمشاهدين الكرام إلى أنه يمكنكم المشاركة معنا في هذا الحوار بطرح الأسئلة التي تريدون طرحها على الشيخ كمال الخطيب عبر أرقام الهاتف التي تظهر على الشاشة وأيضا بالتعليق وطرح الأسئلة على البث المباشر للحلقة عبر مواقع التواصل الاجتماعي فيسبوك وتويتر والتي سوف ننقلها للشيخ كمال الخطيب شيخ كمال أنت كتبت أيضا في مقالك الأخير فاشلون وظالمون وسيرحلون بمن تقصد هؤلاء",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 439.99,
+   "end": 557.47,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 48 ends with the host opening the phone lines)",
+   "question_ref": 5,
+   "segs": [
+    39,
+    48
+   ],
+   "raw_text": "أقصد بلا تلعثم ولا تردد أقصد الأنظمة العربية أصحاب الجلالة والفخامة والسيادة والسمو والمعالي أتحدث عن المتواطئين والمفرطين بقضية فلسطين أتحدث عن الذين اغتصبوا إرادة شعوبهم أتحدث عن الإنقلابيين أتحدث عن الملوك وأبناء الملوك الذين يتواصلون سرا وعلنا الذين يتآمرون على القدس الذين يعتبرون أبطال غزة إرهابيين هؤلاء كلهم لم يقدموا لشعوبهم إنجازا عسكريا ولا إنجازا اقتصاديا ولا إنجازا علميا وإنما هم الذين يتردون وسريعا بشعوبهم يظنون أنهم يريدون أن يسابقوا الزمن عبر حالة انفتاح غير عادية لشعوبهم هؤلاء أنا قلت أنهم نعم فاشلون وأنهم ظالمون بالظلم الذي يمارس ضد الشعوب وبالقهر الذي يمارس أنا ذكرت على ذلك مثال واسمح لي أن أذكره أي ظلم أعظم من أن هذا السوري الذي كان يسكن الجولان في العام 67 دمرت قراه دمرت مدنه ورحل إلى حوران لاجئا انتظر أربعين سنة لأن يأتي حافظ الأسد فيعيده إلى الجولان إلى قراه إلى مدنه ها هي أربعين سنة بل خمسين سنة لم يأتي الجيش السوري ليحرر الجولان وإنما جاء ليهجر أهل حوران وليهجر معهم ضيوفهم من الجولان الذين أتوا لهم في العام 67 لذلك عار كبير أن هذا السوري اليوم يأتي ليهرب من الجيش السوري ليختبئ عند الإسرائيلي ليحميه من هو الإسرائيلي هو الذي هجره في العام 67 هذا ظلم كبير أن هذا المصري اليوم بات يقول يتمنى أن لو عاد حسن مبارك في ظل المقارنة بخصوص مصر الشيخ يمال لأنه فتحنا باب الاتصالات مع الجهور",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 557.47,
+   "end": 562.65,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (introduces caller from Egypt)",
+   "question_ref": "",
+   "segs": [
+    49,
+    49
+   ],
+   "raw_text": "معنا اتصال الشيخ الحاج محمود من مصر تفضل حاج محمود لو لك سؤال",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 563.34,
+   "end": 602.56,
+   "speaker": "caller",
+   "speaker_evidence": "inferred from content (caller 'Hajj Mahmoud' from Egypt; garbled audio, objects to remarks about Egypt)",
+   "question_ref": "",
+   "segs": [
+    50,
+    54
+   ],
+   "raw_text": "الشيخ كمال الخطيب عليكم السلام ورحمة الله وبركاته حج كمال الخطيب فضل هو بيقول بصر بيميت ألف والاقتصاد بالشيخ كمال ما بصر يقال له من سبب فلسطين وحرب فلسطين فأنت لما تتكلم تتكلم بعدل براحة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 603.88,
+   "end": 623.59,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (asks the caller to put his question)",
+   "question_ref": "",
+   "segs": [
+    55,
+    56
+   ],
+   "raw_text": "حج محمود أنت حرك شايف أن الموضوع نقل السفارة الإسرائيلية وصفقة القرن هل ممكن أن تنجح وتقضي على القضية الفلسطينية أم الأمر سيفشل تفضل تفضل تسمعينك يا حاجة محمود تفضل لا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 629.35,
+   "end": 645.75,
+   "speaker": "caller",
+   "speaker_evidence": "inferred from content (Hajj Mahmoud asks whether peoples will make the deal fail)",
+   "question_ref": "",
+   "segs": [
+    57,
+    58
+   ],
+   "raw_text": "احنا بنتكلم على الصفقة كلها يعني على الدول يعني عن صفقة القرن المتعلقة بقضايا فلسطينية واكيد مش مصر لوحدها انت شايف ان الصفقة ديها تنجح ولا ستقوم الشعوب وتفشلها نعم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 11,
+   "start": 646.74,
+   "end": 654.89,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (thanks caller, introduces caller Saad from Kuwait)",
+   "question_ref": "",
+   "segs": [
+    59,
+    59
+   ],
+   "raw_text": "اشكرك يا حاجة محمود شكرا جزيلا لك على الاتصال معانا الاساس سعد من الكويت تفضل اساس سعد اهلا وسهلا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 12,
+   "start": 669.95,
+   "end": 686.66,
+   "speaker": "caller",
+   "speaker_evidence": "inferred from content (caller Saad from Kuwait; seg 60 'اشتركوا في القناة' is an ASR hallucination over unclear caller audio)",
+   "question_ref": "",
+   "segs": [
+    60,
+    61
+   ],
+   "raw_text": "اشتركوا في القناة تنكروها هذا لا يجوز حرام عليكم أشكرك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 13,
+   "start": 687.46,
+   "end": 744.09,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (thanks caller; reads news of Raed Salah's release to house arrest; asks guest to reply briefly to the callers)",
+   "question_ref": "",
+   "segs": [
+    62,
+    67
+   ],
+   "raw_text": "أشكرك حق أستاذ سعد من الكويت شكرا جزيلا لك يعني لم ينكر أحد وقوف مصر لم أحص في كلام الشيخ كمال هذا الإنكار وسيرد الشيخ كمال على هذا الكلام لكن فرجت سلطات الاحتلال عصرى اليوم الجمعة عن الشيخ رائد صلاح رئيس الحركة الإسلامية داخل الخط الأخضر بعد أن رافضت المحكمة المركزية الإسرائيلية في حيفا اليوم الاستناف الذي قدمته النيابة العامة ضد قرار محكمة صلح القاضي بإطلاق صراحه بعد اعتقال قرب أحد عشر شهرا وتضمن قرار الإفراج عن الشيخ رائد شروطا مشددة تشمل الإقامة الجبرية في منزله في كفركنة مع منعه من التواصل إلا من أقارب الدرجة الأولى والثانية ومنعه من استخدام وسائل الاتصال ومن الخطابة والحديث مع وسائل الإعلام الشيخ كمال لو لك تعليق سريعا ردا على اتصال الحج محمود والأستاذ سعد ملكويت سريعا فقط",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 14,
+   "start": 746.79,
+   "end": 786.63,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "handoff (replies to the Egyptian and Kuwaiti callers)",
+   "question_ref": 13,
+   "segs": [
+    68,
+    71
+   ],
+   "raw_text": "الحقيقة أولا لم أردت أن أسيء إلى الشعب المصري الشقيق العزيز الغالي إنما قلت أنا بأن هذا الشعب المصري مظلوم وهذا الشعب المصري اغتصبت إرادته وبالتالي أولويات الشعب المصري أو الشعب السوري قبل أن تكون القضية الفلسطينية فإنها قضية التخلص من هؤلاء الطواغيت الذين يقفون حجر عثرة أمام أن تمهد الطريق من أجل الوصول إلى القدس الشريف الحرص على بقاء بشار ولا الدعم غير المحدود للسيسي في مصر إلا من أجل إعاقة طريق عودة فلسطين إلى حضن شعوبنا وإلى أن تكون عربية إسلامية خالصة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 15,
+   "start": 786.63,
+   "end": 799.37,
+   "speaker": "host",
+   "speaker_evidence": "handoff (asks about Raed Salah's release)",
+   "question_ref": "",
+   "segs": [
+    72,
+    73
+   ],
+   "raw_text": "بالحيث عن الشيخ رائد صلاح والإفراج عنه اليوم الشيخ كمال فكرة الإفراج الشيخ رائد صلاح نريد أن نطمئن على الشيخ رائد صلاح",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 16,
+   "start": 802.22,
+   "end": 931.75,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 84 ends with the host's next question about Raed Salah's smile)",
+   "question_ref": 15,
+   "segs": [
+    74,
+    84
+   ],
+   "raw_text": "الشيخ رائد ذكر أنه اعتقل يوم 15 آب من العام 2017 بعد أحداث المسجد الأقصى المباركة والهبة المقدسية المجيدة التي تمثلت برباط أهلنا ورفضهم نصب البوابات الإلكترونية على مداخل المسجد الأقصى المبارك يومها اتهم الشغرائد بالتحريض والدعوة إلى العنف لكن الحقيقة اعتقاله كان سلسلة ضمن إجراءات تعسفية وملاحقات قامت بها المؤسسة الإسرائيلية بعد قرار حظر الحركة الإسلامية في نهاية العام 2015 واعتبارها تنظيما إرهابيا خارج عن القانون لذلك واحد من التهم الموجهة للشغرائد كانت عمله لإحياء تنظيم إرهابي محظور يقصدون بذلك الحركة الإسلامية التي الشيغ رايد كان رئيسها وأحد بناتها بعد 11 شهر من الاعتقال من خلال مداولات طبعا في القضاء تم التوصل إلى أن يتم إطلاق صراحة الشيغ رايد إلى حبس منزلي لحين انتهاء الإجراءات القضائية والبد في ملفه لكن القضية هي قضية سياسية من الدرجة الأولى لو كانت قضية فعلا أمنية وتهم خطيرة كما زعموا لما كان بالإمكان إطلاق صراح الشيخ رائد لكن اليوم بهذا القرار وبخروج الشيخ رائد وهذا الالتفاف الجماهيري وهذا الاستقبال غير العادي لأهلنا فيه مدينة كفركنة للشيخ رائد صلاح أكد شعبنا على أن الشيخ رائد له مكان في القلوب ليس لشخصه فقط وإنما لثوابته والحفاظ عليها ولأنه فعلا ضحى من سنوات عمره الكثير من أجل خدمة قضية شعبنا الفلسطين وفي أولها ومقدمتها قضية القدس والمسجد الأقصى المبارك الشيخ رائد الآن سيكون في سجن منزلي إقامة جبرية بظروف قاسية وقاسية جدا فرضتها عليه المحكمة الإسرائيلية لكن قلت وأؤكد على أن الشيخ رائد لا يمكن بحال من الإحوال أن يساوم ولن نساوم أبدا على وحدانية حقنا في المسجد الأقصى المبارك الشيخ مالي الصور التي نعرضها الآن للشيخ",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 17,
+   "start": 931.75,
+   "end": 946.74,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    85,
+    86
+   ],
+   "raw_text": "رائد صلاح وهو يخرج من محبسه ما زال محتفظا بابتسامته يعني منذ أن تم تصويره في هذه المقاطع مقاطع اليوم أقذت اليوم وهو يخرج محبسه لم يتخلى عن ابتسامته الشيخ رائد ماذا تقول لهذا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 18,
+   "start": 949.27,
+   "end": 1019.95,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 92 ends with the host cutting in for calls)",
+   "question_ref": 17,
+   "segs": [
+    87,
+    92
+   ],
+   "raw_text": "يعني الشيخ رائد ولدت معه الابتسامة وهو ولد معها هذا من فضل الله عز وجل عليه لا يعرف إلا أن يبتسم ومن يبتسم إذن هو لا يعرف إلا الأمل إذن هو لا يعرف إلا الثقة إذن هو لا يعرف إلا التفاؤل إذن هو لا يعرف إلا اليقين بصدق عقيدته وطريقه ومنهجه ثم صدق اعتقاده بأن يوما من الأيام ستتحقق أمنياته والمشروع الذي يعمل من أجله الشيخ رائد لا يعرف لا اليأس ولا الملل ولا الإحباط ولا القنوط ولا التقاعد ولا التباكي يعرف العزم ثم توكل على الله سبحانه وتعالى وبالتالي نحن على يقين إن لم يكن اليوم فغدا هذا مشروع قد بذر بذره وحتما سيأتي يوم الحصاد المتمثل برحيل هذا الاحتلال الصهيوني عن القدس والمسجد الأقصى المبارك هكذا قال لنا التاريخ وهكذا يقول لنا الواقع وهكذا تقول لنا العقيدة الشيخ رائد إن كان اليوم أو غدا هو أو غيره سيأتي يوما من سيقطف ثمار الجهد الذي بذله الشيخ رائد وغيره طبعا من خير عذراً شيخ كمال لأن هناك عدد من الاتصالات والتعليقات معنا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 19,
+   "start": 1019.95,
+   "end": 1022.35,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (introduces caller Ayoub from Doha)",
+   "question_ref": "",
+   "segs": [
+    93,
+    93
+   ],
+   "raw_text": "سيد أيوب من الدوحة فضل سيد أيوب",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 20,
+   "start": 1023.12,
+   "end": 1068.1,
+   "speaker": "caller",
+   "speaker_evidence": "inferred from content (caller Ayoub from Doha: peoples are 'zero in the equation'; seg 99 ends with the host thanking him)",
+   "question_ref": "",
+   "segs": [
+    94,
+    99
+   ],
+   "raw_text": "أهلاً بك سمي جاهد أهلاً بك حضرتك أولاً أهني الشيخ رائد فلاح وأهني الأمة الإسلامية كلها بخروجه وحريةه بالنسبة لصفقة القاعدة واضح أن الشعوب صفر في المعادلة هذا تصوري يعني الأنظمة العربية وفسادها هم بيعملوا كل اللي هم عايزينو الشعوب ملهاش أي دور في أي حاجة يعني شايف حراك أن التعويل على الشعوب أن الشعوب سترفض هذا الأمر لا الأمر ده يعني متجاوز الشعوب الشعوب ملهاش يعني مش موجودة أصلا نعم أشكرك أستاذ أيوب من الدوحة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 21,
+   "start": 1068.1,
+   "end": 1141.5,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (relays Ayoub's point and a Facebook question; connection to guest fails)",
+   "question_ref": "",
+   "segs": [
+    100,
+    106
+   ],
+   "raw_text": "شكرا جزيلا لك يعني الشيخ كمال ربما يعني كلام أستاذ أيوب أن شعوب صفر في المعادلة في مواجهة سفقة القرن. هناك أيضا سؤال من نور الحق على الفيسبوك. يقول هل ستكون سفقة القرن نهاية الحكام الظلمة؟ فما ردك عليهما؟ الشيخ مال هل تسمعني؟ الشيخ كمال كنت أقول لك أن المتاصل سيد أيوب من دوحة يقول أن الشعوب صفر في المعادلة فيما يخص صفقة القرن وأنه لا يعول على الشعوب بشيء أو بآخر وفي المقابل هناك سؤال من نور الحق على الفيسبوك يقول هل ستكون صفقة القرن نهاية الحكام الظلمة فما ردك الشيخ كمال هل تسمعني أم يبدو هناك مشكلة في التواصل مع الشيخ كمال الخطيب",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 22,
+   "start": 1144.62,
+   "end": 1184.94,
+   "speaker": "other:news report narrator",
+   "speaker_evidence": "inferred from content (news package on the Israeli raid on Khan al-Ahmar)",
+   "question_ref": "",
+   "segs": [
+    107,
+    110
+   ],
+   "raw_text": "أظهرت مقاطع مصورة عديدة تعدي قوات الاحتلال على العشرات من الفلسطينيين بينهم نساء تم خلع حجابهن واعتقالهن خلال عمليات قمع لحشود الفلسطينيين الذين تصدوا لأليات عسكرية اقتحمت قرية الخان الأحمر شرق منية القدس المحتلة تمهيدا لهدمها وقال هلال الأحمر الفلسطيني إن 35 فلسطينيين أصيبوا خلال الاشتباكات التي وقعت في الخان الأحمر فيما أصدرت المحكمة العليا الإسرائيلية قرارا مؤقتا بتجميد قرار الهدم بعد التماس تقدم به سكان تجمع ضد قرار تهجيرهم قصرا من الأرض التي سكنوها منذ عام 1953",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 23,
+   "start": 1252.91,
+   "end": 1312.4,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (comments on the Khan al-Ahmar footage; introduces caller Taher from Tunis)",
+   "question_ref": "",
+   "segs": [
+    111,
+    117
+   ],
+   "raw_text": "بالطبع هذه الصور كانت الاقتحام قوات الاحتلال الإسرائيلي لخان الأحمر وخان الأحمر هو تجمع من التجمعات الفلسطينية بين رمالة والقدس وبين أريحة والقدس وهذه التجمعات هنا قرار محكمة بإخلاء هذه التجمعات وفي حال خلو هذه التجمعات وبناء مستوطنات إسرائيلية عليها سيتم عزل القدس عن الضفة الغربية. لكن هناك قرار من المحكمة بتعليق هذا القرار. قرار الهدم. لأن هناك إدانات دولية من سفراء دول مثل ألمانيا وبريطانيا وفرنسا لهذا الأمر. وما زلنا في التواصل معكم معنا اتصال من سيد طاهر من تونس. أفضل سيد طاهر. أهلا بك سيد طاهر. أهلا بك سيد طاهر. أهلا بك سيد طاهر.",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 24,
+   "start": 1322.87,
+   "end": 1367.19,
+   "speaker": "caller",
+   "speaker_evidence": "inferred from content (caller Taher from Tunis; segs 118-119 'اشتركوا في القناة' are an ASR hallucination over caller audio)",
+   "question_ref": "",
+   "segs": [
+    118,
+    120
+   ],
+   "raw_text": "اشتركوا في القناة هم المجرمين. والعرب إن شاء الله ينتصروا على ما قريب.",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 25,
+   "start": 1368.77,
+   "end": 1392.11,
+   "speaker": "host",
+   "speaker_evidence": "handoff (guest back on line; repeats Ayoub's point and the Facebook question)",
+   "question_ref": "",
+   "segs": [
+    121,
+    123
+   ],
+   "raw_text": "أشكرك سيد طاهر من تونس. شكرا جزيلا لك عدى إلينا الشيخ كمال الخطيب. الشيخ كمال قبل الحديث عن قرية الخان الأحمر. كان هناك سؤال من أيوب من الدوحة بيقول أن الشعوب هم صفر في هذه المعادلة. وأيضا نور الحق قال هل ستكون صفقة القرن نهاية الحكام الظلمة؟ فبماذا ترد عليهم؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 26,
+   "start": 1395.82,
+   "end": 1490.2,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 131 ends with the host returning to calls)",
+   "question_ref": 25,
+   "segs": [
+    124,
+    131
+   ],
+   "raw_text": "نعم نعم أنا على يقين أن الشعوب لا ليست صفرا في هذه المعادلة الشعوب هي من ستقول كلمتها ولأنهم يخافون من شعوبهم فهم يريدون استباق الأحداث لمحاولة طي قضية شعبنا الفلسطيني في ظل وجود أنظمة متآمرة هم يعلمون أن الشعوب شعوب خيرة وحية ومباركة كما فاجأت شعوبنا في مطلع العام 2011 فإنها ستفاجئ إن شاء الله في جعل هؤلاء الذين يتربصون بها الدوائر اليوم والذين يريدون سرقة خيراتها يندمون أن لو أمهاتهم لم تلدهم يوما صفقة القرن هذه حتما ستفشل لأنها صفقة تعاكس تيار إرادة شعوبنا كما قلت صفقة تريد سرقة شيء في ظل غفلة الشعوب عما يجري حولها أو عدم قدرتها على أن تفعل شيء في هذه المرحلة لكن شعبنا الفلسطيني الحي الذي يقدم الشهداء شعبنا المرابط في القدس شعبنا في الداخل الفلسطيني الذي يقف في مواجهة مشاريع الأسرل والتويد هذا الفلسطيني في الشتات الذي لا يمكن أن ينسى وطنه وحتما سيعود على من ستطبق صفقة القرن هل ستطبق على الحجارة الصماء أم أنها ستطبق على البشر والبشر الفلسطينيون لم يقبلوا بها حتى وإن تواطأ بعض الفلسطينيين عليها أو تواطأ بعض العرب معهم لن تمر صفقة القرن نعم ما زلنا في استقبال الاتصالات ومعنا سيد عوض",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 27,
+   "start": 1490.2,
+   "end": 1498.89,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (introduces caller Awad from Sudan; seg 133 mixes greetings)",
+   "question_ref": "",
+   "segs": [
+    132,
+    133
+   ],
+   "raw_text": "من أسودان فضل سيد عوض السلام عليكم ورحمة الله وبركاته عليكم السلام ورحمة الله وبركاته سؤالك للشيخ كمالة فضل",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 28,
+   "start": 1499.88,
+   "end": 1501.34,
+   "speaker": "caller",
+   "speaker_evidence": "inferred from content (caller Awad, greeting only)",
+   "question_ref": "",
+   "segs": [
+    134,
+    134
+   ],
+   "raw_text": "حضر سلام عليكم وبركاته",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 29,
+   "start": 1502.7,
+   "end": 1505.4,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content",
+   "question_ref": "",
+   "segs": [
+    135,
+    135
+   ],
+   "raw_text": "عليكم السلام ورحمة الله وبركاته تفضل سيد عوض",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 30,
+   "start": 1506.68,
+   "end": 1512.82,
+   "speaker": "caller",
+   "speaker_evidence": "inferred from content (caller Awad, inaudible)",
+   "question_ref": "",
+   "segs": [
+    136,
+    136
+   ],
+   "raw_text": "يعني",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 31,
+   "start": 1512.82,
+   "end": 1539.94,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (drops caller Awad, introduces caller Fahd from Doha)",
+   "question_ref": "",
+   "segs": [
+    137,
+    139
+   ],
+   "raw_text": "نأسف حاول تصال بنا مرة أخرى سيد عوض لأن صوته غير واضح ومعنا تصال سيد فهد من الدوحة تفضل سيد فهد عليكم السلام ورحمة الله وبركاته تفضل سيد فهد",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 32,
+   "start": 1541.22,
+   "end": 1558.62,
+   "speaker": "caller",
+   "speaker_evidence": "inferred from content (caller Fahd from Doha blames all Arab rulers for Gaza)",
+   "question_ref": "",
+   "segs": [
+    140,
+    142
+   ],
+   "raw_text": "أهلا بحركة تفضل وانا بحمل المسئولية كاملة متكملة اللي بيحصل في غزة وفلسطين عمتا يعني بحمل الحكام العرب جميعا هل",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 33,
+   "start": 1567.58,
+   "end": 1589.37,
+   "speaker": "host",
+   "speaker_evidence": "handoff (ends call; asks guest why he warned against a Muslim fatwa council)",
+   "question_ref": "",
+   "segs": [
+    143,
+    146
+   ],
+   "raw_text": "لك سؤال الشيخ كمال سيد فهد؟ طيب فقنا نصل مع سيد فهد من الدوحة شركة كمال كتبت يعني كنت أريد أسألك عن موضوعها ألا وهو تأسيس مجلس إفتاء المسلمين الذي يسعى لذلك إليه يعقوب سلامة حذرت منه لماذا حذرت منه",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 34,
+   "start": 1592.66,
+   "end": 1685.32,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 154 ends with the host's next question)",
+   "question_ref": 33,
+   "segs": [
+    147,
+    154
+   ],
+   "raw_text": "نعم أنا حذرت لأن هذا الرجل هو ضابط سابق في الجيش الإسرائيلي وهو غير عربي غير مسلم لكنه يتبوأ منصب كبير في وزارة الأديان الإسرائيلية ووزارة الداخلية الإسرائيلية المسؤول عن قسم الطوائف والأديان هو الآن يعمل من أجل تأسيس مجلس إفتاء للمسلمين طبعا الهدف منه أن يكون هذا المجلس وسيلة لاستصدار فتاوى تتلاءم مع السياسة الإسرائيلية الغاشمة هو يريد مفتي كأحمد حسون في سوريا وكعلي جمعة سابقا في مصر وكالهباش في رمالة يريد أن يكون مجلس إفتاء مناكف لمجلس إفتاء فلسطيني إسلامي طبعا موجود وله ثقة واسعة بين أهلنا في الداخل الفلسطيني هو يريد من خلال مجلس الإفتاء هذا أن يبتز ويستظر فتاوى تشرع اقتحامات اليهود الأقصى يريد أن يستظر فتاوى من أجل القبول بنبش المقابر الإسلامية يريد استظار فتاوى تبيح وتسمح للفلسطين المسلم بأن يتجنت في أجهزة الأمن الإسرائيلية إذن هو يريد مجلس إفتاء يتلاءم مع مقاسات المؤسسة الإسرائيلية وبالتالي أنا حذرت الإخوة الأئمة والعلماء من أن يقعوا في هذا الفخ وأن يرفضوا رفضا مطلقا لأنهم سيصبحوا في حالة شك وريبة من قبل أبناء شعبهم شك كمال لو",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 35,
+   "start": 1685.32,
+   "end": 1709.6,
+   "speaker": "host",
+   "speaker_evidence": "question-form (question on the Khan al-Ahmar eviction)",
+   "question_ref": "",
+   "segs": [
+    155,
+    157
+   ],
+   "raw_text": "انتقلنا الحيث حول اقتحام قرية الخان الأحمر يعني رغم الإدنات الدولية والديبلوماسية التي وردت من سفراء ومسؤولين في الخارجية الفرنسية والألمانية والبريطانية إلا أن قوات الاحتلال الإسرائيلية يبدو أنها مصممة على إخلاء الخان الأحمر وعدد من التجمعات الفلسطينية ما الهدف من ذلك؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 36,
+   "start": 1712.77,
+   "end": 1818.9,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 166 ends with the host's sign-off 'من الناصرة')",
+   "question_ref": 35,
+   "segs": [
+    158,
+    166
+   ],
+   "raw_text": "الهدف من ذلك هو واضح أن إسرائيل قد دفنت وشيعت إلى مثواه الأخير أوسلو حيث كان أوسلو ينص على إقامة دولة فلسطينية لكن ما بين مدينة القدس وما بين مستوطنة ومستعمرة معالي أدميم هناك أحياء فلسطينية ومنهم هؤلاء الإخوة البدو الذين هم بالمناسبة هم من الفلسطينيين الذين هجروا من أرض النقب في العام 1948 وسكنوا في هذه المنطقة شرقية القدس بين القدس وأريحة لذلك عبر هدم منازلهم وبيوتهم إسرائيل تريد أن توجد تواصل جغرافي مباشر بين القدس وبين معلي أدوميم لتصنع منها القدس الكبرى وبالتالي سيتلاشى بعد ذلك إمكانية أن تكون القدس يوما من الأيام عاصمة فلسطين هذا يعني أن هذه الخطوة هي جزء من صفقة القرن والعمل على تنفيذ قرار ترامب بأن تكون القدس عاصمة إسرائيل الأبدية والموحدة على تهجير عرب الجهلين أنا أقول شكرا لكل من يقف أي موقف إنساني ولكن لابد أن يقفوا موقف أكبر منه وأشجع منه في أن يقولوا لا لصفقة القرن في أن يقولوا لا لنقل السفارة الأمريكية إلى القدس في أن يقولوا لا في إثشال أوسلو ومنع إقامة دولة فلسطينية لأن هدم بيوت عرب الجهلين هو جزء من المشروع الكبير المتمثل به طي صفحة أوسلو وبالتالي طي صفحة أن تكون دولة فلسطينية وفق مفردات وبنود اتفاقية أوسلو من الناصرة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 37,
+   "start": 1818.9,
+   "end": 1835.26,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (thanks guest; moves to World Cup news)",
+   "question_ref": "",
+   "segs": [
+    167,
+    168
+   ],
+   "raw_text": "الشيخ كمال الخطيب أشكرك شكرا جزيلا على وجودك معنا في المساية شكرا جزيلا لك المساية مستمرة وبعد الفاصل ضمن متابعتنا لكأس العالم فرنسا تتغلب على أرقوي بهدفين مقابل شيء وتعبر المربع الذهبي بعد غياب امتدى 12 سنة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 2,
+   "evidence": "مسيرات العودة لم تكن يوما من الأيام غاية بقدر ما أنها وسيلة ووضح أنها وسيلة مجدية ونافعة",
+   "issue": "gaza-resistance",
+   "position": "Gaza's Return Marches were never an end but a means, and have proved effective: they put the Palestinian cause back on the world's agenda and corrected its direction.",
+   "stance": "unqualified",
+   "reason": "After Trump's embassy decision, with the leadership's compass diverted and Arab regimes colluding, Palestinians realised their backs were to the wall and they must rely on themselves, even at the price of hundreds of martyrs.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 2,
+   "evidence": "حاول البعض أن يحرف بوصلة النضال الفلسطيني عبر وهم اسمه أوسلو طوال 25 عاما",
+   "issue": "other",
+   "position": "Oslo/Palestinian leadership: for 25 years some tried to divert the Palestinian struggle through the 'illusion' of Oslo and ended up taking dictation from Israel and the US administration.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded gaza-resistance (Palestinian factions)."
+  },
+  {
+   "turn": 2,
+   "evidence": "لأن هناك لوبي ديني برئاسة نائب الرئيس مايك بينيس الذي يؤمن بعودة المسيح",
+   "issue": "other",
+   "position": "US policy: Trump dares to do what his predecessors did not because of a religious lobby led by Vice-President Pence, who believes the Messiah's return requires a state for the Jewish people.",
+   "stance": "unqualified",
+   "reason": "That belief explains the unlimited support for Israel and the push for the 'Deal of the Century'.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Attributes US policy to Christian end-times belief; could be coded eschatology (others' eschatology)."
+  },
+  {
+   "turn": 2,
+   "evidence": "وإذا كانت أنظمة عربية قد تمالأت وتواطأت وتآمرت عبر معرفتها بتفاصيل صفقة القرن",
+   "issue": "arab-regimes",
+   "position": "Arab regimes have colluded and conspired, knowing the details of the Deal of the Century.",
+   "stance": "conditional",
+   "reason": "none stated",
+   "condition_or_uncertainty": "«وإذا كانت»",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "The «إذا كانت» is most likely rhetorical ('given that'), not a real condition: he asserts the same collusion unconditionally in turns 4 and 6."
+  },
+  {
+   "turn": 4,
+   "evidence": "أن يجتمع الآن أمريكا وعكاكيزها من الأنظمة العربية وإسرائيل لما يسمى صفقة القرن أنا أجزم أنها ستكون عليهم لعنة القرن",
+   "issue": "other",
+   "position": "Deal of the Century: he is certain that the deal of America, its Arab-regime 'crutches' and Israel will be the 'curse of the century' on them and will fail.",
+   "stance": "unqualified",
+   "reason": "The cause is that of a just people and has a civilisational-religious dimension; the secret meetings (e.g. intelligence chiefs in Aqaba) show they fear their scheme will be rejected by the Palestinians and the umma.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 4,
+   "evidence": "صلب قضية فلسطين هي القدس وهو المسجد الأقصى المبارك وبالتالي الصراع لا يمكن أن يبقى صراعا فلسطينيا",
+   "issue": "aqsa",
+   "position": "Because Jerusalem and Al-Aqsa are the core of the Palestinian cause, the conflict cannot stay Palestinian; it is between the Zionist project and the Islamic umma of 1.7 billion Muslims.",
+   "stance": "unqualified",
+   "reason": "Every Muslim has a bond with Palestine, Jerusalem and Al-Aqsa.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no"
+  },
+  {
+   "turn": 6,
+   "evidence": "أقصد بلا تلعثم ولا تردد أقصد الأنظمة العربية أصحاب الجلالة والفخامة والسيادة والسمو والمعالي",
+   "issue": "arab-regimes",
+   "position": "The 'failures and oppressors who will depart' of his article are the Arab regimes, kings, presidents and coup-makers who collude over Palestine and Jerusalem.",
+   "stance": "unqualified",
+   "reason": "They usurped their peoples' will, call Gaza's heroes terrorists, achieved nothing military, economic or scientific, and oppress their peoples.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 6,
+   "evidence": "لذلك عار كبير أن هذا السوري اليوم يأتي ليهرب من الجيش السوري ليختبئ عند الإسرائيلي",
+   "issue": "arab-regimes",
+   "position": "It is a great shame that Syrians displaced from the Golan in 1967 are now fleeing the Syrian army to seek Israeli protection, an example of the regimes' oppression.",
+   "stance": "unqualified",
+   "reason": "For fifty years the Syrian army never came to liberate the Golan but came to displace the people of Hauran and the Golan refugees with them; Egyptians now wish Mubarak back.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 14,
+   "evidence": "أولويات الشعب المصري أو الشعب السوري قبل أن تكون القضية الفلسطينية فإنها قضية التخلص من هؤلاء الطواغيت",
+   "issue": "arab-regimes",
+   "position": "Replying to Egyptian and Kuwaiti callers: he did not insult the Egyptian people, who are wronged; the first priority of the Egyptian and Syrian peoples, before Palestine, is to get rid of the tyrants who block the road to Jerusalem.",
+   "stance": "unqualified",
+   "reason": "Support for keeping Bashar and unlimited support for Sisi exist only to block Palestine's return to the peoples.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 16,
+   "evidence": "الحقيقة اعتقاله كان سلسلة ضمن إجراءات تعسفية وملاحقات قامت بها المؤسسة الإسرائيلية بعد قرار حظر الحركة الإسلامية",
+   "issue": "ban-persecution",
+   "position": "Raed Salah's August 2017 arrest was part of a chain of arbitrary measures and prosecutions by Israel after it banned the Islamic Movement at the end of 2015 and declared it a terrorist organisation.",
+   "stance": "unqualified",
+   "reason": "One of the charges was working to revive a 'banned terrorist organisation', meaning the Islamic Movement he led.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 16,
+   "evidence": "يومها اتهم الشغرائد بالتحريض والدعوة إلى العنف",
+   "issue": "ban-persecution",
+   "position": "After the July 2017 Al-Aqsa gates protests, Raed Salah was accused of incitement and calling for violence.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Israeli authorities (charges as described by speaker)",
+   "prompted": "yes"
+  },
+  {
+   "turn": 16,
+   "evidence": "لكن القضية هي قضية سياسية من الدرجة الأولى لو كانت قضية فعلا أمنية وتهم خطيرة كما زعموا لما كان بالإمكان إطلاق صراح الشيخ رائد",
+   "issue": "ban-persecution",
+   "position": "Raed Salah's case is political of the first order, not a security case.",
+   "stance": "unqualified",
+   "reason": "Had it really been a security case with serious charges, as claimed, he could not have been released.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "«لو كانت» is a counterfactual argument supporting the claim, not a condition on it."
+  },
+  {
+   "turn": 16,
+   "evidence": "لا يمكن بحال من الإحوال أن يساوم ولن نساوم أبدا على وحدانية حقنا في المسجد الأقصى المبارك",
+   "issue": "aqsa",
+   "position": "Despite harsh house-arrest conditions, Raed Salah will never compromise, and 'we' will never compromise, on Muslims' exclusive right to Al-Aqsa.",
+   "stance": "unqualified",
+   "reason": "The crowds in Kafr Kanna show he holds a place in people's hearts for his principles and his sacrifices for Jerusalem and Al-Aqsa.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no"
+  },
+  {
+   "turn": 18,
+   "evidence": "نحن على يقين إن لم يكن اليوم فغدا هذا مشروع قد بذر بذره وحتما سيأتي يوم الحصاد المتمثل برحيل هذا الاحتلال الصهيوني عن القدس والمسجد الأقصى المبارك",
+   "issue": "eschatology",
+   "position": "The seed of Raed Salah's project has been sown and the harvest day will certainly come: the departure of the Zionist occupation from Jerusalem and Al-Aqsa, reaped by him or someone else.",
+   "stance": "unqualified",
+   "reason": "'So history tells us, so reality tells us, and so our creed tells us.'",
+   "condition_or_uncertainty": "«إن لم يكن اليوم فغدا»",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "The conditional form concerns timing only; the outcome is asserted as certain («حتما»). The host had asked only about Raed Salah's smile."
+  },
+  {
+   "turn": 26,
+   "evidence": "أنا على يقين أن الشعوب لا ليست صفرا في هذه المعادلة الشعوب هي من ستقول كلمتها",
+   "issue": "arab-regimes",
+   "position": "Against a caller who said peoples are 'zero in the equation', the Arab peoples are not zero and will have their say.",
+   "stance": "unqualified",
+   "reason": "The regimes fear their peoples and want to pre-empt events; the peoples surprised everyone in 2011 and will surprise those lying in wait for them again.",
+   "condition_or_uncertainty": "«إن شاء الله» (formulaic, in the following words)",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 26,
+   "evidence": "صفقة القرن هذه حتما ستفشل لأنها صفقة تعاكس تيار إرادة شعوبنا",
+   "issue": "other",
+   "position": "Deal of the Century: the deal will certainly fail and will not pass, even if some Palestinians and Arabs collude with it.",
+   "stance": "unqualified",
+   "reason": "It runs against the peoples' will; the deal must be applied to people, and Palestinians in Gaza, Jerusalem, the interior and the diaspora have not accepted it.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 26,
+   "evidence": "شعبنا في الداخل الفلسطيني الذي يقف في مواجهة مشاريع الأسرل والتويد",
+   "issue": "identity",
+   "position": "The Palestinians of the interior stand against projects of Israelisation and Judaisation.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no"
+  },
+  {
+   "turn": 34,
+   "evidence": "نعم أنا حذرت لأن هذا الرجل هو ضابط سابق في الجيش الإسرائيلي وهو غير عربي غير مسلم",
+   "issue": "identity",
+   "position": "He warned imams and scholars to reject absolutely a Muslim fatwa council being set up by Yaakov Salameh of the Israeli religions/interior ministry, as a rival to the trusted Palestinian Islamic fatwa council.",
+   "stance": "unqualified",
+   "reason": "Salameh is a former Israeli army officer, neither Arab nor Muslim; the council is meant to produce fatwas suiting Israeli policy (legitimising Jewish entry into Al-Aqsa, exhuming Muslim cemeteries, Muslims joining Israeli security forces), and participating imams would lose their people's trust.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "Could be coded religion-dawa (religious authority) or aqsa."
+  },
+  {
+   "turn": 36,
+   "evidence": "الهدف من ذلك هو واضح أن إسرائيل قد دفنت وشيعت إلى مثواه الأخير أوسلو",
+   "issue": "aqsa",
+   "position": "The eviction of Khan al-Ahmar shows Israel has buried Oslo: it aims to link Jerusalem to Ma'ale Adumim as 'Greater Jerusalem', ending any prospect of Jerusalem as Palestine's capital, as part of the Deal of the Century.",
+   "stance": "unqualified",
+   "reason": "The Bedouin there (refugees from the Negev in 1948) live between Jerusalem and Ma'ale Adumim; demolishing their homes creates territorial continuity.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 36,
+   "evidence": "لابد أن يقفوا موقف أكبر منه وأشجع منه في أن يقولوا لا لصفقة القرن",
+   "issue": "other",
+   "position": "Deal of the Century/Europe: he thanks European states for their humanitarian stand on Khan al-Ahmar but says they must take a bigger, braver stand by saying no to the deal and to the US embassy move.",
+   "stance": "unqualified",
+   "reason": "The demolitions are part of the larger project of closing the Oslo chapter and preventing a Palestinian state.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  }
+ ]
+}

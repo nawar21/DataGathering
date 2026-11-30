@@ -16,6 +16,7 @@ from urllib.parse import quote
 
 from build_corpus import PEOPLE, norm
 from subjects import own_item
+import site_research
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/nawar21/DataGathering"
@@ -161,6 +162,30 @@ def spark(counter):
 
 
 people_html = []
+CREDITS = json.load(open(ROOT / "docs" / "img" / "credits.json", encoding="utf-8")) if (ROOT / "docs" / "img" / "credits.json").exists() else {}
+speech_vid = {"khaled-zabarqa": "jBxq-fdQO-c"}  # Al-Hiwar, 14 Sep 2017: Zabarqa speaking (found by the YouTube sweep)
+for r in rows:
+    if r["file"].startswith("speeches/"):
+        m = re.search(r"[?&]v=([\w-]{11})", r["url"] or "")
+        if m:
+            speech_vid.setdefault(r["file"].split("/")[1], m.group(1))
+
+
+def photo(slug, name_en):
+    """(html, credit) for a person's picture: Commons portrait > frame of a video where they speak > initials."""
+    if slug and (ROOT / "docs" / "img" / f"{slug}.jpg").exists():
+        c = CREDITS.get(slug, {})
+        return (f'<img class="ph" src="@IMG@{slug}.jpg" alt="Portrait of {esc(name_en)}" loading="lazy" width="72" height="72">',
+                f'<a href="{esc(c.get("page", ""))}" target="_blank" rel="noopener">Photo</a>: {esc(c.get("author", ""))}, {esc(c.get("license", ""))}, Wikimedia Commons')
+    if slug in speech_vid:
+        v = speech_vid[slug]
+        return (f'<img class="ph" src="https://i.ytimg.com/vi/{v}/mqdefault.jpg" alt="Video still of {esc(name_en)} speaking" loading="lazy" width="72" height="72">',
+                f'Still from <a href="https://www.youtube.com/watch?v={v}" target="_blank" rel="noopener">a video where he speaks</a>')
+    ws = [w for w in re.sub(r"\(.*?\)", "", name_en).split() if w not in ("Dr.", "Prof.", "Sheikh")]
+    ini = (ws[0][0] + re.sub(r"^al-", "", ws[-1])[0]).upper() if len(ws) > 1 else ws[0][0]
+    return f'<span class="ini" aria-hidden="true">{esc(ini)}</span>', ""
+
+
 for pr in sorted(pcsv, key=lambda p: (p["priority"] != "primary", -sum(mentions[slug_of.get(p["name_en"], "")].values()))):
     slug = slug_of.get(pr["name_en"])
     m = mentions.get(slug, Counter()) if slug else Counter()
@@ -175,12 +200,13 @@ for pr in sorted(pcsv, key=lambda p: (p["priority"] != "primary", -sum(mentions[
                  f'<a href="{gh("own-words/" + slug, True)}" target="_blank" rel="noopener">Own words on GitHub</a></div></div>')
     mlink = f'<a href="{gh("people/" + slug, True)}" target="_blank" rel="noopener">{sum(m.values()):,} items mention them</a>' if slug and m else "No mentions matched"
     people_html.append(
-        f'<article class="person {pr["priority"]}"><header><h3 lang="ar" dir="rtl">{esc(pr["name_ar"])}</h3>'
-        f'<span class="en">{esc(pr["name_en"])}</span><span class="tag">{esc(pr["public_role_type"])}</span></header>'
+        f'<article class="person {pr["priority"]}"><div class="phw">{photo(slug, pr["name_en"])[0]}<header><h3 lang="ar" dir="rtl">{esc(pr["name_ar"])}</h3>'
+        f'<span class="en">{esc(pr["name_en"])}</span><span class="tag">{esc(pr["public_role_type"])}</span></header></div>'
         f'<p>{esc(pr["role"])}</p>{extra}'
         f'<div class="meta">{mlink}<div class="spark" aria-label="mentions per year">{spark(m)}</div></div>'
         f'<div class="fine">Years active: {esc(pr["active_years"])} · <a href="{esc(pr["source_url"])}" target="_blank" rel="noopener">source for role ↗</a>'
-        + (f' · <em>{esc(pr["source_note"][:160])}</em>' if "unverified" in pr["source_note"].lower() else "") + '</div></article>')
+        + (f' · <em>{esc(pr["source_note"][:160])}</em>' if "unverified" in pr["source_note"].lower() else "")
+        + (f'<div class="credit">{photo(slug, pr["name_en"])[1]}</div>' if photo(slug, pr["name_en"])[1] else "") + '</div></article>')
 
 # ---- timeline ---------------------------------------------------------------------------------
 EVENTS = [
@@ -249,6 +275,8 @@ stamp = time.strftime("%d %b %Y")
 n_own = Counter(o["who"] for o in own)
 head_years = "".join(f'<th scope="col">{y}</th>' for y in YEARS)
 
+own_counts = Counter((PRIMARY[o["who"]], year_of(o["date"]), o["type"]) for o in own)
+RS = site_research.build("@IMG@", own_counts)
 page = f"""<title>Leadership Discourse Corpus</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -324,7 +352,7 @@ ul.plain{{margin:0;padding-inline-start:18px;display:grid;gap:8px;max-width:75ch
 ul.status{{list-style:none;margin:0;padding:0;display:grid}} ul.status li{{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}} ul.status b{{font:500 13px var(--mono)}}
 footer{{margin-top:40px;font-size:13px;color:var(--muted)}}
 @media (prefers-reduced-motion:no-preference){{nav.tabs button{{transition:background .15s,color .15s}}}}
-</style>
+{RS['css']}</style>
 
 <div class="wrap">
 <div class="top">
@@ -341,6 +369,7 @@ footer{{margin-top:40px;font-size:13px;color:var(--muted)}}
   <button role="tab" id="t-timeline" aria-controls="timeline">Timeline</button>
   <button role="tab" id="t-findings" aria-controls="findings">End-times findings</button>
   <button role="tab" id="t-log" aria-controls="log">Collection log</button>
+  {RS['nav']}
 </nav>
 
 <section class="tab" id="overview" role="tabpanel" aria-labelledby="t-overview">
@@ -357,6 +386,7 @@ footer{{margin-top:40px;font-size:13px;color:var(--muted)}}
     <button class="card" data-go="sources"><b>{sum(1 for s in SOURCES if stream_rows.get(s[1]))}</b>Sources<span>Official channels, the successor outlet, archived pre-ban sites, re-uploads and press.</span></button>
     <button class="card" data-go="timeline"><b>{len(EVENTS)}</b>Timeline<span>Output per year next to the ban, arrests, trials, elections and wars.</span></button>
     <button class="card" data-go="findings"><b>{len(esch_files):,}</b>End-times findings<span>Items with end-times references, measured per period from before the ban to 2026.</span></button>
+    {RS['cards']}
   </div>
   <p class="note">This page lists titles and links. Full texts are in the <b>private</b> GitHub repo, so the GitHub links open only for accounts with access. Every item there links back to its original source, or to the Wayback Machine copy where the site is gone.</p>
   <div class="links">
@@ -434,10 +464,12 @@ footer{{margin-top:40px;font-size:13px;color:var(--muted)}}
   <p class="note">Facebook is where both men post weekly sermon videos, so this corpus under-represents 2016–2021 in particular. The corpus is also biased toward what survived online.</p>
 </section>
 
+{RS['sections']}
 <footer>Generated by <code>scripts/build_site.py</code> from <code>corpus/index.csv</code> and <code>analysis/esch_hits.csv</code>.</footer>
 </div>
 
 <script type="application/json" id="own-data">{OWN_JSON}</script>
+<script type="application/json" id="app-data">{RS['data']}</script>
 <script>
 (function () {{
   var BLOB = {json.dumps(BLOB)};
@@ -509,7 +541,8 @@ footer{{margin-top:40px;font-size:13px;color:var(--muted)}}
 }})();
 </script>
 """
-out = ROOT / "site" / "tracker.html"
-out.parent.mkdir(exist_ok=True)
-out.write_text(page, encoding="utf-8")
+page = page.rstrip() + "\n<script>" + RS["js"] + "</script>\n"
+for out, img in ((ROOT / "docs" / "index.html", "img/"), (ROOT / "site" / "tracker.html", "../docs/img/")):
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(page.replace("@IMG@", img), encoding="utf-8")
 print(out, f"{len(page) / 1024:.0f} KB", f"own={len(own)}", f"esch_files={len(esch_files)}")

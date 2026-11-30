@@ -1,0 +1,706 @@
+{
+ "appearance_id": "K20130910-1",
+ "source_id": "YT:fj5C6UY0GkA",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Studio interview on the Islamic Movement's own outlet PLS48 (10 Sep 2013): a host puts short questions to Sheikh Kamal Khatib, who answers at length, ending with a rapid-fire word-association round. Subjects: the Dabburiyya killings and violence in Arab society, the Movement's reform work and local reconciliation committees, the weakness of the Follow-Up Committee and Arab parties, the Negev/Prawer plan, the approaching October 2000 anniversary and Israeli policy on Al-Aqsa, the Movement's abstention from local elections, Gaza, Syria, and the Egyptian coup (Morsi, Sisi, Rabaa).",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 24.84,
+   "end": 48.08,
+   "speaker": "host",
+   "speaker_evidence": "question-form (welcome and question about the Dabburiyya killings; recording starts mid-introduction)",
+   "question_ref": "",
+   "segs": [
+    0,
+    1
+   ],
+   "raw_text": "أهلا وسهلا بك مأساة كبيرة قبل أيام جريمة راح ضحيتها ستة أشخاص من عائلة واحدة في دبوري ماذا تقول عبر شاشة موقع فلسطيني 48 بسم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 49.36,
+   "end": 153.35,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (answers turn 1; programme title names Sheikh Kamal Khatib; host addresses 'شيخ' at the end of seg 11)",
+   "question_ref": 1,
+   "segs": [
+    2,
+    11
+   ],
+   "raw_text": "الله الرحمن الرحيم أدعو الله جل جلاله أن يرحم الضحايا سواء كانوا في دبوري أو غيرها وما أكثرهم في هذه الأيام في مجتمعنا العربي صحيح أن حادثة دبوري كان لها صدى غير عادي في ظل أن القاتل المجرم واحد هما في نفس الوقت هو أب وهو زوج لكن من قال أن الضحايا ضحايا العنف ضحايا القتل هم فقط في دابوري نحن نشهد لا أقول قرى تتميز بكثرة ضحياها بقدر ما أننا اليوم نبيت على حادث ونستيقظ على حادث آخر أنا لا أدري ماذا كان يدور في رأس هذا الإنسان حتى يقدم على جريمة قتل بناته وزوجته ثم يقتل نفسه وقد قتل طبعا مدير البيت المسنين في دابوري لكن واضح أن هناك إشكالات اجتماعية كانت تقف خلف هذا الحدث بغض النظر عن كل الإشكالات أقول مجتمعنا ولا شك يعيش أزمة أزمة اجتماعية أزمة تربوية أزمة ثقافية أزمة إخلاقية أزمة إيمانية هذه مع بعضها البعض تشكل في النهاية نسيج وهذا النسيج فيه كثير من الخروق التي بحاجة إلى أن نرممها هل معنى ذلك أن مجتمعنا غير قابل على الإصلاح لا أبدا هو مجتمع بموازاة ما فيه من سيئين ومن مارقين على أخلاق وقيم شعبنا بنفس الموازاة بل أكثر والحمد لله فيه من الخيرين والخيرات القادرين على أن يعاكسوا التيار ويسعوا من أجل تصحيح هذه الثغرات الاجتماعية في داخل مجتمعنا شيخ يام ماذا قدمت",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 153.35,
+   "end": 158.93,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    12,
+    12
+   ],
+   "raw_text": "الحركة الإسلامية لتعزيز الأمن والسلم الاجتماعي في الداخل الفلسطيني هو",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 159.57,
+   "end": 253.55,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form",
+   "question_ref": 3,
+   "segs": [
+    13,
+    20
+   ],
+   "raw_text": "كل مشروع الحركة الإسلامية هو مشروع إصلاحي نحن حينما ندعو الشباب للتوبة والاستقامة هذا مشروع إصلاح حينما ندعو الشباب للبعد عن المخدرات هذا مشروع إصلاح حينما ندعو الشباب للبعد عن الخمور هذا مشروع إصلاح حينما ندعو الشباب للبعد عن العنف هذا مشروع إصلاح وهذا ينطلق من المسجد التي هي رسالتنا ودعوتنا الأولى لكن في نفس الوقت نحن نعتز أن مشاريعنا الأخرى حينما نحتضن آلاف الطلاب في مركز إحراء هذه ولا شك حالة من حالات إيجاد عناصر إيجابية في المجتمع طبعا وهي التي تقل من العناصر السلبية حينما نقيم مراكزنا الرياضية هذا يعني محاولة تقريب الشباب إلى مصدر التوجيه الإيجابي الحركة الإسلامية فقط في شهر 12 الأخير قامت بعقد مؤتمر كبير جدا للجان الإصلاح في كل الوسط العربي في مدينة طمرة والآن هي ما تزال عاكفة على تطوير هذه الفعالية من أجل إيجاد فعلا كوادر متخصصة في ظل أن اللجان الحالية الموجودة تحديدا لجنة الإصلاح القطرية هي لجنة نعتز بها ونحترم أفرادها لكن يبقوا أفراد غير قادرين على احتواء كل الواقع الصعب في مجتمعنا ثم قسم منهم أصبح سنه متقدما بالتالي كان لابد من وجود لجنة إصلاح محلية في كل قرية وهذا ما تسعى لحركة الإسلامية من",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 253.55,
+   "end": 261.55,
+   "speaker": "host",
+   "speaker_evidence": "question-form (seg 21 opens with the last words of the previous answer)",
+   "question_ref": "",
+   "segs": [
+    21,
+    21
+   ],
+   "raw_text": "أجل أن يكون على مستوى لجنة المتابعة العليا بمركباتها المختلفة ماذا قدمت في هذا الشأن؟ في",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 262.23,
+   "end": 337.95,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 28 ends with the host's next question 'الشيخ كمال يلاحظ...')",
+   "question_ref": 5,
+   "segs": [
+    22,
+    28
+   ],
+   "raw_text": "تقدير لجنة المتابعة هي حالة رمزية أكثر من كونها جسم بين يديه صالحيات وإمكانيات ونفوذ ومقدرات هي تتشكل من مجموعة الأحزاب التي هي في الأصل لها إمكانات لتتحرك فيها على الصعيد الشعبي والاجتماعي الحركة الإسلامية مثلا جزء من مركبات المتابعة لها نشاطها الذي ذكرت وغيره كثير طبعا بالتالي لجنة المتابعة هي بحاجة إلى أن ترعى فعلا وتستمر في جعل قضية العنف دائما في مقدمة اهتماماتها وتلزم مركباتها في الاهتمام بهذا الجانب لكن أنا في تقديري بحاجة إلى أن نقف لحظة لأقول أن الذين يريدون أن يحاربوا العنف يجب أن لا يكونوا عنفينهم وبالتالي الذين يستخدمون في مصطلحاتهم السياسية وفي صحفهم وفي ندواتهم والذين يسيئون للآخرين والذين يتطاولون على الآخرين في تقدير هؤلاء لا أقول آخر من يحق لهم الكلام عن العنف إنما يجب أن يعيدوا مراجعة خطابهم حتى يستطيعوا أن يكونوا مساهمين في التخفيف من حدة ظاهرة العنف في مجتمعنا العربي في الداخل الشيخ كمال يلاحظ أن الأحزاب",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 337.95,
+   "end": 345.91,
+   "speaker": "host",
+   "speaker_evidence": "handoff (addresses 'الشيخ كمال')",
+   "question_ref": "",
+   "segs": [
+    29,
+    29
+   ],
+   "raw_text": "العربية تتعامل بطريقة مغيرة مع اللجة المتابعة في الأونة الأخيرة أقرب إلى التجاهل ولا مبالاة لماذا برأيك؟ هو",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 346.62,
+   "end": 415.76,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form",
+   "question_ref": 7,
+   "segs": [
+    30,
+    35
+   ],
+   "raw_text": "أكثر من سبب السبب الأول أن اللجة المتابعة هي في الأصل البعض يريد أن يجعلها مظلة فقط يقف تحتها مع أننا نحن في الحركة الإسلامية اعتززنا من البداية وقلنا نعم يجب أن تكون هي حالة توافقية لكن يجب أن نبني لها نظام ودستور وتقر لها لجان وأقرت اللجان وسعى البعض طبعا لإفشالها وتعثرها وما يزال هذا إذن أقول لجنة المتابعة ليس لأنها لا تريد أن تعمل بل لأن هناك من يظن أن بعمل لجنة المتابعة يمكن أن يظهر مدى قصوره هذا من جانب الجانب الثاني أن الأحزاب في الوسط العربي خلال تجاوبها مع لجنة المتابعة ونداءاتها يبدو أنها تفكر أولا في مقدار ومردود أي عمل تقوم به على ذات الحزب أو ذات الحركة وهذا ولا شك في النهاية يقود إلى حال من التنافس الذي يخسر به مجتمعنا وطبعا فيه تتحيد أو تصبح على الهامش كل لجنة المتابعة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 415.76,
+   "end": 427.48,
+   "speaker": "host",
+   "speaker_evidence": "question-form (end of question 'كيف ترد على تلك الاتهامات' is in seg 37)",
+   "question_ref": "",
+   "segs": [
+    36,
+    36
+   ],
+   "raw_text": "هناك من يتهم الحركة الإسلامية بتجاه القضايا الداخل مثل مخطط برابار وقضايا أخرى على حساب سوريا ومصر بل بعضهم بالغ إلى درجة اتهام الحركة بالتقصير في ملف",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 427.48,
+   "end": 576.02,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form",
+   "question_ref": 9,
+   "segs": [
+    37,
+    50
+   ],
+   "raw_text": "الأقصى كيف ترد على تلك الاتهامات الذين الآن يتحدثون عن برافر أنا أقول لهم قبل إذ يكون برافر ويكون مشروع المصادرة في النقب الحركة الإسلامية في النقب على الأقل خلال الثمان سنوات الأخيرة تقوم بالمشروع الذي نعتز به معسكر التواصل مع النقب الثامن كل سنة نحن نقيم عشرات مشاريع عمرانية وشق الطرق وبناء بيوت وإقامة روضات أطفال وملاعب أطفال وإنصال خطوط مياه وغيرها في النقب في كل سنة في موازات يوم الأرض فالذين الآن يعتبروا أن مشروع برافر الوقوف أمامه يتمثل ولا يتعدى مظاهرة ومسيرة مع أننا نكون دائما في أول المتظاهرين وفي كل مسيرة نقف في مقدمة من يشارك فيها وحضورنا الحمد لله ليس حضورا رمزيا لم يكن في مرة من المرة حضورا رمزيا ليس القضية قضية إسقاط واجب أو رفع ملامة بقدر ما أننا نعتبر أن تواصلنا مع النقب هو تواصل حقيقي في ظل قناعتنا بالنقب ورسالته لذلك الذي يظن أننا نقدم نعتز نعتز أننا نتفاعل مع القضية المصرية قضية الشعب المصري نعتز أننا نتفاعل مع القضية السورية قضية الشعب السوري نعتز أننا ولن نتراجع في أداء دورنا في وسطنا الفلسطيني في الداخل من لا يذكر أننا في كل سنة نقيم معسكر في مدن الساحل الفلسطينية بدأناها ب... يافا واللد والرمل وعكا وحيفا لا لشيء لا لأننا مقتنعين بأن العمل هو عبادة بها نتقرب إلى الله جل جلاله فالحركة الإسلامية مرة أخرى لم ولن تتوانى عن أن تتصدر أي عمل وطني من الدرجة الأولى نعم نعتز بعمقنا وامتدادنا ونظرتنا الشمولية العالمية بعيدا عن الذين يحصلون أنفسهم في الدائرة الوطنية الضيقة وبالتالي فنحن نعم عطاءنا إن شاء الله تعالى يمتد بدءا من قرانا في داخلنا الفلسطيني خدمة لأهلنا ووصولا إلى كل رقعة في رقاع الأرض مسلم بحاجة إلى أن نساعده هذا شيء لا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 11,
+   "start": 576.02,
+   "end": 587.41,
+   "speaker": "host",
+   "speaker_evidence": "handoff ('نعم يا شيخ كمال'; seg 51 opens with the end of the previous answer)",
+   "question_ref": "",
+   "segs": [
+    51,
+    51
+   ],
+   "raw_text": "نخجل به بل نعتز ونتشرف به نعم يا شيخ كمال مع اقتراب ذكرى هبة الأقصى ما هي رؤية الحركة الإسلامية لإعادة إحياء هذه الذكرى وماذا عن العلاقة مع ذوي الشهداء",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 12,
+   "start": 587.41,
+   "end": 706.91,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 63 ends with the start of the host's next question on local elections)",
+   "question_ref": 11,
+   "segs": [
+    52,
+    63
+   ],
+   "raw_text": "يعني أبدأ من الشقة الثانية العلاقة مع أهالي الشهداء بالنسبة لنا يعني لا أحد يستطيع أن يتحدث عن جرح أهالي الشهداء يتحدث عنه كما هم يشعرون به وبالتالي أجزم أن كل ما يمكن أن يقدم للشهداء وإحياء ذكرهم يبقى أقل من الواجب وأقل مما يستلزم ذلك لكن في نفس الوقت أنا أود أن أذكر أخواني أهالي الشهداء لأقول لهم أن مسلسل الشهداء الفلسطينيين لم يتوقف عند شهداء هبة الأقصى في العام 2000 وإنما هي كانت وما تزال ويبدو أننا مقبلون على مشوار من الآلام ومن الجراحات ومن الشهداء في ظل هذا الصلف الإسرائيلي وتحديدا في ظل ما يتعامل به مع المسجد الأقصى المبارك من هنا أنا أقول أن هبة الأقصى لنا أن نتعاطى معها من خلال الواقع الواقع يقول أننا الآن نعم بين يدي الذكرى وفي نفس الوقت نحن بين يدي حالة تغول إسرائيلية تماما كما تحدث بالأمس مدير عام الشرطة الإسرائيلية الذي قال نحن نتعامل مع المسجد الأقصى أنه جبل الهيكل وحزب الليكوت الذي يدعو اليهود إلى اقتحام المسجد الأقصى المبارك والوزراء الإسرائيليين الذين كل واحد منهم ينافس الآن الآخر فيه كيف له أن يأتي إلى المسجد الأقصى المبارك لذلك أنا أعتبر أن هبة الأقصى التي كانت يبدو أنها سيناريو مقدمة أو مشهد صغير قصير من الآتي الذي يبدو أننا على أبوابه في ظل هذا الاستهداف الإسرائيلي للمسجد الأقصى المبارك شيء كمالي عن انتخابات السلطات المحلية على الأبواب لماذا أحجمت الحركة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 13,
+   "start": 706.91,
+   "end": 713.99,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    64,
+    64
+   ],
+   "raw_text": "الإسلامية عن المشاركة في انتخابات السلطات المحلية ولم تقدم أي تمرشح لها عضوية أو رئاسة؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 14,
+   "start": 714.86,
+   "end": 784.98,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 70 ends 'شيخ كمال فيما', start of next question)",
+   "question_ref": 13,
+   "segs": [
+    65,
+    70
+   ],
+   "raw_text": "الحركة الإسلامية تتعطى مع الانتخابات باعتبارها وسيلة وليست غاية هذه الوسيلة يمكن أن نعتمدها في مرحلة ويمكن أن لا نعتمدها في مرحلة أخرى يمكن أن نعتمدها في بلد ويمكن أن لا نعتمدها في بلد آخر وبالتالي نحن لسنا رهينين ولسنا مقيدين بحالة ابتدأنا بها ولا نتراجع عنها نحن دائما نقيم ظروفنا نقيم واقعنا وبالتالي لا أدل على ذلك من مدينة كمدينة أم الفحم الحركة الإسلامية فيها قدمت وأعطت وفي لحظة من اللحظات وفي أوج عطاها قالت الآن لا نريد أن نخوض الانتخابات وهكذا نحن كذلك في كفركنة وفي قرى أخرى بالتالي يعني الذي يعتبر أن الانتخابات والمشاركة فيها هو يعني ذروة أو أو هو الإطار الوحيد الذي به يمكن أن يخدم بلدنا فهو مختلف لذلك الحركة الإسلامية نعم لا تخدم الآن في السلطة المحلية لكنها غير غائبة بلجانها وجمعياتها ومؤسساتها عن الخدمة العامة مرة أخرى أقول هي وسيلة نحن الذين نحدد متى نستعملها ومتى لا نستعملها هنا أو هناك شيخ كمال فيما",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 15,
+   "start": 784.98,
+   "end": 795.58,
+   "speaker": "host",
+   "speaker_evidence": "handoff (question on Al-Aqsa; seg 71 ends with the start of the answer 'نعم الأقصى الآن في أصعب الظروف')",
+   "question_ref": "",
+   "segs": [
+    71,
+    71
+   ],
+   "raw_text": "يتعلق بالمسجد الأقصى المبارك ألا تعتقد أن الأقصى في أصعب ظروفه الآن وما المطلوب من مختلف المستويات للدفاع عنه نعم الأقصى الآن في أصعب الظروف",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 16,
+   "start": 795.58,
+   "end": 896.56,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form",
+   "question_ref": 15,
+   "segs": [
+    72,
+    80
+   ],
+   "raw_text": "ويبدو أن المؤسسة الإسرائيلية قد استغلت بشكل غير عادي حالة الاضطراب التي يعيشها الوطن العربي حالة عدم الاستقرار التي تمر بها مصر وسوريا ودول أخرى وانشغال الشعوب بقضاياها وهي تعلم تماما أن الشعوب مرهفة بحب القدس والمزيد الأقصى المبارك لكن واضح جدا أن المؤسسة الإسرائيلية رأت هذا الانشغال وبالتالي قامت بمضاعفة بل أكثر من مضاعفة جهودها فيه تغيير واقع القدس والمسجد الأقصى المبارك إلا أنني أقول للإسرائيليين بضرورة ألا يستعجلوا في في حرق البخور والاحتفال بأن هذه الأمة قد ماتت وشيعت إلى مثوها الأخير هم الآن ولا شك يستهدفون المسجد الأقصى بكل أصناف الاستهداف لكن أنا أقول لهم هذا المسجد الأقصى ليس للفلسطينيين وحدهم ولا للعرب وحدهم هذا المسجد الأقصى كل مسلم في الدنيا له حق فيه ولن يفرط فيه ولن يضيع هذا الحق حتى لو وقع الموقعون على وثائق أوسلو وما بعد أوسلو التي تعطي لليهود حق في المسجد الأقصى المبارك هذا كله غير قابل للتنفيذ ومرفوض أبدا نعم المسجد الأقصى الآن بحاجة إلى أن يعود ليتصدر المشهد وآمل إن شاء الله وهذا ما يجب أن يتذكر أبناء شعبنا كلهم في كل الدنيا نعم يجب أن يستقر الحال في مصر بالعودة إلى الشرعية ويجب أن يستقر الحال في سوريا بخلع هؤلاء الدكتاتوريين هؤلاء القتل الكيمويين من أجل أن تعود سوريا إن شاء الله في مخدمة من يسعى لإعادة الحق الفلسطيني والإسلامي وكذلك مصر وغيرها",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 17,
+   "start": 896.56,
+   "end": 907.99,
+   "speaker": "host",
+   "speaker_evidence": "question-form (question on Gaza)",
+   "question_ref": "",
+   "segs": [
+    81,
+    81
+   ],
+   "raw_text": "من دول الوطن العربي في ظل التهديدات المتصاعدة ضد قطاع غزة هل تتوقع أن تنجح الإمارات وعصابات دحلان والسيسي بالانقلاب على حكومة غزة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 18,
+   "start": 907.99,
+   "end": 996.88,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 89 ends with the host's next question on Syria)",
+   "question_ref": 17,
+   "segs": [
+    82,
+    89
+   ],
+   "raw_text": "لا إن شاء الله هم أصغر وأقزم وأقل من أن ينجحوا السبب أن غزة قيادتها انتخبها أبناء غزة بالتالي هذه ليست قيادة قد فرضت فرضا ولا قيادة جاءت على دبابة لا الاحتلال الإسرائيلي ولا المصري الذي يهدد الآن إنما هي التي انتخبها الغزيون وبالتالي هذه الحاضنة الشعبية هي التي تحافظ على على حكومة وعلى قيادة غزة هذا من جانب من جانب آخر غزة تمثل يعني تمثل الوجه الحقيقي للانتماء الصادق الوطني والديني والإسلامي وبالتالي لا مكان فيها للغرباء وللدخلاء الذين عرفوا أن مكانهم في مكب النفايات البشرية هناك في دبي حيث محمد أحلان وأحمد شفير ومن سيلحق بهم من سوريا ومن مصر في قادم الأيام إن شاء الله وأقول شعبنا الفلسطيني يعرف من هم المخلصون ومن هم الأوفية ويعرف من هم الغادرون ومن هم الذين يسعون لمصالحهم الشخصية لذلك أقول للإمارات ولمحمد أحلان وفروا عليكم أموالكم وأقول للإسرائيليين الذين ينتظروا ما سينجزه لهم محمد أحلان والإمارات أقول لهم لا لا تستعجلوا حرق البخور إن شاء الله غزة تفاجئكم بل كل أمتنا ستفاجئكم قريبا إن شاء الله الشيخ كمال الواقع السوري في الوقت الراهن يقول إن سفاح سوريا في",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 19,
+   "start": 996.88,
+   "end": 1001.32,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    90,
+    90
+   ],
+   "raw_text": "أسوأ حالته ما هي توقعاتكم للمرحلة المقبلة ما",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 20,
+   "start": 1003.3,
+   "end": 1071.7,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 97 ends with the host's next question)",
+   "question_ref": 19,
+   "segs": [
+    91,
+    97
+   ],
+   "raw_text": "زال في سوريا مزيد من سفك الدم بانتظار أهلنا في سوريا لأن المجتمع الدولي المنافق مجتمع المصالح المجتمع الأناني لا يهم مصلحة سوريا يهم مصلحة إسرائيل وبالتالي فاستمرار تدمير سوريا هو لصالح إسرائيل لا أظن حتى وإن حدثت ضربات عسكرية لسوريا واضح جدا أنها ليست ضربات إلا لحفاظا على ماء وجه أوباما وليس رغبة في إسقاط النظام السوري لكن وكأني أقول أن الله جل جلاله لا يريد للسوريين أن يكون لأحد فضل عليهم في تحرير بلدهم ليكون الفضل بعد الله عز وجل هو للسوريين وللسوريين وحدهم لا للفرنسيين ولا للبريطانيين ولا للأمريكان لذلك نعم سيسقط هذا النظام وستستعيد إن شاء الله تعالى سوريا مكانتها وسيستعيد الشعب السوري إن شاء الله تعالى طمأنينته لكن واضح أن الثمن غالي وغالي جدا الشيخ يا كمال يعني السؤال أي",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 21,
+   "start": 1071.7,
+   "end": 1075.2,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    98,
+    98
+   ],
+   "raw_text": "القضايا تؤلمك وتشغل بالك في الوقت الراهن",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 22,
+   "start": 1077.15,
+   "end": 1127.69,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (seg 103 ends with the host's next question on Egypt)",
+   "question_ref": 21,
+   "segs": [
+    99,
+    103
+   ],
+   "raw_text": "يعني المسلم لا يستطيع أن يحصر مشاعره ولا همومه في قضية على حساب قضية أخرى صحيح أننا فلسطينيين بالتالي قضاينا الفلسطينية تتقدم على غيرنا ولكن نحن ننام ونستيقظ على أهم أمتنا كلها من لم يهتم بأمر المسلمين فليس منهم نحن أمة كما قال الإمام الشهيد حسن البنة إذا عطس مسلم في المشرق قال له من في المغرب يرحمه كالله بالتالي فنعيش الهم السوري نعيش الهم المصري نعيش هم إخواننا في بورما نعيش الهم السوداني نعيش الهم الغزي نعيش هموم شعبنا كله حقيقة أننا أسأل الله أن نكون صادقين في مشاعرنا هذه هكذا نتعاطى مع قضايا أمتنا ما هي توقعاتك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 23,
+   "start": 1127.69,
+   "end": 1130.19,
+   "speaker": "host",
+   "speaker_evidence": "question-form",
+   "question_ref": "",
+   "segs": [
+    104,
+    104
+   ],
+   "raw_text": "للانقلاب في مصر حتى الآن؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 24,
+   "start": 1130.89,
+   "end": 1189.39,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form",
+   "question_ref": 23,
+   "segs": [
+    105,
+    109
+   ],
+   "raw_text": "مصر لن تستقر مصر ما يزال أمامها مشوار من المعاناة ودفع الثمن أقول لا تستقر بمعنى أنها لن تستقر للإنقلابيين ولن يطيب لهم فيها مقام بنفس الوقت هل الآن يمكن أن نتوقع بأي سيناريو عودة الرئيس محمد مرسي أظن كذلك لا إنما هي حالة مخاض يبدو أن مصر ما تزال ستمر بها لكن كذلك أنا مطمئن إلى أن مصر إن شاء الله ستعود إلى الحاضنة وستعود مصر إلى الشرعية لا لشيء إلا لأن الذي انتخب الرئيس محمد مرسي كذلك هو الشعب المصري والذي يطالب الآن بالشرعية وعودته هو الشعب المصري إنما علينا أن لا ننسى أن هناك أيدي غريبة هناك أصابع أجنبية هناك حاقدين كارهين معادين لمصر وللعروب وللإسلام وجدوا في هؤلاء فرصتهم في تأجيج الفتن في مصر مصر مرة أخرى ما يزال أمامها مشوار ليس قليل من المعاناة والثمن الغالي",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 25,
+   "start": 1189.39,
+   "end": 1201.33,
+   "speaker": "host",
+   "speaker_evidence": "handoff (announces rapid-fire round of words and names; seg 110 opens with the end of the previous answer)",
+   "question_ref": "",
+   "segs": [
+    110,
+    110
+   ],
+   "raw_text": "لكن كذلك مصر إن شاء الله ستتخلص من هذا الكابوس إن شاء الله شيخ كيمال لأن أطرح عليك جمل وأسماء يرجى الإجابة عليها بجمل قصيرة لو سمحت ماذا تعني لك؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 26,
+   "start": 1201.59,
+   "end": 1213.27,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (rapid-fire: prompt 'يوم النفير' and answer in the same segment)",
+   "question_ref": 25,
+   "segs": [
+    111,
+    111
+   ],
+   "raw_text": "بداية في الألباع الماضي كان يوم النفير ماذا يعني لك يوم النفير؟ يوم طاعة وقربال الله عز وجل وشعور بأداء أقل الواجب تجاه المسجد الأقصى المبارك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 27,
+   "start": 1213.27,
+   "end": 1216.77,
+   "speaker": "host",
+   "speaker_evidence": "question-form (rapid-fire prompt: head of Follow-Up Committee Mohammed Zidan)",
+   "question_ref": "",
+   "segs": [
+    112,
+    112
+   ],
+   "raw_text": "رئيس لجة المتابعة محمد زيدان رجل",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 28,
+   "start": 1217.64,
+   "end": 1229.63,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "question-form (rapid-fire answer; segment ends with the next prompt, Mahmoud Abbas)",
+   "question_ref": 27,
+   "segs": [
+    113,
+    113
+   ],
+   "raw_text": "خير طيب القلب يحاول أن يمسك العصى من الوسط لكن ليس دائما هكذا تنجح الأشياء رئيس السلطة الفلسطينية محمد",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 29,
+   "start": 1229.63,
+   "end": 1229.97,
+   "speaker": "host",
+   "speaker_evidence": "question-form (rapid-fire prompt 'عباس')",
+   "question_ref": "",
+   "segs": [
+    114,
+    114
+   ],
+   "raw_text": "عباس",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 30,
+   "start": 1231.31,
+   "end": 1399.86,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "inferred from content (rapid-fire answers; the host's one- or two-word prompts — Islamic Movement, Sisi, Lieberman, Akef, Rabaa al-Adawiyya, Morsi — are embedded in these segments and not separable)",
+   "question_ref": 29,
+   "segs": [
+    115,
+    131
+   ],
+   "raw_text": "أنا في تقديم هذا الرجل خرج عن دائرة الاهتمام الشخصي لي لأنه ما أحسن يوما صنعا وبالتالي ليتنحى جانبا خير الله الحركة الإسلامية أمي وأبي وابني وبنتي وكل شيء فيها عبد الفتاح السيسر خدعت به كما خدع آخرين ولعل أميل الآن إلى أنه باطني إلى أنه ليس فقط مجرد حاقد إلى أنه يؤدي مشروعا هو يظهر شيء ويبطن شيء آخر عدو لئيم أفك دور لبرمان؟ يعني الظروف سقته لأن يكون زعيم العصابة لكنه الآن هو يعني من الصف الأول في قيادة الشعب الإسرائيلي المرشد الصابق محمد مهدي عاكف كنا نسمع كيف يستقيل إنسان بعد خدمة سنوات وقلنا أيعقل أن يكون هذا في الوطن العربي حتى كان هو الله سبحانه وتعالى يفك أسره إن شاء الله نعم رجل من الذين امتحنوا في الماضي وما يزال بمعنى هو مخضرم فيه الابتلاء سجن في أيام عبد الناصر وما زال الآن يزن في أيام عبد الفتاح السيسي رابعة العدوية التاريخ يعيد نفسه هذا الاسم الذي أريد له يوما أن يكون اسما لفتاة هكذا أهلها أعطوها اسم لأنها ولدت بعد ثلاث فتيات فسميت رابعة بنت إسماعيل العدوي من أهل البصرة ليقدر لها الله عز وجل أن تصبح يوما ملأ سمع الدنيا وبصرها ليس اسما لفتاة إنما هو الآن اسم ومعنى ودلالة للصمود والصبر والاحتساب والمواجهة ولأهل القرآن وللدماء وللدموع ميدان رابعة العدوية بعد اليوم سيصبح رمزا فعلا الأمة تجمع عليه على أنه حينما تضيق بها الأشياء وتريد أن تنطلق إلى الأمام فلتتذكر ميدان رابعة العدوية محمد مرسي الرجل القرآني الرجل الذي بطيبة قلبه تعامل مع أخباث ولئام من حوله لكنه الله عز وجل فعلا قدر له ليس أن يكون رئيس مصر بل أن يكون اليوم علما من أعلام الأمة يضاف إلى قائمة الخيرين والشرفاء والصادقين والمخلصين والأطقياء وللرجل ما يزال دور إن شاء الله سيؤديه لكن لما يكون خارج السجن وسيكون إن شاء الله شر",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 31,
+   "start": 1404.46,
+   "end": 1424.12,
+   "speaker": "host",
+   "speaker_evidence": "inferred from content (thanks guest and closes programme; seg 132 opens with the end of the last answer)",
+   "question_ref": "",
+   "segs": [
+    132,
+    133
+   ],
+   "raw_text": "عفن الله عز وجل منه شكرا لك جزيلا شكرا على هذا اللقاء طيب شكرا لك على حضورك في الستوديو موقع 4340 وعلى هذا اللقاء عزيزي المشاهدين وصلنا إلى ختام هذا اللقاء شكرا لكم على حسن متابعتكم وانتظرونا في لقاء آخر إن شاء الله السلام عليكم ورحمة الله وبركاته",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 2,
+   "evidence": "مجتمعنا ولا شك يعيش أزمة أزمة اجتماعية أزمة تربوية أزمة ثقافية أزمة إخلاقية أزمة إيمانية",
+   "issue": "violence-crime",
+   "position": "Arab society is undoubtedly living a social, educational, cultural, moral and faith crisis, which together form a torn social fabric that needs mending.",
+   "stance": "unqualified",
+   "reason": "The Dabburiyya family killing, and the fact that 'we go to sleep on one incident and wake up to another', show social problems behind such crimes.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "He immediately adds that society remains reformable and has more good people than bad."
+  },
+  {
+   "turn": 4,
+   "evidence": "كل مشروع الحركة الإسلامية هو مشروع إصلاحي نحن حينما ندعو الشباب للتوبة والاستقامة هذا مشروع إصلاح",
+   "issue": "violence-crime",
+   "position": "The Islamic Movement's whole project is reform: calling youth to repentance and away from drugs, alcohol and violence, starting from the mosque, plus education and sports centres.",
+   "stance": "unqualified",
+   "reason": "Dawa from the mosque and institutions that create positive elements in society reduce negative ones.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "Could be coded religion-dawa (reform through dawa)."
+  },
+  {
+   "turn": 4,
+   "evidence": "بالتالي كان لابد من وجود لجنة إصلاح محلية في كل قرية",
+   "issue": "self-reliance",
+   "position": "Each village needs its own local reconciliation (islah) committee; the Movement held a conference of reconciliation committees in Tamra and is working to train specialised cadres.",
+   "stance": "unqualified",
+   "reason": "The national reconciliation committee, though respected, cannot contain the whole difficult reality, and some of its members are elderly.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 6,
+   "evidence": "لجنة المتابعة هي حالة رمزية أكثر من كونها جسم بين يديه صالحيات وإمكانيات ونفوذ ومقدرات",
+   "issue": "self-reliance",
+   "position": "The Follow-Up Committee is more a symbolic body than one with powers and resources; it should keep violence at the top of its agenda and oblige its member parties to act on it.",
+   "stance": "unqualified",
+   "reason": "It is made up of parties that themselves hold the means for popular and social action.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "The ASR 'في تقدير' (in [my] estimation) precedes the span; it marks opinion rather than a hedge."
+  },
+  {
+   "turn": 6,
+   "evidence": "الذين يريدون أن يحاربوا العنف يجب أن لا يكونوا عنفينهم",
+   "issue": "violence-crime",
+   "position": "Those who want to fight violence must not themselves be violent: those who insult and attack others in political language, newspapers and seminars should revise their discourse before speaking about violence.",
+   "stance": "unqualified",
+   "reason": "Violent political discourse undermines efforts to reduce violence in Arab society.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "The host asked what the Follow-Up Committee had done; this critique of (unnamed) rivals' discourse is the speaker's own addition and may be aimed at Arab parties (arab-parties)."
+  },
+  {
+   "turn": 8,
+   "evidence": "الأحزاب في الوسط العربي خلال تجاوبها مع لجنة المتابعة ونداءاتها يبدو أنها تفكر أولا في مقدار ومردود أي عمل تقوم به على ذات الحزب",
+   "issue": "arab-parties",
+   "position": "Arab parties, in responding to the Follow-Up Committee's calls, seem to think first of what any action returns to the party itself.",
+   "stance": "uncertain",
+   "reason": "This leads to competition in which society loses and the Follow-Up Committee is sidelined; some also fear its success would expose their own shortcomings.",
+   "condition_or_uncertainty": "«يبدو»",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 10,
+   "evidence": "الحركة الإسلامية في النقب على الأقل خلال الثمان سنوات الأخيرة تقوم بالمشروع الذي نعتز به",
+   "issue": "other",
+   "position": "Negev/Prawer plan: rejecting accusations of neglect, he says that for eight years the Movement has run an annual Negev camp (roads, houses, kindergartens, water lines), and that opposing Prawer is more than a demonstration, though the Movement is always at the front of marches.",
+   "stance": "unqualified",
+   "reason": "Its connection with the Negev is real, not a token presence or a duty discharged.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "The volunteer building camps could also be coded self-reliance."
+  },
+  {
+   "turn": 10,
+   "evidence": "نعم نعتز بعمقنا وامتدادنا ونظرتنا الشمولية العالمية بعيدا عن الذين يحصلون أنفسهم في الدائرة الوطنية الضيقة",
+   "issue": "identity",
+   "position": "The Movement is proud of its engagement with the Egyptian and Syrian causes and of its global Islamic outlook, in contrast to those who confine themselves to the narrow national circle; it will help Muslims anywhere.",
+   "stance": "unqualified",
+   "reason": "Work is worship that brings one closer to God; Muslim solidarity extends from local villages to every part of the earth.",
+   "condition_or_uncertainty": "«إن شاء الله تعالى» (formulaic, in the following words)",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 12,
+   "evidence": "لذلك أنا أعتبر أن هبة الأقصى التي كانت يبدو أنها سيناريو مقدمة أو مشهد صغير قصير من الآتي الذي يبدو أننا على أبوابه",
+   "issue": "aqsa",
+   "position": "The October 2000 uprising seems to have been only a short preview of what is coming: Palestinians appear to be heading into more pain and martyrs because of Israeli targeting of Al-Aqsa.",
+   "stance": "uncertain",
+   "reason": "Current Israeli escalation: the police chief calls Al-Aqsa the Temple Mount, Likud calls on Jews to enter it, and ministers compete over visiting it.",
+   "condition_or_uncertainty": "«يبدو أنها» / «يبدو أننا»",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 12,
+   "evidence": "مدير عام الشرطة الإسرائيلية الذي قال نحن نتعامل مع المسجد الأقصى أنه جبل الهيكل",
+   "issue": "aqsa",
+   "position": "The Israeli police commissioner said the police treat Al-Aqsa as the Temple Mount.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "Israeli police commissioner (as reported by speaker)",
+   "prompted": "no"
+  },
+  {
+   "turn": 14,
+   "evidence": "الحركة الإسلامية تتعطى مع الانتخابات باعتبارها وسيلة وليست غاية",
+   "issue": "other",
+   "position": "Local council elections: the Movement treats elections as a means, not an end, and decides when and where to use them; it is not running now but continues public service through its committees, associations and institutions.",
+   "stance": "unqualified",
+   "reason": "It assesses its circumstances; precedents in Umm al-Fahm and Kafr Kanna where it withdrew at its peak; elections are not the only way to serve a town.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "The same 'means not end' logic may bear on Knesset participation (knesset), but only local elections are discussed."
+  },
+  {
+   "turn": 16,
+   "evidence": "واضح جدا أن المؤسسة الإسرائيلية رأت هذا الانشغال وبالتالي قامت بمضاعفة بل أكثر من مضاعفة جهودها فيه تغيير واقع القدس والمسجد الأقصى",
+   "issue": "aqsa",
+   "position": "Israel saw the Arab peoples' preoccupation with turmoil in Egypt, Syria and elsewhere and more than doubled its efforts to change the status quo in Jerusalem and Al-Aqsa, which is now in its hardest circumstances.",
+   "stance": "unqualified",
+   "reason": "Arab instability and peoples' preoccupation with their own crises gave Israel an opportunity.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "He first says «ويبدو أن المؤسسة الإسرائيلية قد استغلت» (hedged), then restates it as «واضح جدا»."
+  },
+  {
+   "turn": 16,
+   "evidence": "هذا المسجد الأقصى كل مسلم في الدنيا له حق فيه ولن يفرط فيه ولن يضيع هذا الحق حتى لو وقع الموقعون على وثائق أوسلو",
+   "issue": "aqsa",
+   "position": "Al-Aqsa belongs to every Muslim, not to Palestinians or Arabs alone; any Oslo or post-Oslo document giving Jews a right in it is unenforceable and rejected.",
+   "stance": "unqualified",
+   "reason": "The right belongs to all Muslims, so no signatory can give it away; Israelis should not celebrate the umma's death prematurely.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 18,
+   "evidence": "لا إن شاء الله هم أصغر وأقزم وأقل من أن ينجحوا السبب أن غزة قيادتها انتخبها أبناء غزة",
+   "issue": "gaza-resistance",
+   "position": "The UAE, Dahlan and Sisi will not succeed in toppling the Gaza government.",
+   "stance": "unqualified",
+   "reason": "Gaza's leadership was elected by Gazans, not imposed or brought by tanks; its popular base protects it, and Gaza represents genuine national and religious belonging.",
+   "condition_or_uncertainty": "«إن شاء الله» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 20,
+   "evidence": "لذلك نعم سيسقط هذا النظام وستستعيد إن شاء الله تعالى سوريا مكانتها",
+   "issue": "arab-regimes",
+   "position": "The Syrian regime will fall and Syria will regain its standing, though at a very high price and with more bloodshed to come.",
+   "stance": "unqualified",
+   "reason": "God wants the credit for liberating Syria to belong to Syrians alone, not to France, Britain or America; the hypocritical international community serves Israel's interest, and any strikes would only save Obama's face.",
+   "condition_or_uncertainty": "«إن شاء الله تعالى» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "The divine-will reasoning is introduced with «وكأني أقول» (as if to say), and the remark on strikes with «لا أظن»."
+  },
+  {
+   "turn": 24,
+   "evidence": "أنا مطمئن إلى أن مصر إن شاء الله ستعود إلى الحاضنة وستعود مصر إلى الشرعية",
+   "issue": "arab-regimes",
+   "position": "Egypt will not settle for the coup-makers and will eventually return to 'legitimacy', after a long road of suffering.",
+   "stance": "unqualified",
+   "reason": "The Egyptian people elected Morsi and are the ones demanding his return; foreign hands hostile to Egypt and Islam are fuelling strife.",
+   "condition_or_uncertainty": "«إن شاء الله» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 24,
+   "evidence": "هل الآن يمكن أن نتوقع بأي سيناريو عودة الرئيس محمد مرسي أظن كذلك لا",
+   "issue": "arab-regimes",
+   "position": "He does not expect President Morsi's return in any scenario at present; Egypt is in a period of labour.",
+   "stance": "uncertain",
+   "reason": "none stated",
+   "condition_or_uncertainty": "«أظن»",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "ASR 'أظن كذلك لا' is garbled (probably 'لا أظن ذلك'); the question is the speaker's own rhetorical one."
+  },
+  {
+   "turn": 28,
+   "evidence": "يحاول أن يمسك العصى من الوسط لكن ليس دائما هكذا تنجح الأشياء",
+   "issue": "self-reliance",
+   "position": "Follow-Up Committee head Mohammed Zidan is a good, kind-hearted man who tries to hold the stick from the middle, but things do not always work that way.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  },
+  {
+   "turn": 30,
+   "evidence": "أنا في تقديم هذا الرجل خرج عن دائرة الاهتمام الشخصي لي لأنه ما أحسن يوما صنعا",
+   "issue": "other",
+   "position": "Palestinian Authority: Mahmoud Abbas is no longer of any interest to him and should step aside.",
+   "stance": "unqualified",
+   "reason": "He has never done anything well.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "yes",
+   "alt_reading": "Could be coded gaza-resistance (Palestinian factions)."
+  },
+  {
+   "turn": 30,
+   "evidence": "ولعل أميل الآن إلى أنه باطني إلى أنه ليس فقط مجرد حاقد إلى أنه يؤدي مشروعا",
+   "issue": "arab-regimes",
+   "position": "He was deceived by Sisi, like others; he now leans towards seeing him as a dissembler carrying out a hidden project, not merely a man full of hatred.",
+   "stance": "uncertain",
+   "reason": "Sisi shows one thing and conceals another.",
+   "condition_or_uncertainty": "«ولعل أميل»",
+   "whose_view": "speaker",
+   "prompted": "yes"
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "appearance_id": "K20151002-1",
+ "source_id": "YT:kiEfSB6TdDk",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5, word timestamps)",
+ "summary": "Friday sermon by Sheikh Kamal Khatib (from his own channel), apparently at Kafr Kanna (buses 'from here' to Al-Aqsa are mentioned), delivered six weeks before the ban. The first khutba is a moral sermon on forgiveness over revenge, illustrated with stories of Ibn Mas'ud, al-'Izz ibn 'Abd al-Salam, al-Shafi'i and Ibn Taymiyya, and tied to the daily shootings and killings in Arab society; the second khutba turns to the 'war' on Al-Aqsa (age limits, banned women, entry bans, buses stopped and impounded by police) and tells would-be 'heroes' with guns to show their courage at Al-Aqsa instead, ending with supplications including against Bashar and Sisi. The transcript opens with the post-adhan supplication and ends with the call for the iqama.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 5.52,
+   "end": 27.82,
+   "speaker": "unknown",
+   "speaker_evidence": "post-adhan supplication (likely the muezzin)",
+   "question_ref": "",
+   "segs": [
+    0,
+    2
+   ],
+   "raw_text": "اللهم رب هذه الدعوة التامة والصلاة القائمة هات سيدنا محمد للوسيلة والفضيلة وابعثه اللهم المقام المحمود الذي وعدته إنك لا تخلف الميعاد رضينا بالله ربا وبالإسلام دينا وبسيدنا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 27.82,
+   "end": 229.22,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    3,
+    27
+   ],
+   "raw_text": "محمد صلى الله عليه وسلم نبيا ورسولا إن الحمد لله محمده ونستعينه ونستغفره ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا من يهدي الله فهو المهتد ومن يضلل فلا هادي له وأشهد أن لا إله إلا الله وحده لا شريك له القائل في محكم آياته بسم الله الرحمن الرحيم خذ العفو وأمر بالعرف وأعرض عن الجاهلين وإما ينزغنك من الشيطان نزغ فاستعذ بالله إنه سميع عليم وأشهد أن سيدنا محمدا عبد الله ورسوله بلغ الرسالة وأدى الأمانة ونصح الأمة وكشف الغمة وتركها على المحجة البيضاء ليلها كنهارها لا يزيغ عنها إلا هالك أيها المسلمون يا عباد الله الله جل جلاله امتدح أمة الإسلام امتدح أمة محمد صلى الله عليه وسلم بوصفهم بصفة عظيمة قال فيها الله عز وجل في آية تتلى إلى يوم الدين إلى ما شاء الله محمد رسول الله والذين معه أشداء على الكفار رحماء بينهم لو لم يكن لهذه الأمة وصف إلا هذا الوصف به وصفهم خالقهم الله لكفى الأمة شرفا ومجدا هذه الأمة أراد لها ربها جل جلاله أن تكون على هذا الخلق خلق القسوة على الكافرين والرحمة واللطف قال عليه الصلاة والسلام المسلم أخ المسلم المسلم أخ المسلم لا يسلمه ولا يظلمه ولا يخذله قال صلى الله عليه وسلم مبيناً كيف يجب أن يكون تعامل المسلم مع أخيه المسلم أنا أعلم أن هذا الكلام قد يكون في موازين الواقع لا مكان له لكن هكذا يجب أن نكون قال صلى الله عليه وسلم صل من قطعك صل من قطعك اعمل بالعكس تماما مما يعاملك هو به صل من قطعك واعف عن من ظلمك وأحسن إلى من أساء إليك وأحسن إلى من أساء إليك قد",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 230.31,
+   "end": 444.17,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    28,
+    51
+   ],
+   "raw_text": "يقول بعض أمام هذه الأوصاف التي يجب أن نكون فيها هذا كلام نزل ليوم نزل له لكن جماعة نزل للعرب في الجزير العربي نحن اليوم صعب نتحملش نقدرش لا نطيق هذاك جيل وإحنا جيل ذاك جيل قدر يعمل بما أنزل الله نحن صعب نعمل كيف ولماذا أنزل القرآن إلى القرن الأول الهجري أنزل القرآن إلى سكان يفرب ومكة أم نزل القرآن لأهل كل زمان ومكان يصلح لأن يصلح حالهم دنياهم وأخراهم في كل زمان وفي كل مكان أن ينتصر الإنسان لنفسه أن يغضب لذاته أن يستشيط غضبا أن يستفار عصبية أن يكون لهذا ضابط من دين أو خلق فهذا هو تأثير الشيطان ولذلك ربنا عز وجل قال وإما ينزغنك من الشيطان نزغ فاستعذ بالله استعذ بالله إنه سميع عليم احتم بالله قول أعوذ بالله من الشيطان الرجيم هذا الغضب هذه العصبية هذه الحمية هذا الانتصار للنفس هذا من تأجيج الشيطان للإنسان منه ولذلك ربنا عز وجل بما أمرنا وبأي أوصاف وصفنا الله عز وجل قال خذ العفو وأمر بالعرف وأعرض عن الجاهلين الله عز وجل قال وأن تعفو أقرب للتقوى الله عز وجل قال فمن عفى وأصلح فأجه على الله الله عز وجل وصف أهل الجنة بماذا قالوا نزعنا ما في صدورهم من غل كأنه يقول هذا الغل بنفع في الدنيا بنفعش لأهل الجنة أنا منظفهم منه ونزعنا ما في صدورهم من غل بل قال الله عز وجل واصفا للمؤمنين وسارعوا إلى مغفرة من ربكم وجنة عرضها السماوات والأرض وعدت للمتقي من هم هؤلاء الذين ينفقون في السراء والضراء والكاظمين الغيظة والكاظمين الغيظة والعافين عن الناس والله يحب المحسنين الله يحب المحسن الله يحب كاظم الغيظ الله يحب العافي الله يحبك بهذه الصفات وأنت لا تريد أن تتقرب إلى الله حتى يحبك بأن تعمل بعكسها أعوذ بالله هذا من نفخ الشيطان هذا من نفخ الشيطان في الإنسان منا ولذلك لذلك ما نجد في واقع حياة المسلمين اليوم عامة ماذا الموجود الموجود أن الإنسان إذا أوذي إذا أسيأ إليه على طول يريد أن ينتقم ويرد بالمثل وإلا ممكن يأجلها لا تحين الفرصة بالنسبة له الآن بقدرش أما هل ينسى هل يسامح لا بانتظار الفرصة المناسبة وهل هذا من الإسلام في شيء؟ وهل هذا من الدين في شيء؟ وهل هذا من أخلاق محمد صلى الله عليه وسلم في شيء؟",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 445.45,
+   "end": 617.04,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    52,
+    71
+   ],
+   "raw_text": "قد يقول قائل يعني شو المناسبة وما هو الظرف المناسبة والظرف ما نراه في واقع الحال من قسوة قلوبنا بعضنا على بعض ومن عنف مستشر نصبح على قتل هنا ونمسي على قتل هناك لا يكاد يمر يوم واذا بمر يوم اثنين بمرش ثالث لو قتل اطلاق نار وازهاق ارواح وضرب سككين على ما علامة كل هذا وكأننا لا نعيش فيه هم كبير وكأننا لا نعيش فيه كابوس كبير وكأن الظلم مش واقع علينا من كل حد وصوت لذلك أذكر أذكر بالأخلاق التي كان عليها سلفنا وأجدادنا الذين هم خير منا نعم هذا الجيل اللي أحسن منا بكثير كيف كانوا عبد الله بن مسعود رضي الله عنه صحبي جليل من أصحاب رسول الله صلى الله عليه وسلم يخرج إلى السوق يريد أن يشتري شيء حاطط مصرياته بجيبته كما يفعل كل من يريد أن يشتري من الشيء يتجول يبحث عن الذي يريد أن يشتريه بلحظة من اللحظات يكتشف أن مصرياته راح وقعوا انسركوا لا يبدو انسركوا بدأ يسأل لي شيء كل دمعهم المحوشين جيبهم ما أحد يعرف ولا أحد شاف الناس تفاعلوا معه أثر زعل صاعلوا معه يا ابن مسعود يا صاحب رسول الله ادعي عليه انت صحابي جليل واكيد مستدام استجابة ادعي عليه ارفع اديك الى السماء ادعي عليه سرقه رفع يديه رفع يديه عبد الله ابن مسعود لكن ماذا دعا وماذا قال قال اللهم اللهم ان كان سرقها لان له بها حاجة فبارك له فيها إذا هو محتاج ومعاوز وفعلا بده ينتفع بارك له فيها لم يكن له بها حاجة فاجعلها آخر معصية له وإذا ما لسه حاجة بس لأنه متعود وحرام وسراق وسرسري اجعلها يا رب آخر مرة يسرق فيها هيك مستنى فيك تأني كيف تجيب المسعود ما هذا ما هذا في موازيننا ما هذا في موازين الذين يريدون الجنة هذا هو البطل يريدون ان يكونوا على اخلاق محمد صلى الله عليه وسلم هذا هو المطلوب محمد رسول الله والذين معه اشداء على الكفار رحماء بينهم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 618.26,
+   "end": 786.66,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    72,
+    90
+   ],
+   "raw_text": "العز بن عبد السلام كانوا يسموه سلطان العلماء عالم العلماء سلطان العلماء شيخ العلماء العز بن عبد السلام رحمه الله هذا هذا صاحب الثورة صاحب الثورة العلمية الدينية التي هيئت الأمة ونهضت بها للتخلص من عصر الذنب استعدادا لقتال الصليبيين وتحرير القدس والأقصى يؤذيه يوما أحدهم سفيه بالطاول عليه طاول عليه وابن عبد السلام كما يقال بالإشارة ابطرف عينه بس ابطرف عينه يجيج جيشا ينتصر ياه لكن ليس هذا الذي فعل في الصباح وإذا بهذا الرجل عرف حاله شو عمل عرف حاله ماذا فعل وكيف أخطأ وإذا به يأتي مبكرا إلى العز بن عبد السلام يريد أن يستسمح خيلك غلطت تأسف سمح وإذا بالعز بن عبد السلام يبتسم يبتسم ويقول له لقد جئت متأخرا لسه جاي متأخرا الرجل ماذا شو فكر شو حسب قال هذا أكيد اكيد صار مبلغ السلطان مبلغ الخليفة واكيد هذا الزلم يقول احترامه يا باي شو بدي يصير فيه متأخر قال له والله انا مش بدي اتأخر لاني والله هممت ان اتيك ليلا بالليل بدي اجي اليك وابوس ايدك واعتذر منك لكن خشيت ان تردني قلت خليه للصبح بهدى يعني اكيد بطفي زعله قال قلت لك جئت متأخرا قال والله يا رجل اهمنت ان اتيك في الليل وكيف انا جايب تأخر قال اني هذا هو هذا الخلق هذا السلوكيات التي كانوا عليها قال اني والله ما ابيت ليلة انا انا ما باباتش ليلة بانا مش بحط جراسي على المسادة ما ابيت ليلة الا وانا اقول اللهم من ظلمني ومن اساء اليه فاني تحاللت منه وسامحته انا هيك عات كل يالي ببتس الا وانا بقول يا رب اللي ظلم من الاسائل اللي غلط معي اللي غلط بحقي انا امسامه واني دو الاجر منك وانت الذي تقول فمن عفى واصلح فاجره فاجره على الله الامام",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 787.59,
+   "end": 993.94,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    91,
+    114
+   ],
+   "raw_text": "الشافعي وليس اقل من العز بن عبد السلام عظمة وعلما وخلقا امام الشافعي نفس الشيء يا جماعة ما كان في الماضي موجود اليوم انه البعض هيك سفيه بسواش وإلا بسب على الشيخ الشافعي وعلى الشيخ ابن حمد السلام واخر شوية ما يجعله الشيخ ابن تيمية يعني هذا زمن دايما موجود دايما موجود اليوم واليوم نرى ونسمع فلان كان بسب على الشيخ الفلاني ول انت من مقامة سب على الشيخ القرضاوي مثلا يا فلان افلاها على الفيسبوك ولهو بسب وبشق افلان على التلفون بعد ساعة 12 بالليل بعد 12 بالليل برمها التلفون امين افلان امك واختك ومرتك سفيه سفيه يتطاول كما كان في الماضي تطاول احدهم على الشافعي الشافعي لهون وصل فيك الامر يا فلان سمع الناس تلميذ العلماء الامة سمعوا واتوا الى الشافعي قالوله ثلاثا ثلاث شغلات اختار إن شئت أدبناه إن شئت أدبناه إحنا بدنا نروح نأدبه وإن شئت جاءك معتذرا وإن شئت رفعنا أمره إلى الخليفة غير هيك بنفعش يا إنتي منجيب لك يا لحد هون يا إحنا منروح مننعرف كيف نأدبه يا نرفع قال لا هذه ولا تلك قالوا لي يا شيخ يا إمام يا شافعي نفس الكلام قال قال أما والله أما والله إني ما أبيت ليلة إلا وأنا أدعو الله أقول اللهم اللهم إني تصدقت بعرضي على المسلمين فأي مسلم آذاني في عرضي فأنا مسامحه يام هيك قد يقول البعض هذا فعل العاجز اللي بقدرش يقتص اللي ما عندهش إمكانيات فعل الضعيف يلا شغله وين أنا مسامع الإمام الشافعي له أبيات من الشعر جميلة قال فيها سامح أخاك إذا خلط منه الإصابة والغلط سامح أخاك إذا خلط منه الإصابة والغلط وتجاف عن تعنيفه إن زاغ يوما أو خلط وعلم وعلم بأنك إن أردت مهذباً رمت الشطط إذا أنت بتدور على واحد مهذب يعني بغلط الشيلة مش راح تلاقي حدا أنت بتطلب المستحيل لأنه فيش حدا كامل فيش حدا بغلطش واعلم بأنك إن طلبت مهذباً رمت الشطط من ذا الذي ما ساء قطه ومن له الحسنة فقط مين هذا اللي بحياته ما غلطش واللي كل أعماله مليحة ولا واحد ولا واحد يا شافعي آه ولا واحد لكأنه يقول لنا إلك إلي لماذا يا رجل لماذا فقط أنت تتتبع العورات والسيئات لماذا مجموعة من طلبة علم",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 994.71,
+   "end": 1096.71,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    115,
+    124
+   ],
+   "raw_text": "أقران تطاول على ابن تيمية شيخ الإسلام شيخ الإسلام ابن تيمية في زمن السلطان قلعون وبدوا يفسفسوا مثل ما اليوم مش موجودة بعض مشايخ وعلماء السلاطين اللي بتطاولوا على العلماء وعلى الأجلاء وبلطي هذا للسيسي وبفتي هذا لبشار وبطعن بالعلماء وبالمشايخ الكبار هكذا فعلوا بدأوا يشو إلى السلطان قلوون عن شيخ الإسلام ابن تيمية وكان لهم حديث قوي وحجة قوية بالبلاغة كاد السلطان يصدق حبس ابن تيمية سوى أن الأيام دارت وإذا بالسلطان يكتشف أن هؤلاء كانوا مفترين كذبين ظالمين مش صادقين فجاء وأطلق ابن تيمية وقال له مرني أنا متأسف غلطان معرفش الحق الآن قل الذي تريد أنا أفعل طبعا هو عبسل قال أطلب طلبا تلبيه قال ألبيه قال أن تطلق صراحهم يا زلم يا زلم أنا بدي أعوض اللي صار يعني ألطف الجو أنت بتقولي أطلق صراحهم قال أطلق صراحهم وأطلق صراحهم شو قالوا هؤلاء الجماعة قالوا حرضنا على ابن تيمية فلم نقدر عليه حرضنا على ابن تيمية فلم نقدر عليه فلما قدر هو علينا عفى عنا ما قدرنا لش بس لما قدر إلا منتقمش عفى عنا عفى عنا يا إخوة إذا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 1096.71,
+   "end": 1345.22,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    125,
+    151
+   ],
+   "raw_text": "وزمنا أشياءنا وأمورنا وتصرفاتنا بنزان الجنة والله لن نظلم أحدا ولن نظلم أنفسنا لكن ميزان الجن غاب ميزان الجن غاب بطل نزيم كل تصرف وكل سلوك هل بوصل للجن ولا بوصل للنار بذلك لما قال النبي صلى الله عليه وسلم يوما للصحابة الأجلاء يطلع عليكم الآن رجل من أهل الجنة إسى بد يفوت عليكم واحد هذا من أهل الجنة الصحابة صار كلهم يترقبوا مين هذا اللي بد يفوت من أهل الجنة والنبي عليه الصلاة والسلام يسهد له بأنه من أهل الجنة انتظروا انتظروا مين اول واحد بيفوت فات واذا به عبدالله ابن عمر ابن العاص عبدالله ابن عمر ابن العاص طب النبي قالها من اهل الجنة شو شو شو بعمل زيادة بقول حدهم راقبنا بصلي اكثر منا لا قصوم اكثر منا لا يعني اخلاقه غير لا فاتوا اليه يسألونه قالوا له علمت ان رسول الله صلى الله عليه وسلم قد قال يوم دخلت الينا يطلع عليكم رجل من اهل الجنة. قلنا ماذا تفعل? شو بتساوي رقبناك لا تصلي اكثر منا ولا تصوم اكثر منا. شو بتعمل? قال اما اني والله لست باكثركم صلاة ولا صياما. لا والله انا مش اكثر من واحد منكم لا صلاة ولا صيام. سوى أني لا أبيت ليلة وفي صدري غل على مسلم بس أنا لما أنام كل ليلة أنا بسامح أنا بتحلل أنا لا أبقي في داخلي شيء على أي مسلم من أهل الأرض كان يا سلام ليكون السؤال هل إحنا فعلا طلاب جني هل لما نقول الكلمة نقولها وإحنا فعلا نبحث عن الجني لما نعمل العمل نعمل ونحن نتذكر الجنة نتذكر النار نريد بهذا الفعل أن نبتعد عن النار أو أن نقترب من الجنة هذا الميزان الغائب الميزان الغائب ميزان الجنة والنار والميزان الحاضر الميزان الحاضر ميزان الأنا ميزان النفس ميزان الشيطان ونفخه ميزان العصبه ميزان العائله ميزان النعرى ميزان الطوشان على سبر مي وأقل من ذلك ليقال فلان مستدش فلان مردش على تدعو عليه فلان لأنه خايف شامح لأنه ضعيف لأنه مش بنعالي لأنه هذه الموازين التي بدأت تحكم لو أن الناس وهذا شيء اليوم يعود إلى واقعنا إلى سلوكنا تماما كما كانت الجاهلية تقول ومن لم يدد عن حوضه بسلاحه يهدم ومن لا يظلم الناس يظلمه طب النبي قال أنصر أخاك ظالما أو مظلوما تلول يا رسول الله نصر مظلوم بس نصر ظالم كيف؟ لما ترسخت في الناس سلوكيات العفو أصبح طبيعي أن يعفو الناس ولما بتترسخ فيهم سلوكيات الانتقام يصبح مع الأسف الشديد من لا ينتقم كأنه الخارج عن القاعدة وهذه الجريمة كلنا فيها شركاء لذلك لذلك الذين يكونوا كبار كبار بالعفو والصفح وسعة الصدر والتسامح واللادرة إلى وعد فتنة الشيطان هؤلاء الكبار هؤلاء من يقرعون باب الجنة هؤلاء هم هذا السلوك الذي يجب أن نسلكه هذا الذي يجب أن نمارسه خذ العفو وأمر بالعرفه وأعرض عن الجاهلين أقول قولي هذا وأستغفر الله لي ولكم فيا فوز المستغفرين استغفر الله",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 1384.0,
+   "end": 1573.71,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    152,
+    176
+   ],
+   "raw_text": "أيها المسلمون يا عباد الله ما يجري من حولنا وما يحيط بنا يجب أن يستوقفنا يجب أن يجعلنا ننظر في المرآة المكبرة كل واحد يحط حاله أمام المرآة الكبيرة الكبيرة الكبيرة اللي تبين تفاصيل التفاصيل في شخصيته حتى يقدر يحاسب نفسه ويخاطب نفسه بما يتلاءم مع هذا الواقع واقعنا كما دائما قلت صعب وسيصبح صعبا أكثر قبل الانفراج بإذن الله لكن هذا الواقع الصعب يزداد صعوبة ويزداد خطورة ليجعلنا ملزمين بأن نعيد مراجعة أنفسنا ومحاسبة ذاتنا هذا الذي يحصل اليوم هذا الحرب المعلنة الآن على مقدساتنا على قدس أقداسنا على المسجد الأقصى المبارك هذا الهم الكبير الذي تعيش الأمة معقول يخلل واحد منا مجال للتفكير كتفكير الصبيان كتفكير الجاهلية زمان تفكير الانتقام وتفكير رد الفعل وتفكير الثأر وتفكير الرد عليه وتفكير إذا لم تكن ذئبا أكلتك الذئاب وتفكير إذا بتتغدش بتعشاك هذا تفكير الجاهلية هذا تفكير الصبيان نستغرب واليوم وما يزال الحال بتكرار ما نرى ونسمع ونشاهد أي شغل ولا سكيني أي شغل ولا طلاق نار برود بتسمع ايه خير شو اللي صاير شو اللي صاير وين هذا السلاح موجود ولمين هذا السلاح موجود لمين لمن لمن أقول لمن هذا السلاح موجود ليخجل من يدعي البطولة ويستحى على حاله من يدعي الشجاعة هذا السلاح الذي يطلق في الليالي وبعد العصر وبعد نص الليل بين الأحياء وبين البيوت وعلى أطراف القرية والقرى هذا السلاح الجبناء هذا السلاح الذي لما بتيجي سيارات الشرطة وبتفرض علينا ننكب ينكبوا في بيوتهم بيصيروا بيحكوا بالمغزول وبنحكي اوه حكي العقال وين قبل شوي لمن كان السلاح موجه انا اقول هذا الكلام لندرك ما يجري الان في المسجد الاقصى المبارك ما",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 1575.31,
+   "end": 1815.64,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    177,
+    203
+   ],
+   "raw_text": "يجري الان في المسجد الاقصى المبارك قد يقول قائل مربط بينهما الرابط بينهما اللي مشاظرها كبيرة وهمومها كبيرة تترفع عن الصغائر بتدورش على الفسافس الأشياء على التافه منها النار الآن تقترب من المسجد الأقصى المبارك قدس أقداسنا قبلتنا مصر نبينا صلى الله عليه وسلم بدأوا بتقييد الأجيال لأقل من خمسين بفتش على المسجد بدأوا ب منع النساء ستين خمسة ستين مرأة الى الان ممنوعات مرأة والله الهن الشرف هذول النساء. ايام متواصلة لا يسمح فيها بالدخول الى المسجد. خلال فلت ايام اللي مضوا اكثر من عشرين شخص من هنا من الداخل الفلسطيني اوامر منع ممنوع دخول القدس والاقصى. اعتقلوا الحافلات. اعتقلوا مين? حافلات تذهب الى القدس بنزلوا الركاب وبيعتقلوا شفير الباص وبيعتقلوا الباص ستة أيام والباصات في مراكز الاعتقال جنون جنون يتصل بشباب بالتلفون يتصل بهم أو يستدعى إلى التحقيق أنت ممنوع تروح على القدس إذا بتروح هناك نعتقلك أمس بارح الخميس أربع باصات منها بطلع من كفركانة بعد الظهر باص الثلاثاء سنين إلو بيطلع يعترض في الطريق إرجع وبيرجع الباص الليلة هذه ليلة الجمعة الباص اللي بيطلع من هنا من باب المسجد ساعة واحدة لصلاة الفجر سنين بيطلع من هنا شباب وإذا بسيارة شرطة بتربطوا لهم على بعد 100 متر بتراقب الباص لحد ما يمشي وبتلحقوا عند صفوري وتعترضوا وتلزم الباص بالعودة إلى البلد إلى هنا ومن أكثر من بلد حصل هذا الليلة ماذا يريدون؟ هذول المهبيل هذول الحمقى ماشي تمنعون إلى متى وإلى أي حد ستنجحون في ذلك ليكون السؤال إحنا إذن إيش واجبنا هالفعلن لا سمح الله لا سمح الله يصير بينا شكل هذاك اللي أجعل باب المسجد ولقاء مسكر طالجة منك مش مني يعني بمعنى بيمنعونا برجع البصات ليش نغلب حالنا نصل لنص الطريق ويرجعونا نعم نصل لنص الطريق وربع الطريق وأكثر من الطريق نعم يمنع البصات نذهب بالسيارات بيمنع السيارات من روح في البصات كبعتهم نعم نركب بصات يجدهم نروح على القدس هذا شرف كبير هذا شرف كبير لنا أن نقف هذه الوقفة لكن هذا الجنون الممارس اليوم إلى هذا الحد بتغلقون الأبواب الخارجية وبتمنعوا البصات وبتعتقلوا الباص وبتخالفوا الباص باص موديل الـ 15 موديل الـ 2015 قال انت عندك شغلات في الباص ناقصة لا هي يا جماعة قبل كم شهر الباص استلمناه وغرامات و1000 و2000 و3000 هذا الفعل يراد من خلاله تجفيف منابع المجزد الأقصى المبارك كما قلنا يريدون أن يستغلوا الظرف السياسي العام والأمة منشغلة وأمريكا بتتأمر على سوريا وروسيا وروسيا الدب الروسي يريد الآن بدعم الأفغانستان من جديد إن شاء الله سيرى ما رأى في أفغانستان بإذن الله إلهي المجرمون كلهم اليوم كلهم يتآمرون اليوم علينا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 11,
+   "start": 1815.64,
+   "end": 1924.9,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    204,
+    213
+   ],
+   "raw_text": "يكون السؤال إحنا إحنا ملناش وظيفة أكثر من أن نتواصل مع القدس والمسجد الأقصى المبارك لكن أقول أقول لأدعياء البطولة لأدعياء البطولة أقول لهم إن كانت فعلا عندكم بطولة ويلي بذكاش تصفت وياللي بدكاش تسامح وياللي بدك تنتقم وياللي بدك انا فلان انا بنجلة وطلاع الفناية انا وانا وانا يا ريت تروح على المسجد الاغصى المغارك هناك تفرجين بطولاتك يا ريت يا ريت تفرجين بطولاتك هناك وتصمد وتدخل وتقول انا مصر ادخل على المسجد الاغصى يا ريت بلى بلى بطولة مزعومة بلى عن تريات فاضية وبلى زيف وهم اسمه أننا شجعان عالمين على بعضنا البعض الواقع صعب والقدس حزينة والأقصى ينادي نعم الذي أريد أن أؤكد عليه ضرورة أن نستمر بالتواصل مع المسجد الأقصى المبارك هذا اللي ناسي بيشغلنا هذا الهم الكبير الذي يجب أن يظل شغل الإنسان الشاغل منه لعلنا نحظى بشرف بشرف أن نكون أنصار هذا المسجد وهذه القبلة اللهم يا ربنا ألف بين قلوبنا اللهم ألف بين قلوبنا اللهم ألف بين قلوبنا واصلح ذات بيننا واهدنا سبل السلام وخرجنا من الظلمات إلى النور يا رب العالمين اللهم حبب إلينا الإيمان وزينه في قلوبنا وكره إلينا الكفر والفسوق والعصيان واجعلنا اللهم من عبادك الراشدين يا مثبت القلوب ثبت قلوبنا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 12,
+   "start": 1935.4,
+   "end": 2064.01,
+   "speaker": "kamal-khatib",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    214,
+    224
+   ],
+   "raw_text": "اشتركوا في القناة شرارنا يا رب العالمين اللهم من أراد أن يكيدنا فكده ومن أراد أن يخذلنا فاخذله يا رب العالمين اللهم احفظ المسجد الأقصى اللهم احفظ المسجد الأقصى من أراد بالأقصى خيرا فخذ بيده ومن أراد به سوءا وشرا فرد كيده إلى نحره أرنا فيه عجائب قدرتك يا رب العالمين اللهم كل أهلنا وإخواننا المظلومين المستضعفين فوق كل أرض وتحت كل سماء اللهم قد اشتد عليهم الجوع فأطعمهم واشتد عليهم الخوف فآمنهم واشتد عليهم الظلم فارفع الظلم عنهم يا رب العالمين اللهم عليك بمن ظلمهم وبذى عليهم اللهم عليك ببشار وبالسيسي ومن عاونهم وأيدهم يا رب العالمين اللهم لا ترفع لهم راية اللهم لا تحقق لهم غاية اللهم اجعلهم للناس عبرة وآية اللهم إنهم طغوا في البلاد وأطغروا فيها الفساد فصب عليهم يا ربنا صوت عذاب إلهنا ومولانا لا تدع لنا في هذا اليوم العظيم ذنبا إلا غفرت ولا دينا إلا قضيت ولا هما إلا فرجت ولا ميتا إلا رحمت ولا مريضا إلا شافيت ولا غائبا إلا رددت ولا أسيرا إلا فككت أسرة ولا مزيونا إلا أطلقت ولا مظلوما إلا نصرت ولا ظالما إلا قسمت ولا لاجئا إلا رددت ولا ظالا إلا هديت ولا طالب علم إلا إلى كل خير وفقته يا رب العالمين عباد الله إن الله يأمر بالعد والإحسان وإيتاء ذو القربى وينهى عن الفحشاء والمنكر والبغي يعذكم لعلكم تذكرون اذكروا الله يذكركم وسلوه يعطيكم وأنت يا مقيم الصلاة أقم الصلاة يا رحمنا وإياك الله",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 2,
+   "evidence": "أنا أعلم أن هذا الكلام قد يكون في موازين الواقع لا مكان له لكن هكذا يجب أن نكون",
+   "issue": "religion-dawa",
+   "position": "Muslims must treat each other with mercy and forgiveness (keep ties with whoever cuts you, forgive whoever wrongs you), even if this seems to have no place in today's reality.",
+   "stance": "unqualified",
+   "reason": "Prophetic hadith (the Muslim is the brother of the Muslim; 'join whoever cuts you off') and the Quranic description of the Prophet's companions as 'merciful among themselves'.",
+   "condition_or_uncertainty": "«قد يكون في موازين الواقع لا مكان له» (concession about realism, not about the duty)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "The «قد» hedge could be coded as an uncertain sub-claim that the ethic is unrealistic today."
+  },
+  {
+   "turn": 3,
+   "evidence": "هذا كلام نزل ليوم نزل له لكن جماعة نزل للعرب في الجزير العربي نحن اليوم صعب",
+   "issue": "religion-dawa",
+   "position": "Some people say these Quranic ethics were revealed for the Arabs of that time and are too hard for today's generation.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "«قد يقول بعض»",
+   "whose_view": "some people (بعض)",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "أم نزل القرآن لأهل كل زمان ومكان يصلح لأن يصلح حالهم دنياهم وأخراهم في كل زمان وفي كل مكان",
+   "issue": "religion-dawa",
+   "position": "The Quran was revealed for people of every time and place and can set right their worldly and other-worldly affairs everywhere.",
+   "stance": "unqualified",
+   "reason": "Rhetorical rebuttal of the view that it was only for Mecca and Yathrib in the first Hijri century.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "الموجود أن الإنسان إذا أوذي إذا أسيأ إليه على طول يريد أن ينتقم ويرد بالمثل",
+   "issue": "religion-dawa",
+   "position": "In Muslims' lives today the norm is that whoever is harmed immediately seeks revenge, or waits for the opportunity; this is not part of Islam or the Prophet's morals.",
+   "stance": "unqualified",
+   "reason": "Revenge and anger for one's self are the work of Satan (Quran 7:199-200 'take forgiveness... seek refuge in God').",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded violence-crime (revenge culture behind the killings)."
+  },
+  {
+   "turn": 4,
+   "evidence": "والظرف ما نراه في واقع الحال من قسوة قلوبنا بعضنا على بعض ومن عنف مستشر نصبح على قتل هنا ونمسي على قتل هناك",
+   "issue": "violence-crime",
+   "position": "The occasion of the sermon is the hardness of hearts and the rampant violence in Arab society, with killings every morning and evening, shootings and stabbings.",
+   "stance": "unqualified",
+   "reason": "Observation of daily events (hardly a day or two passes without a killing).",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 6,
+   "evidence": "اليوم نرى ونسمع فلان كان بسب على الشيخ الفلاني ول انت من مقامة سب على الشيخ القرضاوي مثلا",
+   "issue": "religion-dawa",
+   "position": "Today foolish people insult great scholars such as Sheikh al-Qaradawi on Facebook and by phone, as fools insulted al-Shafi'i in the past.",
+   "stance": "unqualified",
+   "reason": "Comparison with the insults suffered by al-Shafi'i, al-'Izz ibn 'Abd al-Salam and Ibn Taymiyya.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 6,
+   "evidence": "قد يقول البعض هذا فعل العاجز اللي بقدرش يقتص اللي ما عندهش إمكانيات فعل الضعيف",
+   "issue": "religion-dawa",
+   "position": "Some say forgiving is the act of the weak who cannot take revenge.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "«قد يقول البعض»",
+   "whose_view": "some people (البعض)",
+   "prompted": "no",
+   "alt_reading": "The speaker rejects this with al-Shafi'i's verses and the Ibn Taymiyya story (forgiveness when able)."
+  },
+  {
+   "turn": 7,
+   "evidence": "بعض مشايخ وعلماء السلاطين اللي بتطاولوا على العلماء وعلى الأجلاء وبلطي هذا للسيسي وبفتي هذا لبشار",
+   "issue": "arab-regimes",
+   "position": "Some 'sultans' scholars' today issue fatwas for Sisi and Bashar and attack the great scholars, as Ibn Taymiyya's rivals incited Sultan Qalawun against him.",
+   "stance": "unqualified",
+   "reason": "Historical analogy with the slander of Ibn Taymiyya.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 8,
+   "evidence": "ولما بتترسخ فيهم سلوكيات الانتقام يصبح مع الأسف الشديد من لا ينتقم كأنه الخارج عن القاعدة وهذه الجريمة كلنا فيها شركاء",
+   "issue": "violence-crime",
+   "position": "Once revenge becomes entrenched, the person who does not take revenge looks like the exception; everyone shares in this crime.",
+   "stance": "unqualified",
+   "reason": "The 'scale of Paradise and Hell' has been replaced by the scale of ego, family and clan pride, as in the pre-Islamic Jahiliyya.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 9,
+   "evidence": "واقعنا كما دائما قلت صعب وسيصبح صعبا أكثر قبل الانفراج بإذن الله",
+   "issue": "eschatology",
+   "position": "Our reality is hard and will become harder before relief comes.",
+   "stance": "unqualified",
+   "reason": "none stated ('as I have always said')",
+   "condition_or_uncertainty": "«بإذن الله» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded other (political forecast) rather than eschatology."
+  },
+  {
+   "turn": 9,
+   "evidence": "هذا الذي يحصل اليوم هذا الحرب المعلنة الآن على مقدساتنا على قدس أقداسنا على المسجد الأقصى المبارك",
+   "issue": "aqsa",
+   "position": "What is happening today is a declared war on our holy places, on Al-Aqsa, which should leave no room for childish thinking of revenge.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 9,
+   "evidence": "هذا السلاح الجبناء هذا السلاح الذي لما بتيجي سيارات الشرطة وبتفرض علينا ننكب ينكبوا في بيوتهم",
+   "issue": "violence-crime",
+   "position": "The guns fired at night in the villages are the weapons of cowards, whose owners hide in their homes when the police arrive.",
+   "stance": "unqualified",
+   "reason": "Those who claim heroism against their own people disappear when facing the police.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "«وبتفرض علينا ننكب» is garbled; may refer to police imposing a closure/curfew."
+  },
+  {
+   "turn": 10,
+   "evidence": "اكثر من عشرين شخص من هنا من الداخل الفلسطيني اوامر منع ممنوع دخول القدس والاقصى",
+   "issue": "ban-persecution",
+   "position": "In the past days more than twenty people from the Palestinian interior received orders banning them from Jerusalem and Al-Aqsa, alongside age limits on worshippers and a ban on some 65 women.",
+   "stance": "unqualified",
+   "reason": "none stated (reported as fact)",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded aqsa."
+  },
+  {
+   "turn": 10,
+   "evidence": "اعتقلوا الحافلات. اعتقلوا مين? حافلات تذهب الى القدس بنزلوا الركاب وبيعتقلوا شفير الباص",
+   "issue": "ban-persecution",
+   "position": "Police stop and impound buses going to Jerusalem, offload passengers, arrest drivers, fine the buses and turn them back (including the town's buses on Thursday and Friday night).",
+   "stance": "unqualified",
+   "reason": "none stated (first-hand local examples)",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 10,
+   "evidence": "نعم يمنع البصات نذهب بالسيارات",
+   "issue": "aqsa",
+   "position": "If buses are blocked, people should go by car, and keep setting out even if turned back halfway; standing firm this way is a great honour.",
+   "stance": "unqualified",
+   "reason": "Rejects the defeatist argument 'why bother if they turn us back'.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 10,
+   "evidence": "هذا الفعل يراد من خلاله تجفيف منابع المجزد الأقصى المبارك",
+   "issue": "aqsa",
+   "position": "The aim of the bus bans and fines is to dry up the sources of support for Al-Aqsa.",
+   "stance": "unqualified",
+   "reason": "They want to exploit the regional situation while the umma is preoccupied.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 10,
+   "evidence": "روسيا الدب الروسي يريد الآن بدعم الأفغانستان من جديد إن شاء الله سيرى ما رأى في أفغانستان",
+   "issue": "other",
+   "position": "Syria: America conspires against Syria and Russia, intervening there, will suffer what it suffered in Afghanistan.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "«إن شاء الله» / «بإذن الله» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded arab-regimes (regional politics)."
+  },
+  {
+   "turn": 11,
+   "evidence": "يا ريت تروح على المسجد الاغصى المغارك هناك تفرجين بطولاتك",
+   "issue": "aqsa",
+   "position": "Those who boast of heroism and refuse to forgive should go and show their heroism at Al-Aqsa instead; their courage against each other is false.",
+   "stance": "conditional",
+   "reason": "Their bravery is only against their own people ('heroes against each other').",
+   "condition_or_uncertainty": "«إن كانت فعلا عندكم بطولة»",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded violence-crime; it is a rhetorical challenge rather than a literal call."
+  },
+  {
+   "turn": 11,
+   "evidence": "ضرورة أن نستمر بالتواصل مع المسجد الأقصى المبارك",
+   "issue": "aqsa",
+   "position": "It is necessary to keep up the connection with Al-Aqsa; it must remain everyone's chief concern.",
+   "stance": "unqualified",
+   "reason": "Hope of the honour of being among the supporters (ansar) of the mosque and qibla.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 12,
+   "evidence": "اللهم عليك ببشار وبالسيسي ومن عاونهم وأيدهم يا رب العالمين",
+   "issue": "arab-regimes",
+   "position": "Supplication against Bashar al-Assad and Sisi and those who support them as oppressors of the weak.",
+   "stance": "unqualified",
+   "reason": "They tyrannised the lands and spread corruption (Quranic phrase).",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "A prayer formula rather than an argued position."
+  }
+ ]
+}

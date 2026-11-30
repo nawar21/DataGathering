@@ -1,0 +1,446 @@
+{
+ "appearance_id": "S20151103-1",
+ "source_id": "YT:mXVGIZmevzY",
+ "transcript_origin": "ASR draft: faster-whisper large-v3 batched (ar, float16, VAD on, beam 5)",
+ "summary": "Friday sermon by Sheikh Raed Salah at the large mosque of Kafr Qara (named in the sermon), titled 'Al-Aqsa is my responsibility', delivered during the October 2015 'Jerusalem intifada' about two weeks before the ban. He frames the uprising as a sign of the occupation's approaching end, declares Al-Aqsa a lifelong responsibility whatever the cost (prison, expulsion, death), denounces the Kerry-Netanyahu 'understandings' and the camera plan at Al-Aqsa as a conspiracy, and closes with predictions of a Palestinian state and a coming caliphate with Jerusalem as its capital and a call to keep mobilising to Al-Aqsa. The transcript starts at 2:00 and ends with the iqama and prayer.",
+ "annotator": "Claude subagent (model-assisted draft from ASR text, no audio)",
+ "turns": [
+  {
+   "turn": 1,
+   "start": 120.75,
+   "end": 475.18,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    0,
+    4
+   ],
+   "raw_text": "أخوات الكرام بداية أذكر نفسي وأذكركم وأذكر من يسمعنا من بعيد أن الاحتلال الإسرائيلي ظن يوما من الأيام هو قد ملك البلاد وملك العباد وأكثر فيها الفساد وهود الكدس وأصبح قاب كوسين أو أدنى من بناء هيكله الخرافي أنقاض كبة الصخرة التي تقع في مركز المسجد الأقصى المبارك هكذا ظن وهكذا طبل وزمر وهكذا بدأ يعد نفسه لاحتفالات طويلة بعد أن ظن أنه قد أنجز فجاءت انتفاضة الحجر لتقول له أنت واهم ثم جاءت انتفاضة الأقصى لتقول له أنت خائب ثم ها هي اليوم انتفاضة الكدس جاءت لتقول له زوالك قريب بإذن الله تعالى هذه هي حقيقة الحال بكلمات موجزة نعم نتابع الأحداث فنجد أنه حتى الآن هناك سبعة آلاف وخمسمائة جريح من أهلنا خلال يوميات انتفاضة الكدس هناك ألف ومئة وثمانون معتقل خلال المواجهات مع الاحتلال الإسرائيلي هناك ثمانية وستون شهيد حتى الآن منهم أربعة عشر طفل شهيد برصاص الاحتلال الإسرائيلي الإرهابي الدموي نعم هذا ما نعيشه جميعا ولكن",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 2,
+   "start": 476.24,
+   "end": 739.34,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    5,
+    12
+   ],
+   "raw_text": "هذا لا يلغي حقيقة بدأت ساطعة كسطوع الشمس في كبد السماء ليس دونها سحاب أن زوال الاحتلال الإسرائيلي قد اقترب وأن موعد هذا الزوال قد بدأ بالعد التنازل بإذن الله تعالى لن ينفع الاحتلال لن ينفع الاحتلال أن يفلت الأمور لقطعان مستوطنيين الذين قاموا حتى الآن بمئتين واثنين وثلاثين اعتداء وحشي خلال يوميات انتفاضة الكدس على أهلنا في الضفة الغربية وفي الكدس المباركة وفي الداخل الفلسطيني الثماني وأربعين لن ينفعه ذلك بل لن ينفع الاحتلال أن يعلن قبل أيام أنه قد خصص متين مليون دولار لمواصلة تهويد مقدساتنا الإسلامية في الضفة الغربية وقطاع غزة وليزال كما نعلم يواصل تهويد الكثير من المقدسات الإسلامي والمسيحي في الداخل الفلسطيني الثماني وأربعين لن ينفعه ذلك لن ينفع الاحتلال أن يتمادى غرور نتنياهو وقد يسمي البعض غباء ويبدو أنهما بات وجهين لعملة واحدة لن ينفع أن يعلن قبل أيام أنه سيقيم محكمة خاصة عسكرية لمحاربة إرادة أهلنا في الكدس المبارك والضف الغربي وغز العزي والداخل الفلسطيني الثمان واربعين الذين باتوا يرددون على لسان رجالهم ونسائهم وشبابهم وأطفالهم على لسان قلب واحد بالروح بالدم نفديك يا أقصى لن ينفع لن ينفع تواصل اكتحامات الاحتلال الإسرائيل للمسجد الأقصى مدفوعة الثمن من منا لا يعلم أن هؤلاء الأنذال الذين يطلقون على أنفسهم صاعدون إلى جبل الهيكل باتوا يعلنون عن مبلغ ألفين شيكل لكل من يتجرأ من المجتمع الإسرائيلي ويقتحم المسجد الأقصى ويتمتم بطرانيمه التلمودي مدعيا أنه يصلي لله في المسجد الأقصى لن ينفعهم ذلك لن ينفع أن يقوم بوك الاحتلال الإسرائيلي بتجريم التكبير في المسجد الأقصى أو تجريم الرباط في المسجد الأقصى لن ينفعه ذلك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 3,
+   "start": 741.2,
+   "end": 1014.3,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    13,
+    20
+   ],
+   "raw_text": "بناء علي أقولها بيان يا أمة محمد بيان أيها العالم العربي بيان أيها الشعب الفلسطيني نطلق من هون من ساحة هذا المسجد الكبير في قرية كفر قرع في الداخل الفلسطيني الثماني وأربعين نطلق بياننا في وجه هذا العدوان القبيح الإرهابي المتوحش الذي لا يزال يقوم به الاحتلال الإسرائيلي ويصعد من أساليبه نقول في بياننا الأقصى مسؤولية حتى ألقى الله تعالى الأقصى مسؤولية هذه هي العلاقة الأبدية بيننا وبين المسجد الأقصى سواء كنا فوق الأرض أو تحت الأرض سواء كنا في البيوت أو في السجون أو في الكبور سنبقى نؤكد الأقصى مسؤوليته قد نطرد قد نبعد قد نسجن قد نعتقل قد نجرح قد تسيل من الدماء قد نستشهد مع كل ذلك الأقصى مسؤوليته نعم نحن نقوم بذلك بدافع التزامنا بقدوتنا رسول الله عليه الصلاة والسلام هو الذي نادانا من قبل أكثر من 1400 عام وكأني به يخاطبنا يا أيها الإخوة والأخوات كأني به يخاطبنا الآن يخاطب رجالنا ويخاطب نساءنا كأني به يخاطبنا الآن ويقول لنا تفسيراً وتوضيحاً لمعنى الأقصى مسؤوليتي كأني به يقول لنا الآن رجالهم ونساؤهم وإماؤهم مرابطون إلى يوم الكيام مرابطون في الكدس المبارك مرابطون في الداخل الفلسطيني الثماني أربعين مرابطون في الضف الغربي مرابطون في غزة العزة زبدة رباطهم تاج رباطهم مسك رباطهم في المسجد الأقصى المبارك هذا الذي أراده لنا الرسول عليه الصلاة والسلام فيا أهلنا يا أهلنا في الكدس المباركة يا أهلنا في الضفة الغربية يا أهلنا في غزة العزة يا أهلنا في الداخل الفلسطين الثماني وأربعين اليوم يومنا وغدا يومنا وبعد غدا يومنا لنصرة الكدس والمسجد الأقصى المباركين نعم الحال واضح ليس مجانا أن نؤدي هذا الدور",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 4,
+   "start": 1014.3,
+   "end": 1215.31,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    21,
+    26
+   ],
+   "raw_text": "نعم واضح نحن بحاجة أن ندفع ثمن واضح الأمر هذا واضح وسلفا وضحه لنا الرسول عليه الصلاة والسلام عندما قال لنا إن أردنا أن نصدق مع الله وأن نصدق مع رسول الله ثم أن نصدق مع أرضنا ومع أنفسنا ومع شعبنا ومع بيوتنا ومع مكدساتنا ثم أن نصدق مع أمتنا المسلم وعالمنا العربي وأن نصدق مع الكدس المبارك والمسجد الأكثر مبارك إن أردنا أن نصدق في كل هذه الأبعاد وأن نؤدي الدور المطلوب كمرابطين ومرابطات أحياء وأموات واضطح لنا الرسول عليه الصلاة والسلام سلفا وقال لنا ستدفعون الثمن فاصبروا قد تبتلون اصبروا لا تترددوا لا تتلعثموا لا تتراجعوا لا تعطوا دنية في المسجد الأقصى ولا دنية في الكدس اصبروا ولذلك قال لنا الرسول عليه الصلاة والسلام سلفاً قال لنا عنه وقال لنا عن رباطنا رجالاً ونساءاً وشباباً وأطفالاً قال لنا عنه لا يضرهم من خالفهم إلا ما أصابهم من لأواء إذن ستقع علينا اللأواء الشدة والحصار وضيق العيش وسنبتلأ بعدو يخالفنا وهو الاحتلال الإسرائيلي قال لنا الرسول عليه الصلاة والسلام سلفا لا يضرهم من خذلهم سيقف القريب منا سيقف البعض من أهل بيتنا موقف الذي سيخذلنا لا بأس اصبروا قال لنا الرسول عليه الصلاة والسلام ظاهرين على من ناوأهم ناوأهم أي عداهم سنعادة سنعادة في كل شيء سنعادة في حريتنا سنعادة في لكم الطعامنا سنعادة في حرية عبادتنا سنعادة في حرم الدماءنا سنعادة اصبر قال لنا الرسول عليه الصلاة والسلام سلفاً عنا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 5,
+   "start": 1215.44,
+   "end": 1457.65,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    27,
+    33
+   ],
+   "raw_text": "قال لنا سلفا عنه وهم كالإناء بين الأكلة يحاصرون من قال أن الحصار عين من قال أن الحصار أبدي نعم قد محاصر سنصبر في الحصار سنكسر الحصار وستبقى هذه الراية راية الحق والحرية والكرامة للمسجد الأقصى والقدس المباركة تتناكلها أجيالنا حتى نرفعها في سماء الكدس والمسجد الأقصى نعم قد محاصر لدرجة أن يضيق علينا الحصار أن يكثر المحاصرون من كل الجهد وقد يكون المحاصر يتكلم اللغة العبرية وقد يكون المحاصر يتكلم اللغة العربية وقد يكون المحاصر يتكلم الإنجليزي والطلياني والسنسكريتي أمع ذلك يصبروا وقد يضيك الحصار حتى نكون كالإناء صحن الطعام بين أكلة جائعون متوحشون لا يشبعون ويلهم ويلهم ويلهم من الله من حرمة دماء أطفالنا ومن حرمة أعراض نساءنا ومن حرمة وجع مرضانا ومن حرمة شابت شيوخنا وشابت عجائزنا كيف سولت لهم أنفسهم أن يحاصروا كل ذلك مع ذلك سنصبر رسول عليه الصلاة والسلام يقول لنا فيحاطون من الظالمين من كل مكان مع ذلك أبشروا أبشروا أبشروا أبشروا أبشروا مع ذلك يقول لنا الرسول عليه الصلاة والسلام رباط يوم في سبيل الله خير من الدنيا وما عليها إذا كان رباط يوم في سبيل الله في أي بقعة من الأرض خير من الدنيا وما فيها فكيف بالرباط في القدس وفي المسجد الأقصى وفي أكنافهما إذا كان يوم رباط في وجه محتل أو مستعمر أو ظالم أو مفسد خير من الدنيا وما فيها فكيف بالرباط في وجه الاحتلال الإسرائيلي أبشروا أبشروا قد نتألم نعم قد نتوجع نعم ولكن أبشروا أبشروا عن عبد الله ابن عمر رضي الله عنهما عن النبي صلى الله عليه وسلم قال اسمعوا جيدا اسمعوا جيدا",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 6,
+   "start": 1458.99,
+   "end": 1687.63,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    34,
+    40
+   ],
+   "raw_text": "اسمعوا جيدا ستكون هجرة بعد هجرة فخيار أهل الأرض ألزمهم مهاجر إبراهيم نرى اليوم ونعذر ولا نعاتب لا نعذر ولكن أقول سلفا نرى اليوم من يهاجر إلى شرق الأرض أو إلى غربها من يهاجر إلى أوروبا على شتى دولها من يهاجر إلى أمريكا وكندا من يهاجر إلى الصين وما حولها يا الله دخيلك نرى ذلك سلفا قال لنا ذلك الرسول عليه الصلاة والسلام سلفا قال لنا ستكون هجرة بعد هجرة قبل أن نرى المهاجر السوري وقبل أن نرى المهاجر العراقي وقبل أن نرى المهاجر اليمني وقبل أن نرى المهاجر الليبي والمهاجر الفلسطيني والمهاجر الأفغاني قبل أن نرى ذلك قال لنا الرسول ستكون هجرة بعد هجرة وقال لنا سلفا أمام هذا المشهد أمام هذا المشهد أمام السفن التي تغرق في البحر المتوسط أمام أوروبا الرسمية أمام أوروبا الرسمية التي تدعم لاحتلال الإسرائيلي وتدعي إلى جانب ذلك أنها رحيمة على المهاجرين من كل أمتنا المسلم وعالمنا العربي أمام كل ذلك اسمعوا يا ناس اسمعوا أمام كل ذلك قال لنا الرسول عليه الصلاة والسلام في هذا المشهد من هجرة بعد هجرة قال لنا الرسول عليه الصلاة والسلام فخيار أهل الأرض ألزم هون مهاجر إبراهيم هون إنا باكون ما بقي الزعتر والزيتون حتى نلقى الله تعالى نعيش على أرضنا سعداء ندفن في أرضنا شهداء إنا باكون نعيش على أرضنا كرماء ندفن في أرضنا أوفياء إنا باكون هم في وجه الاحتلال الإسرائيلي وزبانية الاحتلال الإسرائيلي سواء تكلم عبري ولا عربي ولا إيدش هون باكون حتى نلقى الله تعالى مبشرين مبشرين باقتراب زوال الاحتلال الإسرائيلي بإذن الله وأؤكد بيقين يزداد ويصفوه ويعلوه",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 7,
+   "start": 1689.62,
+   "end": 1982.05,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    41,
+    48
+   ],
+   "raw_text": "وأكد وأقول قبل أيام طل علينا وبئسة الطل المشؤومة قبل أيام طل علينا الكاوبوي الأمريكي كيري كأني به يضع على رأسه قبعة الكاوبوي المشهورة وكأني به يضع على جانبه الأيمن مسدس وعلى جانبه الأيصر مسدس آخر وكأني به يضع على كتفه حبل حبل كان يستخدمها الكاوبوي الأمريكي كي يلجم فرصه طل علينا الأفندي الكاوبوي الأمريكي كيري يواصل الحملات الصليبية الغربية اللي بدأت عام 1098 ميلادي يواصل هاي الحملات يجدد حقدها يجدد شرها يجدد أطماعها السوداء وكما نعلم أخذ ينفثه سما زعافا اسمه هكذا سموه التفاهمات الجديدة حول المسجد الأقصى هي سلفا أقول ليست تفاهمات الإسم الحقيقي هي عبارة عن مؤامرات ما بين كيري نتنياهو على المسجد الأقصى هي في الحقيقة مؤامرات ما بين البيت الأبيض وتل أبيب على المسجد الأقصى لماذا؟ قرأنا هذه التفاهمات حتى نعي شرها فماذا وجدنا؟ هي مجرد ضحك على الذكون ومجرد ضر للرماد في العيون لماذا؟ كرأنا هذه التفاهمات التي يحاول كاري أن يفرضها على انتفاضة الكدس التي يحاول أن يفرضها على شهداء وجرحى وأسرى انتفاضة الكدس التي يحاول أن يفرضها على شعبنا الفلسطيني المنطفد في كل مكان ما هذه التفاهمات؟ ما هذه؟ باختصار اسمعوا وعوا لنفهم ماذا يضر حولنا في هذه التفاهمات يتحدث كيري عن المسجد الأقصى بلغة جبل الهيكل هذه لغة الاحتلال الإسرائيلي يا كيري يا منحاز للاحتلال الإسرائيلي لا قيمة لتفاهماتك في سلة المهملات تصف المسجد الأقصى بلغة جبل هيكل وكأننا في نظرك أصبحنا المحتلين من كلك بلغتنا العامية فشرت نحن أصحاب الحق الوحيد والأبدي في المسجد الأقصى سمي ما تسميه جبل هيكل بطيخ صفر سيبقى المسجد الأكسى المبارك حق إسلامي عربي فلسطيني وحيد وأوحد وأبدي حتى قيام الساعة كيري في هذه التفاهمات يحاول أن يشرعن يحاول أن يعطي شرعية",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 8,
+   "start": 1982.05,
+   "end": 2207.5,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    49,
+    55
+   ],
+   "raw_text": "لاكتحامات لاحتلال الإسرائيل اليومي للمسجد الأقصى يدعي أنها مجرد زيارات بريئة زيارات حب استطلاع ليس إلا الله الله الله الله الله الله الله نحن لن يخدعنا مثل هذا الخطاب الصبياني يا كيري وفي نفس الوقت كيري يجرم حقنا الواجب علينا للدفاع عن الكدس والمسجد الأقصى في هذه التفاهمات يدعيه أننا يوم أن ندافع عن هذه الحق نحن في نظر أصبحنا ندعو إلى العنف وندعو إلى التحريد وندعو إلى الاستفزاز لا يشرفنا أن نطلب منك شهادة شرف يا كيري نحن نعرف من نحن وما هو واجبنا وما هو دورنا الذي سننقل إلى أولادنا وأحفادنا كما ورثنا عن آباءنا وأجدادنا وسنبقى نؤكد نحن مصرون على هذا الدور ونقولها علانية إن كان حبنا للكدس إرهاب إن كان دفاعنا عن الكدس إرهاب إن كان حبنا للمسجد الأقصى إرهاب إن كان دفاعنا عن المسجد إرهاب أقولها بلا تردد اللهم أحيني إرهابيا وأمتني إرهابيا واحشرني مع زمرة الإرهابيين بعجبك يا كيري بعجبكش طبك واشرب البحر ونؤكد ونقول واضح جدا من هذه التفاهمات كيري يحاول أن يكرس سيادي باطل أصلاً للاحتلال الإسرائيلي على الكدس والمسجد الأقصى بل تصل الصلافي أن هذه التفاهمات جاءت لتدعي أن صلاتنا في المسجد الأقصى هي عبارة عن صدقة من باب العطف من الاحتلال الإسرائيلي علينا عطف علينا الاحتلال وتصدق علينا كان وكان سامحنا بأن نؤدي الصلاة في المسجد الأقصى المبارك هالله الله صلاتنا في المسجد الأقصى نستمدها من أعظم وثيقة فوق كل وثائق الأرض من هيئة الأمم جر صلاتنا في المسجد الأقصى نستمدها من أعظم وثيقة من كل وثائق الأرض من هيئة الأمم جر نستمدها من أعظم وثيقة من الله رب العالمين من وثيقة الله من وثيقة الله رب العالمين رب كيري ورب نتنياهو ورب كل المتآمرين على المسجد الأقصى الله العظيم أعطانا هذه الوثيقة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 9,
+   "start": 2207.57,
+   "end": 2341.07,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    56,
+    59
+   ],
+   "raw_text": "سبحان الذي أصرى بعبده ليلاً من المسجد الحرام إلى المسجد الأقصى الذي باركنا حوله لنريه من آياتنا إنه هو السميع البصير لذلك نرى اليوم محاولات أن ينصبوا كاميرات على أبواب المسجد الأقصى كيريوال احتلال الاسرائيل يريدون ان يحمل مسجد الاقصى بكاميراتهم نقول لهم اغربوا عن المسجد الاقصى اكبر حماي للمسجد الاقصى زوال احتلال الاسرائيل باذن الله تعالى هو مشروع يحمل في باطنه استدراجنا افهموا يا عكلاء اللي موجودين هون في الصلاة ومن تسمعون من بعيد نصب الكاميرات محاولة من كيري نتنياهو لاستدراجنا حتى تتكون بعد أيام لجنة مشتركة بيننا وبين الاحتلال الإسرائيلي للإشراف على الكاميرات أي للإشراف على المسجد الأقصى وهكذا نستدرج كي نعطي شرعية إدارة وسيادة للمسجد الأقصى اعرفوا الأمور جيدا ارفضوها فورا مهما كان الثمن لا تترددوا نعم لسنا سفهاء ولا أغبياء كفا ما تم الطآم رعينا فيه في العقود الزمني الماضي لا بل أبعد من ذلك كيري لا يتردد أن ينزف السياد الأردني على المسجد الأقصى المبارك",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 10,
+   "start": 2343.79,
+   "end": 2541.65,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    60,
+    64
+   ],
+   "raw_text": "أمام كل ذلك من مطلبين نحن على يقين من مطلبين المطلب الأول سنبقى نؤكد بعد هذا الظلم الطويل بعد هذا الليل الأسود بعد كل هذه التضحيات سيطلع فجر شعبنا الفلسطيني الصادق وستكون هناك الدولة الفلسطينية المستقلة وعاصمتها الكدس المباركة إن شاء الله وفي نفس الوقت نحن نحمل بشرة أوسع من ذلك وأعلى من ذلك نحن نحمل بشرة تؤكد وتقول ليكن العداء كالجبل ليكن العداء من معسكر عالمي ضد القدس والمسجد الأقصى لن ينفعهم ذلك لأننا نحمل بشرة يقينية من رسول الله عليه الصلاة والسلام تؤكد لنا وتبشرنا في قادمات الأيام أن الكتس ستكون عاصمة إسلامية عالمية لخلافة هي على الأبواب لم تتحقق لم تظهر حتى الآن البصير يراها على الأبواب لخلافة إسلامية عالمية ستملأ الأرض كسطاً وعدلاً بعد أن ملئ الظلم وجوراً هذه قضيتنا هذه طريقنا ختامها مسك وفي ذلك فليتنافس المتنافسون اصبروا صابروا رابطوا صلى الله عليه وسلم التي تقول لنا يا ابن حوالة إذا رأيت الخلافة قد نزلت الأرض المقدسة أي الكدس وما حولها فانتظر الزلازل والبلاء والأمور العظام والساعة يومئذ أقرب إلى الناس من يدي هذه من رأسك أقول كولي هذا وأستغفر الله لي ولكم صلوا على رسول الله عليه الصلاة والسلام ادعو الله وأنتم ممكنون بالإجابة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 11,
+   "start": 2542.61,
+   "end": 2797.2,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    65,
+    71
+   ],
+   "raw_text": "الصلاة والسلام على سيد المرسلين سيدنا محمد صلى الله عليه وسلم أشهد أن لا إله إلا الله وأشهد أن محمد عبده رسوله أما بعد فرجاء الحار أن تسمعوا نداء أريد أن أوجهه لكم بالله عليكم أن تسمعوه جيدا وأن تعتبروا أمان في أعناكم بدون استثناء لا تزال الكدس تنادينا ولا يزال المسجد الأقصى ينادينا يا أهل الرباط استمروا في رباطكم يا أهل البيارك استمروا في بيارككم يا أهل الاعتكاف في المسجد الأقصى استمروا في اعتكافكم الجليل ويا أهل الحشود من المدن الساحلية عكا وحيفا ويافا واللد والرملة يا أصحاب مسيرة من حيفا إلى المسجد الأقصى لنستمر في حشودنا لنستمر في مسيرتنا يا رجال يا نساء يا شباب يا أطفال المسجد الأقصى ينادينا كي نصف الصفوف القدم تلاسك القدم والكتف يلاسك الكتف في المسجد الأقصى المبارك المسجد الأقصى ليس وحيدا بعد حفظ الله ليس وحيدا بنا لن يكون وحيدا إن شاء الله إنني أتمنى على نفسي وعليكم أن نواصل كما كنا اليوم وغدا حتى نموت أن نواصل مسيرة صلة الرحم مع القدس والمسجد الأقصى المبارك هي صلة رحم بأمر الكرآن صلة رحم بمشاراته صلة رحم بكل دوافعنا الصادقة والعادلة انتصاراً للكدس والمسجد الأقصى المبارك أنادي كل واحد فيكم أنادي اسم كل واحد فيكم رجل أو امرأة شاب أو طفل اليوم اليوم يوم العطاء اليوم يوم الصبر اليوم يوم التضحية اليوم ستكون الركعة بألف ركعة في المسجد الأقصى اليوم قبل أيام كانت بمئتين ركعة قبل أيام كانت بخمسمائة ركعة اليوم بألف ركعة الصلاة في المسجد الأقصى اليوم بقيمة ألف رباط الرباط في المسجد الأقصى بقيمة ألف اعتكاف الاعتكاف في المسجد الأقصى بقيمة ألف نفير النفير إلى المسجد الأقصى اليوم اليوم اليوم يجب أن نقول للكدس والمسجد الأقصى نحن قوم لا نخاف إلا الله لا نخاف إلا الله لا نخاف إلا الله قادمون يا كدس قادمون يا أقصى يا رب يا الله",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 12,
+   "start": 2797.58,
+   "end": 2949.34,
+   "speaker": "raed-salah",
+   "speaker_evidence": "single-speaker sermon",
+   "question_ref": "",
+   "segs": [
+    72,
+    76
+   ],
+   "raw_text": "أن تربط على قلوبنا زحوفا إلى الكدس والمسجد الأقصى في كل ليل ونهار إن شاء الله تعالى اللهم صلي على سيدنا محمد وعلى آل سيدنا محمد كما صليت على سيدنا إبراهيم وعلى آل سيدنا إبراهيم وبارك على سيدنا محمد وعلى آل سيدنا محمد كما باركت على سيدنا إبراهيم وعلى آل سيدنا إبراهيم في العالمين إنك حميد مجيد اللهم اغفر لنا وارحمنا وعافنا وعفو عنا اللهم تكبل شهدائنا اللهم تكبل جرحانا اللهم فك صراح أسرانا اللهم اربط على قلوبنا وثبت أقدامنا وانصر مواقفنا لنصرة الكدس والمسجد الأقصى اللهم بارك في رباطنا اللهم بارك في المرابطين وبارك في المرابطات اللهم بارك في اعتكافنا اللهم بارك بالمعتكفين والمعتكفات اللهم بارك في نفيرنا اللهم بارك بالنافرين والنافرات إلى المسجد الأقصى اللهم بارك لنا في حشودنا إلى القدس والمسجد الأقصى يا رب العالمين يا الله اللهم املأ قلوبنا باليقين اللهم املأ قلوبنا باليقين في الكدس والمسجد الأقصى وأكنافهما اللهم عجل بنصرة الكدس والمسجد الأقصى اللهم عجل بنصرة الكدس والمسجد الأقصى اللهم عجل بزوال الاحتلال الإسرائيلي اللهم عجل بزوال الاحتلال الإسرائيلي اللهم استجب دعاءنا يا أرحم الراحمين يا غياث المستغيثين يا رب العالمين اللهم آمين وصل اللهم على سيدنا محمد وعلى آله وصحبه وسلم وأكمل الصلاة",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  },
+  {
+   "turn": 13,
+   "start": 2949.34,
+   "end": 3332.75,
+   "speaker": "unknown",
+   "speaker_evidence": "inferred from content: iqama and prayer recitation; muezzin/prayer leader not identified (prayer leader may be the khatib)",
+   "question_ref": "",
+   "segs": [
+    77,
+    82
+   ],
+   "raw_text": "حي على الصلاة حي على الفلاح قد قامت الصلاة الله أكبر الله أكبر لا إله إلا الله استقيموا للصلاة يرحمنا ويرحمكم الله استووا واعتدلوا ولا تختلفوا تختلف قلوبكم الرحمن الرحيم مالك يوم الدين إياك نعبد وإياك نستعين إهدنا الصراط المستقيم صراط الذين أنعمت عليهم غير المغضوب عليهم ولو الفجر وليال عشر والشفع والوتر والليل إذا يسر هل في ذلك قسم لذي حجر ألم تر كيف فعل ربك بعاد إرمدات العماد التي لم يخلق مثلها في البلاد وثمود الذين جابوا الصخر بالواد وفرعون ذي الأوتاد الذين طغوا في البلاد فأكثروا فيها الفساد فصب عليهم ربك سوط عذاب إن ربك لبالمرسوم فأما الإنسان إذا مبتلاه ربه فأكرمه ونعمه فيقول ربي أكرما وأما مبتلاه فقدر عليه رزقه فيقول ربي كلا بل لا تكرمون اليتيم وتأكلون التراث أكلا لم وتحبون المال حبا جملا حمدا اهدنا الصراط المستقيم صراط الذين أمت عليهم للمغضوب عليهم فسبح بحمد ربك واستغفره إنه كان توابا من حمله",
+   "corrected_text": "",
+   "review_status": "machine draft"
+  }
+ ],
+ "claims": [
+  {
+   "turn": 1,
+   "evidence": "ثم ها هي اليوم انتفاضة الكدس جاءت لتقول له زوالك قريب بإذن الله تعالى",
+   "issue": "gaza-resistance",
+   "position": "The current 'Jerusalem intifada', following the stone intifada and the al-Aqsa intifada, tells the occupation that its end is near.",
+   "stance": "unqualified",
+   "reason": "Each uprising has refuted the occupation's belief that it was close to building the Temple on the ruins of the Dome of the Rock.",
+   "condition_or_uncertainty": "«بإذن الله تعالى» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded eschatology (promised end of the occupation)."
+  },
+  {
+   "turn": 2,
+   "evidence": "أن زوال الاحتلال الإسرائيلي قد اقترب وأن موعد هذا الزوال قد بدأ بالعد التنازل بإذن الله تعالى",
+   "issue": "eschatology",
+   "position": "The end of the Israeli occupation has drawn near and the countdown to it has begun.",
+   "stance": "unqualified",
+   "reason": "Presented as a truth 'as bright as the sun'; no further reason given.",
+   "condition_or_uncertainty": "«بإذن الله تعالى» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 2,
+   "evidence": "باتوا يعلنون عن مبلغ ألفين شيكل لكل من يتجرأ من المجتمع الإسرائيلي ويقتحم المسجد الأقصى",
+   "issue": "aqsa",
+   "position": "Temple Mount activist groups ('the scoundrels who call themselves ascenders to the Temple Mount') pay 2,000 shekels to Israelis who enter Al-Aqsa and pray there.",
+   "stance": "unqualified",
+   "reason": "none stated (presented as common knowledge: «من منا لا يعلم»)",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 2,
+   "evidence": "لن ينفع أن يقوم بوك الاحتلال الإسرائيلي بتجريم التكبير في المسجد الأقصى أو تجريم الرباط في المسجد الأقصى لن ينفعه ذلك",
+   "issue": "ban-persecution",
+   "position": "Israeli criminalisation of takbir and of 'ribat' (the Murabitun presence) at Al-Aqsa, like the planned special military court, will not help the occupation.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded aqsa; refers to the Sept 2015 outlawing of the Murabitun groups, not to the later ban of the movement."
+  },
+  {
+   "turn": 3,
+   "evidence": "سواء كنا في البيوت أو في السجون أو في الكبور سنبقى نؤكد الأقصى مسؤوليته",
+   "issue": "aqsa",
+   "position": "Al-Aqsa is 'my responsibility' — an eternal bond that holds whether at home, in prison or in the grave.",
+   "stance": "unqualified",
+   "reason": "Following the Prophet, who 'called us' to ribat in Jerusalem (hadith on the murabitun of Bayt al-Maqdis).",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "قد نطرد قد نبعد قد نسجن قد نعتقل قد نجرح قد تسيل من الدماء قد نستشهد مع كل ذلك الأقصى مسؤوليته",
+   "issue": "ban-persecution",
+   "position": "Anticipates expulsion, banning orders, prison, arrest, injury or death as possible costs, and says the commitment to Al-Aqsa stands regardless.",
+   "stance": "uncertain",
+   "reason": "none stated",
+   "condition_or_uncertainty": "«قد» (may) repeated",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 3,
+   "evidence": "مرابطون في الكدس المبارك مرابطون في الداخل الفلسطيني الثماني أربعين مرابطون في الضف الغربي",
+   "issue": "identity",
+   "position": "Palestinians in Jerusalem, inside 48, the West Bank and Gaza are all 'murabitun' in one shared ribat whose crown is Al-Aqsa.",
+   "stance": "unqualified",
+   "reason": "Applies a hadith about the murabitun 'until the Day of Judgement' to the present.",
+   "condition_or_uncertainty": "«كأني به يقول لنا» (as if the Prophet were saying to us)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Could be coded aqsa."
+  },
+  {
+   "turn": 4,
+   "evidence": "نعم واضح نحن بحاجة أن ندفع ثمن واضح الأمر هذا واضح",
+   "issue": "religion-dawa",
+   "position": "Fulfilling the role of murabitun is not free; a price must be paid and endured with patience.",
+   "stance": "unqualified",
+   "reason": "The Prophet foretold hardship, siege and enmity for those who hold to the truth in Bayt al-Maqdis.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 4,
+   "evidence": "لا تعطوا دنية في المسجد الأقصى ولا دنية في الكدس",
+   "issue": "aqsa",
+   "position": "No concession or humiliating compromise should be made over Al-Aqsa or Jerusalem.",
+   "stance": "unqualified",
+   "reason": "Prophetic instruction to be patient and not retreat.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 4,
+   "evidence": "سيقف القريب منا سيقف البعض من أهل بيتنا موقف الذي سيخذلنا لا بأس اصبروا",
+   "issue": "other",
+   "position": "Expects that some close to us, even 'of our own household', will abandon the cause; counsels patience. Those meant are not named.",
+   "stance": "unqualified",
+   "reason": "Hadith: 'those who forsake them will not harm them'.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "May refer to Arab/Muslim governments or to Arab leaders inside Israel; not specified."
+  },
+  {
+   "turn": 5,
+   "evidence": "وقد يكون المحاصر يتكلم اللغة العبرية وقد يكون المحاصر يتكلم اللغة العربية",
+   "issue": "arab-regimes",
+   "position": "Those who besiege Palestinians may speak Hebrew, but may also speak Arabic (or English, Italian...).",
+   "stance": "uncertain",
+   "reason": "Hadith describing the faithful 'like a dish among hungry eaters'.",
+   "condition_or_uncertainty": "«قد يكون» (may be)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "The Arabic-speaking besiegers are not named; could mean Arab states (e.g. Egypt on Gaza) or local collaborators."
+  },
+  {
+   "turn": 6,
+   "evidence": "إنا باكون نعيش على أرضنا كرماء ندفن في أرضنا أوفياء إنا باكون",
+   "issue": "identity",
+   "position": "'We remain' on our land, living with dignity or buried in it, against the occupation and its agents whether they speak Hebrew, Arabic or Yiddish; contrasted with those who emigrate.",
+   "stance": "unqualified",
+   "reason": "Hadith: in an age of 'migration after migration' the best people cling to the land of Abraham's migration (Sham/Jerusalem).",
+   "condition_or_uncertainty": "«نعذر ولا نعاتب» (we excuse, not blame, those who emigrate)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 7,
+   "evidence": "ليست تفاهمات الإسم الحقيقي هي عبارة عن مؤامرات ما بين كيري نتنياهو على المسجد الأقصى",
+   "issue": "aqsa",
+   "position": "Kerry's 'new understandings' on Al-Aqsa are really a White House–Tel Aviv conspiracy against the mosque and a continuation of the Western crusades begun in 1098.",
+   "stance": "unqualified",
+   "reason": "Having read them: they describe Al-Aqsa as 'Temple Mount', legitimise incursions, criminalise its defence and entrench Israeli sovereignty.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 8,
+   "evidence": "يدعيه أننا يوم أن ندافع عن هذه الحق نحن في نظر أصبحنا ندعو إلى العنف وندعو إلى التحريد وندعو إلى الاستفزاز",
+   "issue": "aqsa",
+   "position": "Reports Kerry/the understandings as casting defenders of Al-Aqsa as inciters of violence and provocation, and the incursions as innocent visits.",
+   "stance": "reported",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "John Kerry / the US-Israeli understandings",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 8,
+   "evidence": "إن كان حبنا للمسجد الأقصى إرهاب إن كان دفاعنا عن المسجد إرهاب أقولها بلا تردد اللهم أحيني إرهابيا وأمتني إرهابيا",
+   "issue": "aqsa",
+   "position": "If loving and defending Al-Aqsa and Jerusalem is 'terrorism', he accepts the label: 'O God, let me live and die a terrorist'.",
+   "stance": "conditional",
+   "reason": "Defending Al-Aqsa is a duty inherited from forefathers and passed to descendants.",
+   "condition_or_uncertainty": "«إن كان حبنا للمسجد الأقصى إرهاب»",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "Rhetorical inversion of the label rather than endorsement of violence."
+  },
+  {
+   "turn": 9,
+   "evidence": "الكاميرات محاولة من كيري نتنياهو لاستدراجنا حتى تتكون بعد أيام لجنة مشتركة بيننا وبين الاحتلال الإسرائيلي",
+   "issue": "aqsa",
+   "position": "The plan to install cameras at Al-Aqsa is a trap meant to lead to a joint committee with Israel and thus confer legitimacy on Israeli administration and sovereignty; it must be rejected at once whatever the cost.",
+   "stance": "unqualified",
+   "reason": "A joint committee overseeing the cameras would mean joint oversight of Al-Aqsa.",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 9,
+   "evidence": "كيري لا يتردد أن ينزف السياد الأردني على المسجد الأقصى المبارك",
+   "issue": "arab-regimes",
+   "position": "Kerry is stripping away Jordan's custodianship/sovereignty over Al-Aqsa.",
+   "stance": "unqualified",
+   "reason": "none stated",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": "ASR 'ينزف' likely 'ينزع' (to strip)."
+  },
+  {
+   "turn": 10,
+   "evidence": "سيطلع فجر شعبنا الفلسطيني الصادق وستكون هناك الدولة الفلسطينية المستقلة وعاصمتها الكدس المباركة إن شاء الله",
+   "issue": "other",
+   "position": "Predicts an independent Palestinian state with Jerusalem as its capital after the long night of oppression.",
+   "stance": "unqualified",
+   "reason": "The sacrifices made.",
+   "condition_or_uncertainty": "«إن شاء الله» (formulaic)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 10,
+   "evidence": "أن الكتس ستكون عاصمة إسلامية عالمية لخلافة هي على الأبواب لم تتحقق لم تظهر حتى الآن البصير يراها على الأبواب",
+   "issue": "eschatology",
+   "position": "Beyond a Palestinian state, Jerusalem will be the capital of a coming worldwide Islamic caliphate that is 'at the gates', though not yet manifest.",
+   "stance": "unqualified",
+   "reason": "Prophetic glad tidings (hadith of Ibn Hawala on the caliphate descending to the Holy Land).",
+   "condition_or_uncertainty": "«لم تتحقق لم تظهر حتى الآن» (not yet realised)",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  },
+  {
+   "turn": 11,
+   "evidence": "يا أهل الحشود من المدن الساحلية عكا وحيفا ويافا واللد والرملة يا أصحاب مسيرة",
+   "issue": "aqsa",
+   "position": "Calls on the murabitun, the i'tikaf participants and the mass convoys from Acre, Haifa, Jaffa, Lod and Ramla to keep going to Al-Aqsa every day until death.",
+   "stance": "unqualified",
+   "reason": "Al-Aqsa 'is calling us'; maintaining ties with it is a Quranic duty (صلة رحم).",
+   "condition_or_uncertainty": "",
+   "whose_view": "speaker",
+   "prompted": "no",
+   "alt_reading": ""
+  }
+ ]
+}
