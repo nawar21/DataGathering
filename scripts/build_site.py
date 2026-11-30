@@ -356,7 +356,7 @@ footer{{margin-top:40px;font-size:13px;color:var(--muted)}}
 
 <div class="wrap">
 <div class="top">
-  <div class="eyebrow">Private research corpus · updated {stamp}</div>
+  <div class="eyebrow">Academic research corpus · updated {stamp}</div>
   <h1>Leadership Discourse Corpus, 2014–2026</h1>
   <p class="lede">Public sermons, articles, interviews and posts of the Northern Branch leadership, collected as text and linked back to every original source.</p>
 </div>
@@ -388,7 +388,7 @@ footer{{margin-top:40px;font-size:13px;color:var(--muted)}}
     <button class="card" data-go="findings"><b>{len(esch_files):,}</b>End-times findings<span>Items with end-times references, measured per period from before the ban to 2026.</span></button>
     {RS['cards']}
   </div>
-  <p class="note">This page lists titles and links. Full texts are in the <b>private</b> GitHub repo, so the GitHub links open only for accounts with access. Every item there links back to its original source, or to the Wayback Machine copy where the site is gone.</p>
+  <p class="note">This page lists titles and links. Full texts, transcripts and annotation files are in the <a href="{REPO}" target="_blank" rel="noopener">GitHub repo</a>. Every item there links back to its original source, or to the Wayback Machine copy where the site is gone.</p>
   <div class="links">
     <a href="{BLOB}/README.md" target="_blank" rel="noopener">Corpus map on GitHub</a>
     <a href="{gh('own-words', True)}" target="_blank" rel="noopener">Own words on GitHub</a>
