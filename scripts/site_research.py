@@ -40,7 +40,7 @@ def build(img_prefix, own_counts):
              a["evidence"], int(a["n_sources"]), int(a["playable_uploads"]), int(float(a["minutes"] or 0)), a["transcript"],
              a["whisper_id"], a["canonical_url"], a["mirror_urls"], a["thumb"], a["found_by"]] for a in apps]
     fmts = sorted({a["format"] for a in apps})
-    gap = [a for a in apps if a["period"] == PERIODS[1] and a["format"] in ("TV / video interview", "radio interview", "print interview")]
+    gap = [a for a in apps if a["period"] == PERIODS[1] and a["format"] in ("TV / video interview", "radio interview", "print interview", "published interview text")]
     n_whisper = sum(1 for a in apps if a["transcript"] == "whisper (GPU)")
     min_whisper = sum(float(a["minutes"] or 0) for a in apps if a["transcript"] == "whisper (GPU)")
 
